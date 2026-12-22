@@ -1,0 +1,783 @@
+{
+ "categories": {
+  "TWK": {
+   "name": "Tes Wawasan Kebangsaan",
+   "total_candidates": 199,
+   "quiz_ready": 94,
+   "review": 105
+  },
+  "TIU": {
+   "name": "Tes Intelegensia Umum",
+   "total_candidates": 268,
+   "quiz_ready": 116,
+   "review": 152
+  },
+  "TKP": {
+   "name": "Tes Karakteristik Pribadi",
+   "total_candidates": 112,
+   "quiz_ready": 50,
+   "review": 62
+  }
+ },
+ "themes": [
+  {
+   "code": "TWK-01",
+   "category": "TWK",
+   "name": "Empat Konsensus: Pancasila",
+   "mode": "auto",
+   "question_pages": [
+    19,
+    26
+   ],
+   "explanation_pages": [
+    27,
+    35
+   ],
+   "questions_total": 23,
+   "quiz_ready": 15,
+   "review": 8,
+   "explanations_detected": 26,
+   "answers_aligned": 22,
+   "aspect_code": "TWK-ASP-04",
+   "aspect_name": "Empat Konsensus Kebangsaan",
+   "sub_aspect": "Pancasila",
+   "description": "Kedudukan, fungsi, nilai, dan pengamalan Pancasila."
+  },
+  {
+   "code": "TWK-02",
+   "category": "TWK",
+   "name": "Empat Konsensus: UUD NRI 1945",
+   "mode": "auto",
+   "question_pages": [
+    39,
+    48
+   ],
+   "explanation_pages": [
+    49,
+    58
+   ],
+   "questions_total": 29,
+   "quiz_ready": 10,
+   "review": 19,
+   "explanations_detected": 30,
+   "answers_aligned": 28,
+   "aspect_code": "TWK-ASP-04",
+   "aspect_name": "Empat Konsensus Kebangsaan",
+   "sub_aspect": "UUD NRI 1945",
+   "description": "Norma konstitusi, hak-kewajiban, dan lembaga negara."
+  },
+  {
+   "code": "TWK-03",
+   "category": "TWK",
+   "name": "Nasionalisme",
+   "mode": "auto",
+   "question_pages": [
+    65,
+    73
+   ],
+   "explanation_pages": [
+    74,
+    81
+   ],
+   "questions_total": 24,
+   "quiz_ready": 10,
+   "review": 14,
+   "explanations_detected": 24,
+   "answers_aligned": 23,
+   "aspect_code": "TWK-ASP-01",
+   "aspect_name": "Nasionalisme",
+   "sub_aspect": "Nasionalisme",
+   "description": "Semangat kebangsaan, persatuan, dan cinta tanah air."
+  },
+  {
+   "code": "TWK-04",
+   "category": "TWK",
+   "name": "Empat Konsensus: NKRI & Bhinneka Tunggal Ika",
+   "mode": "auto",
+   "question_pages": [
+    89,
+    97
+   ],
+   "explanation_pages": [
+    98,
+    105
+   ],
+   "questions_total": 33,
+   "quiz_ready": 20,
+   "review": 13,
+   "explanations_detected": 25,
+   "answers_aligned": 24,
+   "aspect_code": "TWK-ASP-04",
+   "aspect_name": "Empat Konsensus Kebangsaan",
+   "sub_aspect": "NKRI & Bhinneka Tunggal Ika",
+   "description": "Keutuhan NKRI, wawasan nusantara, dan kerukunan dalam keberagaman."
+  },
+  {
+   "code": "TWK-05",
+   "category": "TWK",
+   "name": "Integritas",
+   "mode": "auto",
+   "question_pages": [
+    111,
+    119
+   ],
+   "explanation_pages": [
+    120,
+    126
+   ],
+   "questions_total": 24,
+   "quiz_ready": 10,
+   "review": 14,
+   "explanations_detected": 22,
+   "answers_aligned": 21,
+   "aspect_code": "TWK-ASP-02",
+   "aspect_name": "Integritas",
+   "sub_aspect": "Integritas",
+   "description": "Kejujuran, konsistensi, dan tanggung jawab."
+  },
+  {
+   "code": "TWK-06",
+   "category": "TWK",
+   "name": "Bela Negara",
+   "mode": "auto",
+   "question_pages": [
+    130,
+    138
+   ],
+   "explanation_pages": [
+    139,
+    148
+   ],
+   "questions_total": 30,
+   "quiz_ready": 20,
+   "review": 10,
+   "explanations_detected": 30,
+   "answers_aligned": 29,
+   "aspect_code": "TWK-ASP-03",
+   "aspect_name": "Bela Negara",
+   "sub_aspect": "Bela Negara",
+   "description": "Sikap dan tindakan menjaga kedaulatan serta keamanan negara."
+  },
+  {
+   "code": "TWK-07",
+   "category": "TWK",
+   "name": "Bahasa Indonesia: Gagasan Utama",
+   "mode": "auto",
+   "question_pages": [
+    154,
+    160
+   ],
+   "explanation_pages": [
+    161,
+    164
+   ],
+   "questions_total": 19,
+   "quiz_ready": 5,
+   "review": 14,
+   "explanations_detected": 21,
+   "answers_aligned": 18,
+   "aspect_code": "TWK-ASP-05",
+   "aspect_name": "Bahasa Indonesia",
+   "sub_aspect": "Gagasan Utama",
+   "description": "Ide pokok, simpulan, dan pemahaman bacaan."
+  },
+  {
+   "code": "TWK-08",
+   "category": "TWK",
+   "name": "Bahasa Indonesia: Kalimat Efektif",
+   "mode": "auto",
+   "question_pages": [
+    173,
+    178
+   ],
+   "explanation_pages": [
+    179,
+    182
+   ],
+   "questions_total": 17,
+   "quiz_ready": 4,
+   "review": 13,
+   "explanations_detected": 21,
+   "answers_aligned": 16,
+   "aspect_code": "TWK-ASP-05",
+   "aspect_name": "Bahasa Indonesia",
+   "sub_aspect": "Kalimat Efektif",
+   "description": "Ejaan, kalimat efektif, dan penggunaan bahasa yang tepat."
+  },
+  {
+   "code": "TIU-01",
+   "category": "TIU",
+   "name": "Numerik: Berhitung (Pecahan & Desimal)",
+   "mode": "review",
+   "question_pages": [
+    190,
+    194
+   ],
+   "explanation_pages": [
+    195,
+    201
+   ],
+   "questions_total": 21,
+   "quiz_ready": 6,
+   "review": 15,
+   "explanations_detected": 27,
+   "answers_aligned": 1,
+   "aspect_code": "TIU-ASP-02",
+   "aspect_name": "Numerik",
+   "sub_aspect": "Berhitung",
+   "description": "Operasi bilangan, pecahan, desimal, dan persen."
+  },
+  {
+   "code": "TIU-02",
+   "category": "TIU",
+   "name": "Numerik: Perbandingan Kuantitatif (X & Y)",
+   "mode": "auto",
+   "question_pages": [
+    204,
+    210
+   ],
+   "explanation_pages": [
+    211,
+    220
+   ],
+   "questions_total": 27,
+   "quiz_ready": 6,
+   "review": 21,
+   "explanations_detected": 29,
+   "answers_aligned": 23,
+   "aspect_code": "TIU-ASP-02",
+   "aspect_name": "Numerik",
+   "sub_aspect": "Perbandingan Kuantitatif",
+   "description": "Membandingkan dua kuantitas X dan Y."
+  },
+  {
+   "code": "TIU-03",
+   "category": "TIU",
+   "name": "Verbal: Penalaran Induktif (Analogi)",
+   "mode": "auto",
+   "question_pages": [
+    224,
+    233
+   ],
+   "explanation_pages": [
+    234,
+    243
+   ],
+   "questions_total": 62,
+   "quiz_ready": 42,
+   "review": 20,
+   "explanations_detected": 60,
+   "answers_aligned": 56,
+   "aspect_code": "TIU-ASP-01",
+   "aspect_name": "Verbal",
+   "sub_aspect": "Penalaran Induktif",
+   "description": "Analogi kata dan kalimat serta penarikan pola umum dari fakta."
+  },
+  {
+   "code": "TIU-04",
+   "category": "TIU",
+   "name": "Verbal: Analitis (Pola Kalimat)",
+   "mode": "auto",
+   "question_pages": [
+    247,
+    251
+   ],
+   "explanation_pages": [
+    252,
+    256
+   ],
+   "questions_total": 18,
+   "quiz_ready": 12,
+   "review": 6,
+   "explanations_detected": 19,
+   "answers_aligned": 18,
+   "aspect_code": "TIU-ASP-01",
+   "aspect_name": "Verbal",
+   "sub_aspect": "Analitis",
+   "description": "Kesepadanan pola kalimat dan ketepatan struktur."
+  },
+  {
+   "code": "TIU-05",
+   "category": "TIU",
+   "name": "Verbal: Silogisme",
+   "mode": "auto",
+   "question_pages": [
+    263,
+    270
+   ],
+   "explanation_pages": [
+    271,
+    282
+   ],
+   "questions_total": 24,
+   "quiz_ready": 16,
+   "review": 8,
+   "explanations_detected": 33,
+   "answers_aligned": 24,
+   "aspect_code": "TIU-ASP-01",
+   "aspect_name": "Verbal",
+   "sub_aspect": "Silogisme",
+   "description": "Penarikan simpulan deduktif dari premis."
+  },
+  {
+   "code": "TIU-06",
+   "category": "TIU",
+   "name": "Numerik: Deret Angka (Pola Bilangan)",
+   "mode": "review",
+   "question_pages": [
+    285,
+    290
+   ],
+   "explanation_pages": [
+    291,
+    297
+   ],
+   "questions_total": 32,
+   "quiz_ready": 6,
+   "review": 26,
+   "explanations_detected": 34,
+   "answers_aligned": 7,
+   "aspect_code": "TIU-ASP-02",
+   "aspect_name": "Numerik",
+   "sub_aspect": "Deret Angka",
+   "description": "Pola barisan bilangan dan deret."
+  },
+  {
+   "code": "TIU-07",
+   "category": "TIU",
+   "name": "Numerik: Perbandingan Kuantitatif (Senilai & Tak Senilai)",
+   "mode": "auto",
+   "question_pages": [
+    300,
+    306
+   ],
+   "explanation_pages": [
+    307,
+    321
+   ],
+   "questions_total": 37,
+   "quiz_ready": 13,
+   "review": 24,
+   "explanations_detected": 38,
+   "answers_aligned": 34,
+   "aspect_code": "TIU-ASP-02",
+   "aspect_name": "Numerik",
+   "sub_aspect": "Perbandingan Kuantitatif",
+   "description": "Perbandingan senilai, berbalik nilai, dan laju."
+  },
+  {
+   "code": "TIU-08",
+   "category": "TIU",
+   "name": "Figural: Penalaran Matriks",
+   "mode": "figural",
+   "question_pages": [
+    326,
+    332
+   ],
+   "explanation_pages": [
+    333,
+    345
+   ],
+   "questions_total": 0,
+   "quiz_ready": 0,
+   "review": 0,
+   "explanations_detected": 19,
+   "note": "Dikerjakan manual (figural).",
+   "aspect_code": "TIU-ASP-03",
+   "aspect_name": "Figural",
+   "sub_aspect": "Penalaran Matriks",
+   "description": "Matriks gambar 3×3 (manual, berbasis gambar).",
+   "answers_aligned": 0
+  },
+  {
+   "code": "TIU-09",
+   "category": "TIU",
+   "name": "Figural: Serial & Analogi",
+   "mode": "figural",
+   "question_pages": [
+    350,
+    354
+   ],
+   "explanation_pages": [
+    355,
+    366
+   ],
+   "questions_total": 0,
+   "quiz_ready": 0,
+   "review": 0,
+   "explanations_detected": 19,
+   "note": "Dikerjakan manual (figural).",
+   "aspect_code": "TIU-ASP-03",
+   "aspect_name": "Figural",
+   "sub_aspect": "Serial dan Analogi",
+   "description": "Serial dan analogi gambar (manual, berbasis gambar).",
+   "answers_aligned": 0
+  },
+  {
+   "code": "TIU-10",
+   "category": "TIU",
+   "name": "Verbal: Analitis (Penalaran Analitis)",
+   "mode": "auto",
+   "question_pages": [
+    370,
+    378
+   ],
+   "explanation_pages": [
+    379,
+    391
+   ],
+   "questions_total": 29,
+   "quiz_ready": 12,
+   "review": 17,
+   "explanations_detected": 31,
+   "answers_aligned": 28,
+   "aspect_code": "TIU-ASP-01",
+   "aspect_name": "Verbal",
+   "sub_aspect": "Analitis",
+   "description": "Penalaran analitis: urutan, posisi, dan jadwal."
+  },
+  {
+   "code": "TIU-11",
+   "category": "TIU",
+   "name": "Numerik: Soal Cerita (Tabel & Data)",
+   "mode": "auto",
+   "question_pages": [
+    393,
+    400
+   ],
+   "explanation_pages": [
+    401,
+    407
+   ],
+   "questions_total": 18,
+   "quiz_ready": 3,
+   "review": 15,
+   "explanations_detected": 18,
+   "answers_aligned": 16,
+   "aspect_code": "TIU-ASP-02",
+   "aspect_name": "Numerik",
+   "sub_aspect": "Soal Cerita",
+   "description": "Membaca tabel/data dan menyelesaikan soal cerita."
+  },
+  {
+   "code": "TKP-01",
+   "category": "TKP",
+   "name": "Pelayanan Publik",
+   "mode": "auto",
+   "question_pages": [
+    412,
+    418
+   ],
+   "explanation_pages": [
+    419,
+    428
+   ],
+   "questions_total": 17,
+   "quiz_ready": 11,
+   "review": 6,
+   "explanations_detected": 18,
+   "answers_aligned": 16,
+   "aspect_code": "TKP-ASP-01",
+   "aspect_name": "Pelayanan Publik",
+   "sub_aspect": "Pelayanan Publik",
+   "description": "Orientasi pada kebutuhan dan kepuasan masyarakat."
+  },
+  {
+   "code": "TKP-02",
+   "category": "TKP",
+   "name": "Profesionalisme",
+   "mode": "auto",
+   "question_pages": [
+    431,
+    437
+   ],
+   "explanation_pages": [
+    438,
+    447
+   ],
+   "questions_total": 21,
+   "quiz_ready": 8,
+   "review": 13,
+   "explanations_detected": 18,
+   "answers_aligned": 16,
+   "aspect_code": "TKP-ASP-05",
+   "aspect_name": "Profesionalisme",
+   "sub_aspect": "Profesionalisme",
+   "description": "Disiplin, tanggung jawab, dan kualitas kerja."
+  },
+  {
+   "code": "TKP-03",
+   "category": "TKP",
+   "name": "Jejaring Kerja",
+   "mode": "auto",
+   "question_pages": [
+    448,
+    453
+   ],
+   "explanation_pages": [
+    454,
+    462
+   ],
+   "questions_total": 19,
+   "quiz_ready": 9,
+   "review": 10,
+   "explanations_detected": 16,
+   "answers_aligned": 16,
+   "aspect_code": "TKP-ASP-02",
+   "aspect_name": "Jejaring Kerja",
+   "sub_aspect": "Jejaring Kerja",
+   "description": "Membangun kolaborasi dan relasi kerja yang produktif."
+  },
+  {
+   "code": "TKP-04",
+   "category": "TKP",
+   "name": "Adaptasi terhadap Perkembangan TIK",
+   "mode": "auto",
+   "question_pages": [
+    464,
+    469
+   ],
+   "explanation_pages": [
+    470,
+    478
+   ],
+   "questions_total": 23,
+   "quiz_ready": 9,
+   "review": 14,
+   "explanations_detected": 12,
+   "answers_aligned": 12,
+   "aspect_code": "TKP-ASP-04",
+   "aspect_name": "Adaptasi terhadap Perkembangan TIK",
+   "sub_aspect": "Adaptasi terhadap Perkembangan TIK",
+   "description": "Pemanfaatan teknologi informasi yang adaptif, aman, dan etis."
+  },
+  {
+   "code": "TKP-05",
+   "category": "TKP",
+   "name": "Sosial Budaya",
+   "mode": "auto",
+   "question_pages": [
+    480,
+    486
+   ],
+   "explanation_pages": [
+    487,
+    496
+   ],
+   "questions_total": 15,
+   "quiz_ready": 6,
+   "review": 9,
+   "explanations_detected": 15,
+   "answers_aligned": 15,
+   "aspect_code": "TKP-ASP-03",
+   "aspect_name": "Sosial Budaya",
+   "sub_aspect": "Sosial Budaya",
+   "description": "Menghargai keberagaman dan beradaptasi di lingkungan sosial."
+  },
+  {
+   "code": "TKP-06",
+   "category": "TKP",
+   "name": "Anti Radikalisme",
+   "mode": "auto",
+   "question_pages": [
+    498,
+    503
+   ],
+   "explanation_pages": [
+    504,
+    513
+   ],
+   "questions_total": 17,
+   "quiz_ready": 7,
+   "review": 10,
+   "explanations_detected": 14,
+   "answers_aligned": 14,
+   "aspect_code": "TKP-ASP-06",
+   "aspect_name": "Anti Radikalisme",
+   "sub_aspect": "Anti Radikalisme",
+   "description": "Menolak paham radikal dan menjaga moderasi."
+  }
+ ],
+ "framework": {
+  "id": "skd-2026",
+  "regulation": "KepmenPANRB Nomor 674 Tahun 2026",
+  "title": "Mekanisme Seleksi Pengadaan Pegawai Negeri Sipil dan Nilai Ambang Batas Seleksi Kompetensi Dasar Tahun Anggaran 2026",
+  "source_url": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf",
+  "total_questions": 110,
+  "duration_minutes": 100,
+  "max_score": 550,
+  "scoring": {
+   "TWK": {
+    "correct": 5,
+    "wrong": 0,
+    "empty": 0
+   },
+   "TIU": {
+    "correct": 5,
+    "wrong": 0,
+    "empty": 0
+   },
+   "TKP": {
+    "best": 5,
+    "empty": 0,
+    "note": "Opsi 1–5 berbobot 1–5; opsi terbaik bernilai 5."
+   }
+  },
+  "categories": {
+   "TWK": {
+    "questions": 30,
+    "max_score": 150,
+    "passing_grade": 65,
+    "aspects": [
+     {
+      "code": "TWK-ASP-01",
+      "name": "Nasionalisme",
+      "sub_aspects": [
+       "Nasionalisme"
+      ]
+     },
+     {
+      "code": "TWK-ASP-02",
+      "name": "Integritas",
+      "sub_aspects": [
+       "Integritas"
+      ]
+     },
+     {
+      "code": "TWK-ASP-03",
+      "name": "Bela Negara",
+      "sub_aspects": [
+       "Bela Negara"
+      ]
+     },
+     {
+      "code": "TWK-ASP-04",
+      "name": "Empat Konsensus Kebangsaan",
+      "sub_aspects": [
+       "Pancasila",
+       "UUD NRI 1945",
+       "NKRI",
+       "Bhinneka Tunggal Ika"
+      ],
+      "note": "Nomenklatur 2026 menggantikan 'Pilar Negara'."
+     },
+     {
+      "code": "TWK-ASP-05",
+      "name": "Bahasa Indonesia",
+      "sub_aspects": [
+       "Gagasan Utama",
+       "Kalimat Efektif"
+      ]
+     }
+    ]
+   },
+   "TIU": {
+    "questions": 35,
+    "max_score": 175,
+    "passing_grade": 80,
+    "aspects": [
+     {
+      "code": "TIU-ASP-01",
+      "name": "Verbal",
+      "sub_aspects": [
+       "Silogisme",
+       "Penalaran Induktif",
+       "Analitis"
+      ]
+     },
+     {
+      "code": "TIU-ASP-02",
+      "name": "Numerik",
+      "sub_aspects": [
+       "Berhitung",
+       "Deret Angka",
+       "Perbandingan Kuantitatif",
+       "Soal Cerita"
+      ]
+     },
+     {
+      "code": "TIU-ASP-03",
+      "name": "Figural",
+      "sub_aspects": [
+       "Serial",
+       "Analogi",
+       "Penalaran Matriks"
+      ],
+      "note": "Nomenklatur 2026 menggantikan 'Ketidaksamaan' dengan 'Penalaran Matriks'."
+     }
+    ]
+   },
+   "TKP": {
+    "questions": 45,
+    "max_score": 225,
+    "passing_grade": 166,
+    "aspects": [
+     {
+      "code": "TKP-ASP-01",
+      "name": "Pelayanan Publik",
+      "sub_aspects": [
+       "Pelayanan Publik"
+      ]
+     },
+     {
+      "code": "TKP-ASP-02",
+      "name": "Jejaring Kerja",
+      "sub_aspects": [
+       "Jejaring Kerja"
+      ]
+     },
+     {
+      "code": "TKP-ASP-03",
+      "name": "Sosial Budaya",
+      "sub_aspects": [
+       "Sosial Budaya"
+      ]
+     },
+     {
+      "code": "TKP-ASP-04",
+      "name": "Adaptasi terhadap Perkembangan TIK",
+      "sub_aspects": [
+       "Adaptasi terhadap Perkembangan TIK"
+      ],
+      "note": "Fokus pada pemanfaatan TIK yang bijak, aman, dan etis."
+     },
+     {
+      "code": "TKP-ASP-05",
+      "name": "Profesionalisme",
+      "sub_aspects": [
+       "Profesionalisme"
+      ]
+     },
+     {
+      "code": "TKP-ASP-06",
+      "name": "Anti Radikalisme",
+      "sub_aspects": [
+       "Anti Radikalisme"
+      ]
+     }
+    ]
+   }
+  },
+  "passing_grade": {
+   "umum": {
+    "TWK": 65,
+    "TIU": 80,
+    "TKP": 166
+   },
+   "kumulatif_311": {
+    "min_total": 311,
+    "TIU": 85,
+    "untuk": "lulusan cum laude / diaspora"
+   },
+   "kumulatif_286": {
+    "min_total": 286,
+    "TIU": 60,
+    "untuk": "penyandang disabilitas / putra-putri Papua"
+   },
+   "catatan": "Nilai SKD 2024 dapat dipakai bila memenuhi syarat: NIK sama, jenjang pendidikan sama, memenuhi ambang batas 2026, dan lulus administrasi."
+  }
+ },
+ "generated_at": "2026-12-19T16:01:41",
+ "source": "bank_soal_clean.json (OCR buku SKD CPNS & Kedinasan 2026, Tim Privat Al Faiz)",
+ "note": "quiz_ready dipilih konservatif (precision-first): hanya soal lengkap 5 opsi, jawaban cocok dengan pembahasan, dan lolos pemeriksaan kontaminasi/noise. Item review wajib dicek manusia sebelum dipakai. Tema figural (TIU-08, TIU-09) tidak masuk bank teks dan disediakan sebagai set gambar manual. Taksonomi & sebagian soal diselaraskan dengan kisi-kisi SKD 2026 (KepmenPANRB Nomor 674 Tahun 2026); lihat blok `framework`."
+}
