@@ -1,6 +1,6 @@
 # Flipflop - Tryout SKD CPNS 1v1 Real-Time (Kisi-Kisi 2026)
 
-Repositori ini berisi website tryout SKD CPNS dengan duel 1v1 real-time (soal acak, lawan sungguhan, server-authoritative), bergaya visual bersih & hangat ala [celengan.cc](https://celengan.cc) dengan sentuhan ilustrasi tangan dan energi battle ala Mobile Legends.
+Repositori ini berisi website tryout SKD CPNS dengan duel 1v1 real-time (soal acak, lawan sungguhan, server-authoritative), bergaya visual bersih & hangat ala orange vibes dengan sentuhan ilustrasi tangan dan energi battle ala Mobile Legends.
 
 > **Status (23 Desember 2026): Task 01–08 dan Task 10 selesai; kode Task 09 (polish motion, error state, SEO/OG, QA otomatis, dokumentasi) selesai.** Database **Supabase remote sudah terhubung lewat `.env.local`** (proyek `ordekvbpjbikgmktjyok`, region `eu-central-1`, sertifikat `prod-ca-2021.crt`), seluruh migrasi `0001`–`0010` sudah terpasang, 260 soal ter-seed, RLS/realtime tervalidasi (`db:verify`), dan semua uji SQL berjalan di database tersebut. Yang belum: **deploy hosting publik (Vercel)** + smoke test URL publik + Lighthouse, karena di lingkungan ini tidak ada Vercel CLI/token, `.vercel`, maupun repo git - lihat [bagian Deploy](#deploy-produksi).
 >
