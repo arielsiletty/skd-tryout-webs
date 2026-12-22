@@ -10,7 +10,7 @@ export interface PembelajaranStats {
   themes: Record<Category, { code: string; name: string; aspectName: string | null; aspectCode: string | null; subAspect: string | null; quizReady: number }[]>;
 }
 
-const FALLBACK: Record<Category, number> = { TWK: 94, TIU: 116, TKP: 50 };
+const FALLBACK: Record<Category, number> = { TWK: 94, TIU: 58, TKP: 50 };
 
 function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === "object" && value !== null;

@@ -6,7 +6,7 @@ describe("sanitizePostAuthPath", () => {
     expect(sanitizePostAuthPath("/bank-soal/tiu-silogisme?soal=TIU-05-Q001")).toBe(
       "/bank-soal/tiu-silogisme?soal=TIU-05-Q001"
     );
-    expect(sanitizePostAuthPath("/lobby?paket=tiu-analogi")).toBe("/lobby?paket=tiu-analogi");
+    expect(sanitizePostAuthPath("/lobby?paket=tiu-penalaran-induktif")).toBe("/lobby?paket=tiu-penalaran-induktif");
     expect(sanitizePostAuthPath("/peringkat")).toBe("/peringkat");
   });
 

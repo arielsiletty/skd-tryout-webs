@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, Check, ShieldCheck } from "lucide-react";
 import { Badge, CategoryBadge } from "@/components/ui/badge";
+import { MathText } from "@/components/questions/math-text";
 import { Reveal } from "@/components/motion/reveal";
 import { MATCH_PRESETS, MATCH_PRESET_KEYS } from "@/lib/questions/config";
 import type { LandingSample } from "@/lib/landing/data";
@@ -114,7 +115,7 @@ export function BankSpotlight({ samples, totalQuestions }: BankSpotlightProps) {
                     <CategoryBadge category={sample.category} size="sm" className="mt-0.5 shrink-0" />
                     <div className="min-w-0">
                       <p className="text-[11px] font-medium text-muted-foreground">{sample.themeName}</p>
-                      <p className="mt-0.5 line-clamp-2 text-[13px] leading-snug text-foreground">{sample.stem}</p>
+                      <p className="mt-0.5 line-clamp-2 text-[13px] leading-snug text-foreground"><MathText text={sample.stem} /></p>
                     </div>
                   </div>
                 ))}

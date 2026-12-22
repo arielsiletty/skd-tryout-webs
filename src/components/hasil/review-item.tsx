@@ -9,6 +9,7 @@ import {
   Minus,
   X,
 } from "lucide-react";
+import { MathText } from "@/components/questions/math-text";
 import { QuestionImage } from "@/components/questions/question-image";
 import { CategoryBadge } from "@/components/ui/badge";
 import { formatMs } from "@/lib/game/format";
@@ -162,7 +163,7 @@ export const ReviewItem = React.memo(function ReviewItem({ item, open, onToggle 
             className="border-t border-dashed border-border px-4 pb-5 pt-4 motion-safe:animate-fade-in sm:px-5"
           >
             <p className="whitespace-pre-line text-[15px] leading-relaxed text-foreground">
-              {stem || "Teks soal tidak tersedia."}
+              {stem ? <MathText text={stem} /> : "Teks soal tidak tersedia."}
             </p>
 
             {images.length > 0 ? (
@@ -217,7 +218,7 @@ export const ReviewItem = React.memo(function ReviewItem({ item, open, onToggle 
                     </span>
 
                     <span className="min-w-0 flex-1">
-                      <span className="block whitespace-pre-line">{text}</span>
+                      <span className="block whitespace-pre-line"><MathText text={text} /></span>
                       {isAnswer || pickedByYou || pickedByOpp ? (
                         <span className="mt-1.5 flex flex-wrap items-center gap-1.5">
                           {isAnswer ? (
@@ -264,7 +265,7 @@ export const ReviewItem = React.memo(function ReviewItem({ item, open, onToggle 
                 Pembahasan
               </h4>
               {explanation ? (
-                <p className="mt-2 whitespace-pre-line text-sm leading-relaxed text-foreground">{explanation}</p>
+                <p className="mt-2 whitespace-pre-line text-sm leading-relaxed text-foreground"><MathText text={explanation} /></p>
               ) : (
                 <p className="mt-2 text-sm italic leading-relaxed text-muted-foreground">
                   Pembahasan untuk soal ini belum tersedia.

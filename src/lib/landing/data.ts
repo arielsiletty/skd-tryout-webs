@@ -22,9 +22,9 @@ export interface LandingSample {
 
 /** Fallback konsisten dengan data/taxonomy.json saat ini (Task 01). */
 export const FALLBACK_COUNTS: Record<Category, number> = {
-  TWK: 86,
-  TIU: 100,
-  TKP: 36,
+  TWK: 94,
+  TIU: 58,
+  TKP: 50,
 };
 
 const FALLBACK_SAMPLES: LandingSample[] = [
@@ -51,7 +51,7 @@ const FALLBACK_SAMPLES: LandingSample[] = [
 /** Tema yang diutamakan untuk cuplikan landing (teksnya lebih rapi). */
 const PREFERRED_SAMPLE_THEMES: Record<Category, string[]> = {
   TWK: ["TWK-01", "TWK-06"],
-  TIU: ["TIU-04", "TIU-03", "TIU-05"],
+  TIU: ["TIU-03", "TIU-04", "TIU-05"],
   TKP: ["TKP-01"],
 };
 

@@ -8,15 +8,15 @@
   },
   "TIU": {
    "name": "Tes Intelegensia Umum",
-   "total_candidates": 268,
-   "quiz_ready": 116,
-   "review": 152
+   "total_candidates": 310,
+   "quiz_ready": 58,
+   "review": 252
   },
   "TKP": {
    "name": "Tes Karakteristik Pribadi",
-   "total_candidates": 112,
+   "total_candidates": 148,
    "quiz_ready": 50,
-   "review": 62
+   "review": 98
   }
  },
  "themes": [
@@ -240,9 +240,9 @@
     211,
     220
    ],
-   "questions_total": 27,
+   "questions_total": 33,
    "quiz_ready": 6,
-   "review": 21,
+   "review": 27,
    "explanations_detected": 29,
    "answers_aligned": 23,
    "aspect_code": "TIU-ASP-02",
@@ -253,7 +253,7 @@
   {
    "code": "TIU-03",
    "category": "TIU",
-   "name": "Verbal: Penalaran Induktif (Analogi)",
+   "name": "Verbal: Penalaran Induktif",
    "mode": "auto",
    "question_pages": [
     224,
@@ -263,20 +263,20 @@
     234,
     243
    ],
-   "questions_total": 62,
-   "quiz_ready": 42,
-   "review": 20,
+   "questions_total": 66,
+   "quiz_ready": 8,
+   "review": 58,
    "explanations_detected": 60,
    "answers_aligned": 56,
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
-   "description": "Analogi kata dan kalimat serta penarikan pola umum dari fakta."
+   "description": "Menarik simpulan umum, pola hubungan, dan perkiraan paling berpeluang dari fakta terbatas."
   },
   {
    "code": "TIU-04",
    "category": "TIU",
-   "name": "Verbal: Analitis (Pola Kalimat)",
+   "name": "Verbal: Penalaran Induktif Lanjutan",
    "mode": "auto",
    "question_pages": [
     247,
@@ -286,15 +286,15 @@
     252,
     256
    ],
-   "questions_total": 18,
-   "quiz_ready": 12,
-   "review": 6,
+   "questions_total": 26,
+   "quiz_ready": 8,
+   "review": 18,
    "explanations_detected": 19,
    "answers_aligned": 18,
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
-   "sub_aspect": "Analitis",
-   "description": "Kesepadanan pola kalimat dan ketepatan struktur."
+   "sub_aspect": "Penalaran Induktif",
+   "description": "Pola sebab-akibat, korelasi, pengujian bukti, dan kelemahan generalisasi."
   },
   {
    "code": "TIU-05",
@@ -309,9 +309,9 @@
     271,
     282
    ],
-   "questions_total": 24,
-   "quiz_ready": 16,
-   "review": 8,
+   "questions_total": 30,
+   "quiz_ready": 6,
+   "review": 24,
    "explanations_detected": 33,
    "answers_aligned": 24,
    "aspect_code": "TIU-ASP-01",
@@ -355,9 +355,9 @@
     307,
     321
    ],
-   "questions_total": 37,
-   "quiz_ready": 13,
-   "review": 24,
+   "questions_total": 43,
+   "quiz_ready": 6,
+   "review": 37,
    "explanations_detected": 38,
    "answers_aligned": 34,
    "aspect_code": "TIU-ASP-02",
@@ -426,9 +426,9 @@
     379,
     391
    ],
-   "questions_total": 29,
-   "quiz_ready": 12,
-   "review": 17,
+   "questions_total": 35,
+   "quiz_ready": 6,
+   "review": 29,
    "explanations_detected": 31,
    "answers_aligned": 28,
    "aspect_code": "TIU-ASP-01",
@@ -449,9 +449,9 @@
     401,
     407
    ],
-   "questions_total": 18,
-   "quiz_ready": 3,
-   "review": 15,
+   "questions_total": 24,
+   "quiz_ready": 6,
+   "review": 18,
    "explanations_detected": 18,
    "answers_aligned": 16,
    "aspect_code": "TIU-ASP-02",
@@ -472,9 +472,9 @@
     419,
     428
    ],
-   "questions_total": 17,
-   "quiz_ready": 11,
-   "review": 6,
+   "questions_total": 26,
+   "quiz_ready": 9,
+   "review": 17,
    "explanations_detected": 18,
    "answers_aligned": 16,
    "aspect_code": "TKP-ASP-01",
@@ -495,9 +495,9 @@
     438,
     447
    ],
-   "questions_total": 21,
-   "quiz_ready": 8,
-   "review": 13,
+   "questions_total": 26,
+   "quiz_ready": 10,
+   "review": 16,
    "explanations_detected": 18,
    "answers_aligned": 16,
    "aspect_code": "TKP-ASP-05",
@@ -518,9 +518,9 @@
     454,
     462
    ],
-   "questions_total": 19,
-   "quiz_ready": 9,
-   "review": 10,
+   "questions_total": 25,
+   "quiz_ready": 8,
+   "review": 17,
    "explanations_detected": 16,
    "answers_aligned": 16,
    "aspect_code": "TKP-ASP-02",
@@ -541,9 +541,9 @@
     470,
     478
    ],
-   "questions_total": 23,
+   "questions_total": 27,
    "quiz_ready": 9,
-   "review": 14,
+   "review": 18,
    "explanations_detected": 12,
    "answers_aligned": 12,
    "aspect_code": "TKP-ASP-04",
@@ -564,9 +564,9 @@
     487,
     496
    ],
-   "questions_total": 15,
+   "questions_total": 21,
    "quiz_ready": 6,
-   "review": 9,
+   "review": 15,
    "explanations_detected": 15,
    "answers_aligned": 15,
    "aspect_code": "TKP-ASP-03",
@@ -587,9 +587,9 @@
     504,
     513
    ],
-   "questions_total": 17,
-   "quiz_ready": 7,
-   "review": 10,
+   "questions_total": 23,
+   "quiz_ready": 8,
+   "review": 15,
    "explanations_detected": 14,
    "answers_aligned": 14,
    "aspect_code": "TKP-ASP-06",
@@ -777,7 +777,7 @@
    "catatan": "Nilai SKD 2024 dapat dipakai bila memenuhi syarat: NIK sama, jenjang pendidikan sama, memenuhi ambang batas 2026, dan lulus administrasi."
   }
  },
- "generated_at": "2026-12-19T16:01:41",
+ "generated_at": "2026-12-23T05:52:12",
  "source": "bank_soal_clean.json (OCR buku SKD CPNS & Kedinasan 2026, Tim Privat Al Faiz)",
  "note": "quiz_ready dipilih konservatif (precision-first): hanya soal lengkap 5 opsi, jawaban cocok dengan pembahasan, dan lolos pemeriksaan kontaminasi/noise. Item review wajib dicek manusia sebelum dipakai. Tema figural (TIU-08, TIU-09) tidak masuk bank teks dan disediakan sebagai set gambar manual. Taksonomi & sebagian soal diselaraskan dengan kisi-kisi SKD 2026 (KepmenPANRB Nomor 674 Tahun 2026); lihat blok `framework`."
 }

@@ -6,6 +6,7 @@ import { PageShell } from "@/components/layout/page-shell";
 import { Badge, CategoryBadge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
+import { MathText } from "@/components/questions/math-text";
 import { MaterialIcon } from "@/components/pembelajaran/material-icon";
 import {
   CATEGORY_FRAMEWORK_2026,
@@ -59,7 +60,7 @@ function ExampleBlock({ example }: { example: MaterialExample }) {
   return (
     <div className="mt-4 rounded-2xl border border-border bg-background/70 p-4 sm:p-5">
       <p className="text-eyebrow text-[10px]">Contoh soal</p>
-      <p className="mt-2 text-[15px] font-medium leading-relaxed text-foreground">{example.question}</p>
+      <p className="mt-2 text-[15px] font-medium leading-relaxed text-foreground"><MathText text={example.question} /></p>
       {example.options ? (
         <ul className="mt-3 flex flex-col gap-2">
           {example.options.map((option, index) => {
@@ -85,7 +86,7 @@ function ExampleBlock({ example }: { example: MaterialExample }) {
                   {letter}
                 </span>
                 <span>
-                  {option}
+                  <MathText text={option} />
                   {isAnswer ? <span className="sr-only"> (jawaban benar)</span> : null}
                 </span>
               </li>
@@ -95,7 +96,7 @@ function ExampleBlock({ example }: { example: MaterialExample }) {
       ) : null}
       <div className="mt-3 rounded-xl border border-dashed border-border bg-card px-3.5 py-3 text-sm leading-relaxed">
         <span className="font-medium text-foreground">Jawaban: {example.answer}. </span>
-        <span className="text-muted-foreground">{example.explanation}</span>
+        <span className="text-muted-foreground"><MathText text={example.explanation} /></span>
       </div>
     </div>
   );
@@ -107,7 +108,7 @@ function SectionBlock({ section }: { section: MaterialSection }) {
       <h2 className="text-h3 text-xl">{section.heading}</h2>
       {section.paragraphs?.map((paragraph) => (
         <p key={paragraph} className="mt-3 text-[15px] leading-relaxed text-muted-foreground">
-          {paragraph}
+          <MathText text={paragraph} />
         </p>
       ))}
       {section.bullets ? (
@@ -118,7 +119,7 @@ function SectionBlock({ section }: { section: MaterialSection }) {
                 aria-hidden="true"
                 className="mt-2 inline-flex size-1.5 shrink-0 rounded-full bg-primary"
               />
-              <span>{bullet}</span>
+              <span><MathText text={bullet} /></span>
             </li>
           ))}
         </ul>
@@ -130,7 +131,7 @@ function SectionBlock({ section }: { section: MaterialSection }) {
               <tr className="border-b border-border bg-muted/60">
                 {section.table.headers.map((header) => (
                   <th key={header} scope="col" className="px-3.5 py-2.5 text-xs font-medium text-muted-foreground">
-                    {header}
+                    <MathText text={header} />
                   </th>
                 ))}
               </tr>
@@ -146,7 +147,7 @@ function SectionBlock({ section }: { section: MaterialSection }) {
                         cellIndex === 0 ? "font-medium text-foreground" : "text-muted-foreground"
                       )}
                     >
-                      {cell}
+                      <MathText text={cell} />
                     </td>
                   ))}
                 </tr>
@@ -211,9 +212,9 @@ export default async function PembelajaranDetailPage({
                   {material.readMinutes} menit baca
                 </span>
               </div>
-              <h1 className="text-h1 mt-4 text-[clamp(1.75rem,4vw,2.5rem)]">{material.title}</h1>
-              <p className="text-subtitle mt-3">{material.subtitle}</p>
-              <p className="mt-4 text-[15px] leading-relaxed text-muted-foreground">{material.description}</p>
+              <h1 className="text-h1 mt-4 text-[clamp(1.75rem,4vw,2.5rem)]"><MathText text={material.title} /></h1>
+              <p className="text-subtitle mt-3"><MathText text={material.subtitle} /></p>
+              <p className="mt-4 text-[15px] leading-relaxed text-muted-foreground"><MathText text={material.description} /></p>
             </div>
 
             <div className="flex w-full shrink-0 flex-col gap-3 lg:w-72">
@@ -303,7 +304,7 @@ export default async function PembelajaranDetailPage({
                 {material.quickFacts.map((fact) => (
                   <li key={fact} className="flex items-start gap-2.5 text-[13px] leading-relaxed text-foreground">
                     <Lightbulb className="mt-0.5 size-4 shrink-0 text-primary-ink" aria-hidden="true" />
-                    <span>{fact}</span>
+                    <span><MathText text={fact} /></span>
                   </li>
                 ))}
               </ul>
@@ -315,7 +316,7 @@ export default async function PembelajaranDetailPage({
                 {material.checklist.map((item) => (
                   <li key={item} className="flex items-start gap-2.5 text-[13px] leading-relaxed text-foreground">
                     <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-[#2f7a3b]" aria-hidden="true" />
-                    <span>{item}</span>
+                    <span><MathText text={item} /></span>
                   </li>
                 ))}
               </ul>
@@ -323,7 +324,7 @@ export default async function PembelajaranDetailPage({
 
             <Card padding="md" className="border-[#ecd39a] bg-primary-soft-gradient">
               <p className="text-eyebrow text-[10px]">Tips arena</p>
-              <p className="mt-2 text-[13px] leading-relaxed text-foreground">{material.battleTip}</p>
+              <p className="mt-2 text-[13px] leading-relaxed text-foreground"><MathText text={material.battleTip} /></p>
               <Link
                 href="/lobby"
                 className="mt-3 inline-flex min-h-10 items-center gap-1.5 text-sm font-medium text-primary-ink underline decoration-primary decoration-2 underline-offset-4 transition-colors hover:text-foreground focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-primary/60"

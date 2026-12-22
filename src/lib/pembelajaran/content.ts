@@ -120,7 +120,7 @@ export const CATEGORY_FRAMEWORK_2026: Record<Category, CategoryFramework2026> = 
       {
         name: "Verbal",
         subAspects: ["Silogisme", "Penalaran Induktif", "Analitis"],
-        note: "Analogi kini berada di bawah Penalaran Induktif; tidak lagi menjadi subtes terpisah.",
+        note: "Verbal 2026 mencakup Silogisme, Penalaran Induktif, dan Analitis; analogi gambar berada di aspek Figural.",
       },
       {
         name: "Numerik",
@@ -423,9 +423,9 @@ export const MATERIALS: readonly Material[] = [
     slug: "tiu-verbal-silogisme-induktif-analitis",
     category: "TIU",
     title: "TIU Verbal: Silogisme, Penalaran Induktif & Analitis",
-    subtitle: "Tiga sub-aspek verbal 2026 - dari premis ke simpulan, analogi, hingga puzzle posisi.",
+    subtitle: "Tiga sub-aspek verbal 2026: silogisme, penalaran induktif, dan penalaran analitis.",
     description:
-      "Materi verbal TIU 2026. Kuasai pola silogisme, strategi analogi/induktif, dan cara cepat menyusun urutan pada soal analitis.",
+      "Materi verbal TIU 2026. Kuasai pola silogisme, cara menarik simpulan induktif dari fakta terbatas, dan menyusun urutan pada soal analitis.",
     icon: "puzzle",
     readMinutes: 8,
     level: "Inti",
@@ -433,7 +433,7 @@ export const MATERIALS: readonly Material[] = [
     themes: ["TIU-03", "TIU-04", "TIU-05", "TIU-10"],
     quickFacts: [
       "Verbal 2026: Silogisme, Penalaran Induktif, Analitis.",
-      "Analogi kini masuk Penalaran Induktif, bukan subtes terpisah.",
+      "Penalaran induktif menghasilkan simpulan probabilistik, bukan kepastian mutlak.",
       "Kuantor “semua”, “sebagian”, “tidak ada” menentukan sah/tidaknya simpulan.",
     ],
     sections: [
@@ -461,29 +461,42 @@ export const MATERIALS: readonly Material[] = [
         },
       },
       {
-        heading: "Penalaran Induktif (termasuk analogi)",
+        heading: "Penalaran Induktif",
         bullets: [
-          "Analogi kata: tentukan hubungan pasangan pertama (fungsi, alat, hasil, sebab-akibat, lawan kata), lalu terapkan ke pasangan kedua.",
-          "Soal analogi kalimat: samakan pola hubungan subjek–predikat–objek.",
-          "Penalaran induktif menarik kesimpulan umum yang bersifat kemungkinan dari fakta-fakta terbatas.",
+          "Penalaran induktif menarik simpulan umum yang bersifat kemungkinan dari sejumlah pengamatan atau fakta terbatas.",
+          "Kenali pola: kecenderungan data, tren naik/turun, hubungan sebab-akibat, dan korelasi yang belum membuktikan sebab.",
+          "Pilih simpulan paling hati-hati dan paling berpeluang, misalnya “cenderung”, “mungkin”, atau “berpeluang besar”.",
           "Opsi yang terlalu pasti (“pasti selalu”, “tidak mungkin”) biasanya salah untuk simpulan induktif.",
         ],
         table: {
-          headers: ["Hubungan", "Contoh"],
+          headers: ["Fakta terbatas", "Simpulan induktif yang wajar"],
           rows: [
-            ["Alat : fungsi", "Jam : waktu = Termometer : suhu"],
-            ["Pekerja : hasil", "Petani : padi = Nelayan : ikan"],
-            ["Bahan : hasil", "Kayu : meja = Benang : kain"],
-            ["Bagian : keseluruhan", "Roda : mobil = Halaman : buku"],
+            ["4 dari 5 pengiriman terakhir tepat waktu", "Pengiriman berikutnya lebih berpeluang tepat waktu"],
+            ["Penjualan naik setiap cuaca panas", "Cuaca panas cenderung berkaitan dengan kenaikan penjualan"],
+            ["Dua variabel bergerak searah", "Ada korelasi, tetapi sebab-akibat perlu bukti tambahan"],
+            ["Satu pengamatan saja", "Belum cukup untuk generalisasi luas"],
           ],
+        },
+        example: {
+          question:
+            "Dalam empat Jumat terakhir, harga cabai selalu naik menjelang akhir pekan. Perkiraan paling berpeluang untuk Jumat berikutnya adalah…",
+          options: [
+            "Harga cabai pasti naik dua kali lipat.",
+            "Harga cabai pasti turun karena sudah terlalu tinggi.",
+            "Harga cabai cenderung naik menjelang akhir pekan, meskipun tidak menjamin pasti terjadi.",
+            "Harga cabai tidak akan berubah selamanya.",
+            "Harga cabai hanya dapat diprediksi dari data satu hari.",
+          ],
+          answer: "C",
+          explanation: "Pola berulang mendukung kecenderungan, tetapi induksi tidak memberi kepastian mutlak. Opsi yang terlalu pasti atau mengabaikan bukti tidak tepat.",
         },
       },
       {
-        heading: "Analitis (penalaran analitis & pola kalimat)",
+        heading: "Analitis (penalaran analitis)",
         bullets: [
           "Puzzle urutan/posisi: gambar posisi (kiri–kanan/nomor), tulis informasi pasti dulu, baru informasi bersyarat.",
           "Gunakan eliminasi opsi untuk soal “pasti benar” / “mungkin benar”.",
-          "Pola kalimat: cari kesepadanan struktur (subjek–predikat–objek–keterangan) antara kalimat soal dan opsi.",
+          "Periksa konsistensi setiap petunjuk; satu petunjuk yang dilanggar cukup untuk menyingkirkan opsi.",
           "Jangan berasumsi tambahan di luar teks - jawaban harus dapat dibuktikan dari informasi.",
         ],
         example: {
@@ -499,13 +512,13 @@ export const MATERIALS: readonly Material[] = [
         bullets: [
           "Target rata-rata ≤ 55 detik per soal verbal; tandai soal analitis panjang untuk dikerjakan belakangan.",
           "Tulis singkatan premis dengan simbol (P→Q) agar tidak tertukar.",
-          "Untuk analogi, tutup dulu opsi kedua dan tebak hubungan pasangan pertama.",
+          "Untuk penalaran induktif, tandai kata kunci peluang seperti “cenderung”, “mungkin”, atau “paling berpeluang” lalu singkirkan opsi mutlak.",
         ],
       },
     ],
     checklist: [
       "Bisa menyelesaikan silogisme dengan kuantor semua/sebagian/tidak ada",
-      "Bisa mengenali 5 jenis hubungan analogi",
+      "Bisa membedakan simpulan induktif probabilistik dari klaim pasti",
       "Bisa menyusun urutan posisi dari 4–6 petunjuk",
     ],
     battleTip: "Di arena 1v1, soal verbal lebih cepat diselesaikan dengan eliminasi opsi. Jangan terjebak membaca ulang semua opsi.",

@@ -2,11 +2,11 @@
 
 Repositori ini berisi website tryout SKD CPNS dengan duel 1v1 real-time (soal acak, lawan sungguhan, server-authoritative), bergaya visual bersih & hangat ala orange vibes dengan sentuhan ilustrasi tangan dan energi battle ala Mobile Legends.
 
-> **Status (23 Desember 2026): Task 01–08 dan Task 10 selesai; kode Task 09 (polish motion, error state, SEO/OG, QA otomatis, dokumentasi) selesai.** Database **Supabase remote sudah terhubung lewat `.env.local`** (proyek `ordekvbpjbikgmktjyok`, region `eu-central-1`, sertifikat `prod-ca-2021.crt`), seluruh migrasi `0001`–`0010` sudah terpasang, 260 soal ter-seed, RLS/realtime tervalidasi (`db:verify`), dan semua uji SQL berjalan di database tersebut. Yang belum: **deploy hosting publik (Vercel)** + smoke test URL publik + Lighthouse, karena di lingkungan ini tidak ada Vercel CLI/token, `.vercel`, maupun repo git - lihat [bagian Deploy](#deploy-produksi).
+> **Status (23 Desember 2026): Task 01–08 dan Task 10 selesai; kode Task 09 (polish motion, error state, SEO/OG, QA otomatis, dokumentasi) selesai.** Database **Supabase remote sudah terhubung lewat `.env.local`** (proyek `ordekvbpjbikgmktjyok`, region `eu-central-1`, sertifikat `prod-ca-2021.crt`), seluruh migrasi `0001`–`0010` sudah terpasang, 202 soal ter-seed, RLS/realtime tervalidasi (`db:verify`), dan semua uji SQL berjalan di database tersebut. Yang belum: **deploy hosting publik (Vercel)** + smoke test URL publik + Lighthouse, karena di lingkungan ini tidak ada Vercel CLI/token, `.vercel`, maupun repo git - lihat [bagian Deploy](#deploy-produksi).
 >
-> Bank soal selaras **KepmenPANRB Nomor 674 Tahun 2026**: **260 soal quiz-ready** (TWK 94, TIU 116, TKP 50) + 319 kandidat review; menu Bank Soal diganti **Pembelajaran** (`/pembelajaran`, `/pembelajaran/[slug]`, 10 materi; `/bank-soal` dialihkan permanen 308). Arena 1v1 berjalan penuh: `/lobby` → `/battle/[matchId]` dengan **ruang pemanasan 60 detik** (taunt, 16 emote, chat ≤140 karakter, tombol "Siap! ⚡") → arena battle → `/hasil/[matchId]` (hero, confetti, perbandingan skor, ringkasan TWK/TIU/TKP, review pembahasan). Ada `/peringkat` (top 100 dengan cache ±30 dtk), `/profil` + `/profil/riwayat`, auth lengkap (`/masuk`, `/daftar`, `/onboarding`, `/lupa-password`, `/atur-ulang-sandi`), **chat profil/DM** (`/chat`, `/chat/[username]`, badge belum dibaca di Header), serta tautan donasi Saweria di landing & footer dengan candaan **"mekbuk"**.
+> Bank soal selaras **KepmenPANRB Nomor 674 Tahun 2026**: **202 soal quiz-ready** (TWK 94, TIU 58, TKP 50) + 455 kandidat review; menu Bank Soal diganti **Pembelajaran** (`/pembelajaran`, `/pembelajaran/[slug]`, 10 materi; `/bank-soal` dialihkan permanen 308). Arena 1v1 berjalan penuh: `/lobby` → `/battle/[matchId]` dengan **ruang pemanasan 60 detik** (taunt, 16 emote, chat ≤140 karakter, tombol "Siap! ⚡") → arena battle → `/hasil/[matchId]` (hero, confetti, perbandingan skor, ringkasan TWK/TIU/TKP, review pembahasan). Ada `/peringkat` (top 100 dengan cache ±30 dtk), `/profil` + `/profil/riwayat`, auth lengkap (`/masuk`, `/daftar`, `/onboarding`, `/lupa-password`, `/atur-ulang-sandi`), **chat profil/DM** (`/chat`, `/chat/[username]`, badge belum dibaca di Header), serta tautan donasi Saweria di landing & footer dengan candaan **"mekbuk"**.
 >
-> **Verifikasi:** `validate_bank.py` lolos · `typecheck` & `lint` bersih · Vitest **130 test / 18 file** · `test:battle` **215 cek** · `test:task08` **70 cek** · `test:chat` **77 cek** · `build` sukses · E2E browser dua akun **32/32 cek DM + 13/13 cek ruang pemanasan** · audit responsif & a11y dasar **91/91 kombinasi**. Bukti lengkap: [`docs/QA_CHECKLIST.md`](docs/QA_CHECKLIST.md). Keterbatasan: [`docs/KNOWN_LIMITATIONS.md`](docs/KNOWN_LIMITATIONS.md). Akun QA: [`docs/QA_AKUN.md`](docs/QA_AKUN.md).
+> **Verifikasi:** `validate_bank.py` lolos · `typecheck` & `lint` bersih · Vitest **137 test / 19 file** · `test:battle` **215 cek** · `test:task08` **70 cek** · `test:chat` **77 cek** · `build` sukses · E2E browser dua akun **32/32 cek DM + 13/13 cek ruang pemanasan** · audit responsif & a11y dasar **91/91 kombinasi**. Bukti lengkap: [`docs/QA_CHECKLIST.md`](docs/QA_CHECKLIST.md). Keterbatasan: [`docs/KNOWN_LIMITATIONS.md`](docs/KNOWN_LIMITATIONS.md). Akun QA: [`docs/QA_AKUN.md`](docs/QA_AKUN.md).
 
 ---
 
@@ -21,15 +21,15 @@ scripts/
   build_bank.py                  # parser + cleaner + validator -> data/
   validate_bank.py               # cek konsistensi keluaran (exit 1 bila gagal)
   db-migrate.mjs                 # terapkan supabase/migrations berurutan (butuh DIRECT_URL)
-  seed-questions.mjs             # seed 260 soal quiz-ready ke Supabase (idempoten)
+  seed-questions.mjs             # seed 202 soal quiz-ready ke Supabase (idempoten)
   test-battle-engine.mjs         # uji SQL mesin battle (npm run test:battle, 215 cek)
   test-task08.mjs                # uji SQL hasil/peringkat/riwayat (npm run test:task08, 70 cek)
   test-dm-chat.mjs               # uji SQL DM chat & RLS (npm run test:chat, 77 cek)
   curation_2026.py               # soal kurasi orisinal kisi-kisi 2026
 data/
-  quiz-ready.json                # 260 soal siap pakai untuk battle + Pembelajaran
-  questions.json                 # 579 kandidat lengkap + status, issues, raw_text
-  review-queue.json              # 319 item review, 71 pembahasan tak cocok, 12 set figural
+  quiz-ready.json                # 202 soal siap pakai untuk battle + Pembelajaran
+  questions.json                 # 657 kandidat lengkap + status, issues, raw_text
+  review-queue.json              # 455 item review, 71 pembahasan tak cocok, 12 set figural
   taxonomy.json                  # kategori, tema, aspek & sub-aspek kisi-kisi 2026
   parse-report.json              # ringkasan mesin: isu, pemakaian gambar, dll.
   assets/images/                 # gambar soal siap pakai (disalin ke public/)
@@ -100,7 +100,7 @@ npm install
 cp .env.example .env.local     # isi kredensial Supabase (lihat komentar di dalamnya)
 
 npm run db:migrate             # terapkan supabase/migrations/0001–0010 (butuh DIRECT_URL)
-npm run seed:questions         # seed 260 soal quiz-ready ke Supabase (idempoten)
+npm run seed:questions         # seed 202 soal quiz-ready ke Supabase (idempoten)
 npm run db:verify              # opsional - cek skema, RLS, RPC, seed, realtime publication
 npm run test:battle            # uji SQL mesin battle (rollback; 215 cek)
 npm run test:task08            # uji SQL hasil, statistik, peringkat, riwayat (70 cek)
@@ -109,7 +109,7 @@ npm run test:chat              # uji SQL DM chat, RLS, rate limit (77 cek)
 npm run dev                    # buka http://localhost:3000
 ```
 
-- **Workspace ini**: `.env.local` (4 kunci Supabase: URL, publishable key, `DATABASE_URL`, `DIRECT_URL`) dan `prod-ca-2021.crt` sudah tersedia; database remote sudah termigrasi `0001`–`0010` + ter-seed 260 soal, sehingga `npm run db:migrate` akan melaporkan *"Semua migrasi sudah terpasang"*. `NEXT_PUBLIC_SITE_URL` belum diset (default `http://localhost:3000`).
+- **Workspace ini**: `.env.local` (4 kunci Supabase: URL, publishable key, `DATABASE_URL`, `DIRECT_URL`) dan `prod-ca-2021.crt` sudah tersedia; database remote sudah termigrasi `0001`–`0010` + ter-seed 202 soal, sehingga `npm run db:migrate` akan melaporkan *"Semua migrasi sudah terpasang"*. `NEXT_PUBLIC_SITE_URL` belum diset (default `http://localhost:3000`).
 - **Style guide hidup**: `/dev/ui` - hanya saat development; pada production build 404.
 - **Akun QA lokal**: `pemain1@flipflop.local` / `pemain2@flipflop.local`, password `Flipflop#2026` (lihat [`docs/QA_AKUN.md`](docs/QA_AKUN.md)). Jangan bawa ke produksi.
 - **Alur cepat**: `/lobby` (wajib login) → pilih mode & preset → "Cari Lawan" → `/battle/[id]` ruang pemanasan → arena → `/hasil/[id]`.
@@ -193,7 +193,7 @@ Pemain top 100 mendapat dekorasi avatar animasi `deco-01`…`deco-14` (`profiles
 | `mark_conversation_read` | `p_conversation_id` | Tandai pesan masuk belum dibaca sebagai terbaca. |
 | `get_player_stats` / `get_player_history_page` / `get_my_leaderboard_position` | (lihat migrasi `0008`) | Statistik, riwayat berfilter+pagination, posisi pemain login (termasuk di luar 100). |
 
-**State machine match**: `waiting` → `countdown` 60 dtk → (kedua `set_ready` atau waktu habis) `in_progress`/`answering` posisi 0 → (`kedua menjawab` atau `phase_ends_at + 750ms`) `reveal` 2,2 dtk → soal berikutnya → `finished`. Catch-up melompati soal terlewat (timeout 0 poin). Pemenang: skor → jumlah benar → total waktu lebih cepat → seri. Stok kurang di-clamp (`tkp`/`lengkap` 36, `campuran`/`lengkap` 101).
+**State machine match**: `waiting` → `countdown` 60 dtk → (kedua `set_ready` atau waktu habis) `in_progress`/`answering` posisi 0 → (`kedua menjawab` atau `phase_ends_at + 750ms`) `reveal` 2,2 dtk → soal berikutnya → `finished`. Catch-up melompati soal terlewat (timeout 0 poin). Pemenang: skor → jumlah benar → total waktu lebih cepat → seri. Stok kurang di-clamp (mode tunggal `lengkap`: TWK 94, TIU 58, TKP 50).
 
 **Realtime**: klien berlangganan `matches` (filter `id`), `match_chat` (INSERT filter `match_id`), dan `messages` (INSERT+UPDATE filter `conversation_id`); fallback polling 2/3/10 dtk. Event heartbeat (`last_seen`) diabaikan agar tidak memicu loop. RLS `select` hanya peserta/percakapan terkait.
 
@@ -215,22 +215,22 @@ python3 scripts/validate_bank.py   # harus berakhir "Semua pemeriksaan lolos ✓
 | Kategori | Kandidat | Quiz-ready | Review |
 |---|---:|---:|---:|
 | TWK - Tes Wawasan Kebangsaan | 199 | **94** | 105 |
-| TIU - Tes Intelegensia Umum | 268 | **116** | 152 |
-| TKP - Tes Karakteristik Pribadi | 112 | **50** | 62 |
-| **Total** | **579** | **260** | **319** |
+| TIU - Tes Intelegensia Umum | 310 | **58** | 252 |
+| TKP - Tes Karakteristik Pribadi | 148 | **50** | 98 |
+| **Total** | **657** | **202** | **455** |
 
 - **71** pembahasan tidak cocok dengan blok soal mana pun (disimpan terpisah).
 - **12 set gambar figural manual** (TIU-08 & TIU-09, 233 gambar) - tidak masuk bank teks.
-- **1.267 gambar** tersalin tanpa file hilang/orphan: 23 dilampirkan ke soal (6 soal quiz-ready), 233 untuk figural manual, 1.011 sisanya materi/header/dekorasi (tercatat, tidak dipakai).
-- **6 soal quiz-ready bergambar**: `TIU-02-Q001`, `TIU-02-Q002`, `TIU-02-Q015`, `TIU-04-Q014`, `TIU-10-Q001` (7 gambar), `TIU-11-Q006`.
-- **89 dari 260 soal quiz-ready tidak punya tag sumber**; **155 kandidat** ditandai `explanation_has_bad_symbols` (pembahasan dengan simbol aneh, non-kritis).
-- Tema belum punya soal siap: `TIU-01` (Pecahan & Desimal), `TIU-06` (Pola Bilangan), `TIU-08`/`TIU-09` (figural).
+- **1.267 gambar** tersalin tanpa file hilang/orphan: 23 dilampirkan ke kandidat soal (belum ada yang quiz-ready), 233 untuk figural manual, 1.011 sisanya materi/header/dekorasi (tercatat, tidak dipakai).
+- **0 soal quiz-ready bergambar**: seluruh soal siap saat ini berupa teks; gambar figural tetap di antrean manual.
+- **50 dari 202 soal quiz-ready tidak punya tag sumber**; **155 kandidat** ditandai `explanation_has_bad_symbols` (pembahasan dengan simbol aneh, non-kritis).
+- Tema belum punya soal siap: `TIU-08` dan `TIU-09` (figural, menunggu kurasi gambar manual).
 - Detail per tema, definisi tiap isu, dan skema field ada di [`docs/DATA_REPORT.md`](docs/DATA_REPORT.md); ringkasan keterbatasan di [`docs/KNOWN_LIMITATIONS.md`](docs/KNOWN_LIMITATIONS.md).
 
 ## Aturan Main
 
 - **Mode**: `campuran` (TWK+TIU+TKP) atau tunggal `twk` / `tiu` / `tkp`.
-- **Preset**: `cepat` = 20 soal (campuran 7/7/6) · `standar` = 50 soal (18/18/14) · `lengkap` = 110 soal (campuran 30/35/45; TKP di-clamp ke stok 36 → total 101; mode `tkp` → 36).
+- **Preset**: `cepat` = 20 soal (campuran 7/7/6) · `standar` = 50 soal (18/18/14) · `lengkap` = 110 soal (campuran 30/35/45; mode tunggal `lengkap` di-clamp ke stok: TWK 94, TIU 58, TKP 50).
 - **Ruang pemanasan**: setiap match dimulai dengan `countdown` 60 dtk; taunt/emote/teks ≤140 karakter; kedua pemain menekan "Siap!" → mulai lebih cepat.
 - **Waktu per soal**: TWK 45 dtk, TIU 60 dtk, TKP 60 dtk.
 - **Skor**: TWK/TIU benar 5, salah/kosong 0. TKP memakai skor per opsi bila `tkp_scores` tersedia; sementara ini hanya opsi `answer` = 5, lainnya 0.
@@ -245,11 +245,11 @@ python3 scripts/validate_bank.py   # harus berakhir "Semua pemeriksaan lolos ✓
 |---|---|---:|
 | `python3 scripts/validate_bank.py` | konsistensi & isi bank soal | - (lolos) |
 | `npm run typecheck` / `npm run lint` | TypeScript & ESLint | bersih |
-| `npm test` | unit test Vitest (termasuk `src/lib/chat/*.test.ts`) | 130 test / 18 file |
+| `npm test` | unit test Vitest (termasuk `src/lib/chat/*.test.ts` & `math-text.test.ts`) | 137 test / 19 file |
 | `npm run test:battle` | SQL: matchmaking, state machine, anti-bocor kunci, forfeit, leaderboard, RLS | 215 cek |
 | `npm run test:task08` | SQL: statistik, leaderboard, top 100, riwayat, 104 pemain | 70 cek |
 | `npm run test:chat` | SQL: DM RPC, normalisasi multi-baris, rate limit, RLS, realtime | 77 cek |
-| `npm run build` | build produksi Next.js | sukses (22 rute) |
+| `npm run build` | build produksi Next.js | sukses |
 | QA browser otomatis (Playwright) | 2 akun: DM realtime, badge, multi-baris, validasi, XSS, muat riwayat, mobile 375px, 404, self-chat | 32/32 cek |
 | QA browser otomatis ruang pemanasan | 2 akun: matchmaking → countdown, taunt, emote, teks, refresh, "Siap!" berdua, mobile 375px | 13/13 cek |
 | Audit responsif & a11y dasar | 13 rute × 7 lebar (360–1920px): overflow, h1, alt, label, nama kontrol | 91/91 kombinasi |
@@ -258,7 +258,7 @@ Laporan lengkap, item yang **belum** diverifikasi (Lighthouse, screen reader man
 
 ## Deploy Produksi
 
-**Database Supabase remote sudah siap dan termigrasi.** `.env.local` berisi `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`, `DATABASE_URL`, `DIRECT_URL` untuk proyek `ordekvbpjbikgmktjyok` (`aws-0-eu-central-1.pooler.supabase.com`), dengan `prod-ca-2021.crt` di root. Verifikasi 23 Des 2026: `npm run db:migrate` → *"Semua migrasi sudah terpasang"* (10 migrasi: `0001_core.sql` … `0010_dm_body_cleanup.sql`), `npm run db:verify` → semua pemeriksaan lolos (260 soal di `questions_public`, RLS aktif di 9 tabel inti, publikasi realtime memuat `matches`, `match_chat`, `conversations`, `messages`). Seluruh test SQL (`test:battle`, `test:task08`, `test:chat`) juga dijalankan terhadap database ini.
+**Database Supabase remote sudah siap dan termigrasi.** `.env.local` berisi `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`, `DATABASE_URL`, `DIRECT_URL` untuk proyek `ordekvbpjbikgmktjyok` (`aws-0-eu-central-1.pooler.supabase.com`), dengan `prod-ca-2021.crt` di root. Verifikasi 23 Des 2026: `npm run db:migrate` → *"Semua migrasi sudah terpasang"* (10 migrasi: `0001_core.sql` … `0010_dm_body_cleanup.sql`), `npm run db:verify` → semua pemeriksaan lolos (202 soal di `questions_public`, RLS aktif di 9 tabel inti, publikasi realtime memuat `matches`, `match_chat`, `conversations`, `messages`). Seluruh test SQL (`test:battle`, `test:task08`, `test:chat`) juga dijalankan terhadap database ini.
 
 **Yang belum: hosting publik.** Lingkungan ini tidak memiliki Vercel CLI/token, folder `.vercel`, maupun repo git. Langkah untuk operator:
 
@@ -272,7 +272,7 @@ Laporan lengkap, item yang **belum** diverifikasi (Lighthouse, screen reader man
 
 | # | Task | Estimasi | Status |
 |---|---|---|---|
-| 01 | [Data Layer & Seed Bank Soal](tasks/01-data-layer-dan-seed.md) | 0.5–1 hari | ✅ selesai (260 quiz-ready) |
+| 01 | [Data Layer & Seed Bank Soal](tasks/01-data-layer-dan-seed.md) | 0.5–1 hari | ✅ selesai (202 quiz-ready) |
 | 02 | [Setup Proyek & Design System](tasks/02-setup-proyek-dan-design-system.md) | 1 hari | ✅ selesai |
 | 03 | [Landing Page](tasks/03-landing-page.md) | 1–1.5 hari | ✅ selesai |
 | 04 | [Bank Soal → Pembelajaran](tasks/04-bank-soal.md) | 1–1.5 hari | ✅ selesai (diganti `/pembelajaran`; `/bank-soal` redirect 308) |
@@ -294,18 +294,18 @@ Laporan lengkap, item yang **belum** diverifikasi (Lighthouse, screen reader man
 ## Keterbatasan Data yang Wajib Diingat
 
 0. Nama produk **Flipflop** (logo resmi menyusul; placeholder doodle sementara). Merek/domain non-SKD di teks soal disanitasi menjadi "Flipflop"; `raw_text` OCR asli hanya untuk audit internal.
-1. Bank soal berasal dari **OCR** - dibersihkan konservatif (precision-first), bukan tanpa cela. 89 dari 260 soal quiz-ready tanpa tag sumber; 155 kandidat punya simbol aneh di pembahasan (non-kritis, dirender sebagai teks biasa).
+1. Bank soal berasal dari **OCR** - dibersihkan konservatif (precision-first), bukan tanpa cela. 50 dari 202 soal quiz-ready tanpa tag sumber; 155 kandidat punya simbol aneh di pembahasan (non-kritis, dirender sebagai teks biasa).
 2. Soal **figural** (TIU-08, TIU-09) hanya tersedia sebagai gambar; 12 set sedang dikurasi manual.
-3. Tema **TIU-01** dan **TIU-06** belum punya soal siap karena rumus rusak.
+3. Tema **TIU-08** dan **TIU-09** (figural) belum punya soal siap karena menunggu kurasi gambar manual.
 4. **TKP** baru memuat "pilihan terbaik" (skor 5); skor per opsi belum dipisah.
-5. **319 kandidat review** menunggu kurasi manusia; jumlah soal siap (260) cukup untuk preset `cepat` dan `standar`, dan `lengkap` dengan clamp.
+5. **455 kandidat review** menunggu kurasi manusia; jumlah soal siap (202) cukup untuk preset `cepat`, `standar`, dan `campuran`/`lengkap` (110 soal), sedangkan mode tunggal `lengkap` memakai clamp stok kategori.
 6. Situs ini **bukan situs resmi BKN/KemenPAN-RB** - disclaimer tampil di footer.
 
 Detail lengkap: [`docs/KNOWN_LIMITATIONS.md`](docs/KNOWN_LIMITATIONS.md).
 
 ## Backlog Setelah Rilis
 
-- Kurasi manual `data/review-queue.json` (319 item), terutama TKP skor per opsi, TIU-01, dan TIU-06.
+- Kurasi manual `data/review-queue.json` (455 item), terutama TKP skor per opsi dan set figural TIU-08/TIU-09.
 - Konversi 12 set figural manual menjadi soal gambar siap pakai.
-- Lengkapi tag sumber 89 soal & bersihkan simbol pada 155 pembahasan.
+- Lengkapi tag sumber 50 soal siap & bersihkan simbol pada 155 pembahasan kandidat.
 - Rating/season leaderboard, badge pencapaian, mode turnamen, fitur sosial lanjutan (edit/hapus pesan, blokir/lapor) dengan moderasi matang.

@@ -1020,6 +1020,30 @@ def main():
     curation_summary = apply_curation(all_candidates, taxonomy)
     print(f"[kurasi 2026] {curation_summary}")
 
+    # Susun ulang antrean review setelah kurasi (termasuk soal yang dikarantina
+    # dari quiz-ready karena tidak sesuai kisi-kisi 2026 / OCR rusak).
+    review_queue = []
+    for q in all_candidates:
+        if q["status"] != "review":
+            continue
+        review_queue.append({
+            "type": "question_candidate",
+            "id": q["id"],
+            "category": q["category"],
+            "theme_code": q["theme_code"],
+            "theme_name": q["theme_name"],
+            "status": "needs_review",
+            "issues": q["issues"],
+            "confidence": q["confidence"],
+            "stem": q["stem"],
+            "options": q["options"],
+            "answer": q["answer"],
+            "explanation": q["explanation"],
+            "pages": q["pages"],
+            "original_number": q["original_number"],
+            "raw_text": q["raw_text"],
+        })
+
     # ---------- ringkasan ----------
     by_cat = {}
     for cat in ("TWK", "TIU", "TKP"):

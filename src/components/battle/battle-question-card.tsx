@@ -2,6 +2,7 @@
 
 import * as React from "react";
 import { Check, Keyboard, Loader2 } from "lucide-react";
+import { MathText } from "@/components/questions/math-text";
 import { OptionButton } from "@/components/questions/option-button";
 import { QuestionImage } from "@/components/questions/question-image";
 import { Card } from "@/components/ui/card";
@@ -201,7 +202,7 @@ export function BattleQuestionCard({
       </div>
 
       <p className="mt-3 whitespace-pre-line break-words text-[17px] leading-[1.65] text-foreground sm:text-lg sm:leading-[1.62]">
-        {round.stem}
+        <MathText text={round.stem} />
       </p>
 
       {images.length > 0 ? (
@@ -231,7 +232,7 @@ export function BattleQuestionCard({
             <OptionButton
               key={letter}
               letter={letter}
-              label={label}
+              label={<MathText text={label} />}
               state={state}
               disabled={!canAnswer}
               aria-keyshortcuts={`${letter} ${NUMBER_KEYS[letter]}`}

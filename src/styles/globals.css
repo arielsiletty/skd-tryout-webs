@@ -584,3 +584,49 @@
     display: none !important;
   }
 }
+
+/* ==========================================================================
+   Notasi matematika teks soal (pecahan bertumpuk, bukan slash mentah)
+   ========================================================================== */
+.math-text {
+  white-space: pre-line;
+}
+
+.math-frac {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  margin: 0 0.14em;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.math-frac__whole {
+  margin-right: 0.12em;
+  font-size: 1em;
+}
+
+.math-frac__stack {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  font-size: 0.86em;
+  line-height: 1.05;
+  letter-spacing: 0;
+}
+
+.math-frac__num,
+.math-frac__den {
+  display: block;
+  padding: 0 0.18em;
+}
+
+.math-frac__bar {
+  display: block;
+  width: 100%;
+  height: 1.5px;
+  margin: 0.08em 0;
+  border-radius: 999px;
+  background: currentColor;
+}

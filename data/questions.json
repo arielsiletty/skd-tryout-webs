@@ -1,7 +1,7 @@
 {
  "meta": {
-  "count": 579,
-  "generated_at": "2026-12-19T16:01:41"
+  "count": 657,
+  "generated_at": "2026-12-23T05:52:12"
  },
  "questions": [
   {
@@ -5051,7 +5051,7 @@
     "E": "Karena menunjukkan peran aktif masyarakat mendukung kebijakan negara melawan terorisme."
    },
    "answer": "B",
-   "explanation": "Jawaban yang tepat adalah B. Melaporkan aktivitas teroris menunjukkan kesadaran warga untuk ikut menjaga keamanan dan ketertiban negara — inti sikap bela negara secara nonfisik. Opsi A, C, D, dan E sama-sama positif, tetapi lebih menekankan dukungan terhadap institusi atau kebijakan sehingga kurang menonjolkan kesadaran individu sebagai wujud bela negara.",
+   "explanation": "Jawaban yang tepat adalah B. Melaporkan aktivitas teroris menunjukkan kesadaran warga untuk ikut menjaga keamanan dan ketertiban negara - inti sikap bela negara secara nonfisik. Opsi A, C, D, dan E sama-sama positif, tetapi lebih menekankan dukungan terhadap institusi atau kebijakan sehingga kurang menonjolkan kesadaran individu sebagai wujud bela negara.",
    "source": null,
    "images": [],
    "confidence": 0.9,
@@ -7820,9 +7820,10 @@
     "assets/images/page_204_diag_2.png"
    ],
    "confidence": 0.9,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "option_order_nonstandard"
+    "option_order_nonstandard",
+    "ocr_text_unusable"
    ],
    "original_number": 1,
    "pages": [
@@ -7860,10 +7861,11 @@
     "assets/images/page_204_diag_2.png"
    ],
    "confidence": 0.96,
-   "status": "ready",
+   "status": "review",
    "issues": [
     "option_order_nonstandard",
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": 2,
    "pages": [
@@ -8396,9 +8398,10 @@
     "assets/images/page_207_diag_3.png"
    ],
    "confidence": 0.92,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "option_order_nonstandard"
+    "option_order_nonstandard",
+    "ocr_text_unusable"
    ],
    "original_number": 17,
    "pages": [
@@ -8736,9 +8739,10 @@
    "source": "TIU SKD 2025",
    "images": [],
    "confidence": 1.0,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "option_order_nonstandard"
+    "option_order_nonstandard",
+    "ocr_text_unusable"
    ],
    "original_number": 29,
    "pages": [
@@ -8774,9 +8778,10 @@
    "source": "TIU CPNS 2024",
    "images": [],
    "confidence": 1.0,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "option_order_nonstandard"
+    "option_order_nonstandard",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -8811,10 +8816,11 @@
    "source": "TIU CPNS 2024",
    "images": [],
    "confidence": 0.98,
-   "status": "ready",
+   "status": "review",
    "issues": [
     "option_order_nonstandard",
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -8911,7 +8917,7 @@
    "id": "TIU-03-Q001",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -8929,8 +8935,10 @@
    "source": "TIU SKD 2025",
    "images": [],
    "confidence": 0.84,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "kurikulum_2026_tidak_ada"
+   ],
    "original_number": null,
    "pages": [
     224
@@ -8946,7 +8954,7 @@
    "id": "TIU-03-Q002",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -8966,7 +8974,8 @@
    "confidence": 0.8,
    "status": "review",
    "issues": [
-    "option_contains_exam_tag"
+    "option_contains_exam_tag",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -8983,7 +8992,7 @@
    "id": "TIU-03-Q003",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -9001,8 +9010,10 @@
    "source": "TIU SKD 2025",
    "images": [],
    "confidence": 0.92,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "kurikulum_2026_tidak_ada"
+   ],
    "original_number": null,
    "pages": [
     224
@@ -9018,7 +9029,7 @@
    "id": "TIU-03-Q004",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -9036,8 +9047,10 @@
    "source": "TIU SKD 2025",
    "images": [],
    "confidence": 0.84,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "kurikulum_2026_tidak_ada"
+   ],
    "original_number": null,
    "pages": [
     224
@@ -9053,7 +9066,7 @@
    "id": "TIU-03-Q005",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -9071,8 +9084,10 @@
    "source": "TIU SKD 2025",
    "images": [],
    "confidence": 0.91,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "kurikulum_2026_tidak_ada"
+   ],
    "original_number": null,
    "pages": [
     224
@@ -9088,7 +9103,7 @@
    "id": "TIU-03-Q006",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -9106,9 +9121,10 @@
    "source": null,
    "images": [],
    "confidence": 0.74,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "no_source_tag"
+    "no_source_tag",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -9126,7 +9142,7 @@
    "id": "TIU-03-Q007",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -9148,7 +9164,8 @@
     "missing_option:D",
     "missing_option:E",
     "option_contains_exam_tag",
-    "no_source_tag"
+    "no_source_tag",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -9165,7 +9182,7 @@
    "id": "TIU-03-Q008",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -9186,7 +9203,8 @@
    "status": "review",
    "issues": [
     "no_source_tag",
-    "answer_missing"
+    "answer_missing",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -9203,7 +9221,7 @@
    "id": "TIU-03-Q009",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -9223,7 +9241,8 @@
    "confidence": 0.74,
    "status": "review",
    "issues": [
-    "stem_source_not_at_end"
+    "stem_source_not_at_end",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -9240,7 +9259,7 @@
    "id": "TIU-03-Q010",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -9262,7 +9281,8 @@
    "issues": [
     "stem_source_not_at_end",
     "answer_low_confidence",
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -9279,7 +9299,7 @@
    "id": "TIU-03-Q011",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -9300,7 +9320,8 @@
    "status": "review",
    "issues": [
     "stem_source_not_at_end",
-    "answer_missing"
+    "answer_missing",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -9317,7 +9338,7 @@
    "id": "TIU-03-Q012",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -9338,7 +9359,8 @@
    "status": "review",
    "issues": [
     "stem_source_not_at_end",
-    "answer_low_confidence"
+    "answer_low_confidence",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -9355,7 +9377,7 @@
    "id": "TIU-03-Q013",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -9375,7 +9397,8 @@
    "confidence": 0.95,
    "status": "review",
    "issues": [
-    "stem_has_embedded_source"
+    "stem_has_embedded_source",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -9393,7 +9416,7 @@
    "id": "TIU-03-Q014",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -9411,8 +9434,10 @@
    "source": "TIU SKD 2025",
    "images": [],
    "confidence": 0.84,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "kurikulum_2026_tidak_ada"
+   ],
    "original_number": 15,
    "pages": [
     226
@@ -9428,7 +9453,7 @@
    "id": "TIU-03-Q015",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -9446,8 +9471,10 @@
    "source": "TIU SKD 2025",
    "images": [],
    "confidence": 0.84,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "kurikulum_2026_tidak_ada"
+   ],
    "original_number": 16,
    "pages": [
     226
@@ -9463,7 +9490,7 @@
    "id": "TIU-03-Q016",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -9481,8 +9508,10 @@
    "source": "TIU SKD 2025",
    "images": [],
    "confidence": 0.84,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "kurikulum_2026_tidak_ada"
+   ],
    "original_number": 17,
    "pages": [
     226
@@ -9498,7 +9527,7 @@
    "id": "TIU-03-Q017",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -9516,8 +9545,10 @@
    "source": "TIU SKD 2025",
    "images": [],
    "confidence": 0.86,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "kurikulum_2026_tidak_ada"
+   ],
    "original_number": null,
    "pages": [
     226
@@ -9533,7 +9564,7 @@
    "id": "TIU-03-Q018",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -9551,8 +9582,10 @@
    "source": "TIU SKD 2025",
    "images": [],
    "confidence": 0.83,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "kurikulum_2026_tidak_ada"
+   ],
    "original_number": 19,
    "pages": [
     226
@@ -9568,7 +9601,7 @@
    "id": "TIU-03-Q019",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -9586,8 +9619,10 @@
    "source": "TIU SKD 2025",
    "images": [],
    "confidence": 0.85,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "kurikulum_2026_tidak_ada"
+   ],
    "original_number": null,
    "pages": [
     227
@@ -9603,7 +9638,7 @@
    "id": "TIU-03-Q020",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -9621,9 +9656,10 @@
    "source": null,
    "images": [],
    "confidence": 0.75,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "no_source_tag"
+    "no_source_tag",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -9640,7 +9676,7 @@
    "id": "TIU-03-Q021",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -9660,7 +9696,8 @@
    "confidence": 0.86,
    "status": "review",
    "issues": [
-    "stem_source_not_at_end"
+    "stem_source_not_at_end",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -9677,7 +9714,7 @@
    "id": "TIU-03-Q022",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -9697,7 +9734,8 @@
    "confidence": 0.76,
    "status": "review",
    "issues": [
-    "stem_source_not_at_end"
+    "stem_source_not_at_end",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -9714,7 +9752,7 @@
    "id": "TIU-03-Q023",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -9735,7 +9773,8 @@
    "issues": [
     "missing_options",
     "missing_option:E",
-    "stem_source_not_at_end"
+    "stem_source_not_at_end",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -9752,7 +9791,7 @@
    "id": "TIU-03-Q024",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -9772,7 +9811,8 @@
    "confidence": 0.76,
    "status": "review",
    "issues": [
-    "stem_source_not_at_end"
+    "stem_source_not_at_end",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -9789,7 +9829,7 @@
    "id": "TIU-03-Q025",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -9810,7 +9850,8 @@
    "status": "review",
    "issues": [
     "stem_has_embedded_source",
-    "stem_starts_with_source_fragment"
+    "stem_starts_with_source_fragment",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -9828,7 +9869,7 @@
    "id": "TIU-03-Q026",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -9846,8 +9887,10 @@
    "source": "TIU SKD 2025",
    "images": [],
    "confidence": 0.84,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "kurikulum_2026_tidak_ada"
+   ],
    "original_number": null,
    "pages": [
     228
@@ -9863,7 +9906,7 @@
    "id": "TIU-03-Q027",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -9881,8 +9924,10 @@
    "source": "TIU SKD 2025",
    "images": [],
    "confidence": 0.85,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "kurikulum_2026_tidak_ada"
+   ],
    "original_number": 28,
    "pages": [
     228
@@ -9898,7 +9943,7 @@
    "id": "TIU-03-Q028",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -9916,8 +9961,10 @@
    "source": "TIU SKD 2025",
    "images": [],
    "confidence": 0.89,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "kurikulum_2026_tidak_ada"
+   ],
    "original_number": 29,
    "pages": [
     228
@@ -9933,7 +9980,7 @@
    "id": "TIU-03-Q029",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -9951,8 +9998,10 @@
    "source": "TIU SKD 2025",
    "images": [],
    "confidence": 0.89,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "kurikulum_2026_tidak_ada"
+   ],
    "original_number": 30,
    "pages": [
     228
@@ -9968,7 +10017,7 @@
    "id": "TIU-03-Q030",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -9988,7 +10037,8 @@
    "confidence": 0.85,
    "status": "review",
    "issues": [
-    "option_contains_exam_tag"
+    "option_contains_exam_tag",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": 31,
    "pages": [
@@ -10006,7 +10056,7 @@
    "id": "TIU-03-Q031",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -10024,8 +10074,10 @@
    "source": "TIU SKD 2025",
    "images": [],
    "confidence": 0.9,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "kurikulum_2026_tidak_ada"
+   ],
    "original_number": null,
    "pages": [
     229
@@ -10041,7 +10093,7 @@
    "id": "TIU-03-Q032",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -10059,8 +10111,10 @@
    "source": "TIU SKD 2025",
    "images": [],
    "confidence": 0.74,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "kurikulum_2026_tidak_ada"
+   ],
    "original_number": 34,
    "pages": [
     229
@@ -10076,7 +10130,7 @@
    "id": "TIU-03-Q033",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -10094,8 +10148,10 @@
    "source": "TIU SKD 2025",
    "images": [],
    "confidence": 0.87,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "kurikulum_2026_tidak_ada"
+   ],
    "original_number": 35,
    "pages": [
     229
@@ -10111,7 +10167,7 @@
    "id": "TIU-03-Q034",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -10129,8 +10185,10 @@
    "source": "TIU SKD 2025",
    "images": [],
    "confidence": 0.82,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "kurikulum_2026_tidak_ada"
+   ],
    "original_number": 36,
    "pages": [
     229
@@ -10146,7 +10204,7 @@
    "id": "TIU-03-Q035",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -10164,9 +10222,10 @@
    "source": "TIU SKD 2025",
    "images": [],
    "confidence": 0.83,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -10183,7 +10242,7 @@
    "id": "TIU-03-Q036",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -10201,9 +10260,10 @@
    "source": null,
    "images": [],
    "confidence": 0.79,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "no_source_tag"
+    "no_source_tag",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -10220,7 +10280,7 @@
    "id": "TIU-03-Q037",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -10241,7 +10301,8 @@
    "status": "review",
    "issues": [
     "stem_has_embedded_source",
-    "stem_starts_with_source_fragment"
+    "stem_starts_with_source_fragment",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -10258,7 +10319,7 @@
    "id": "TIU-03-Q038",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -10278,7 +10339,8 @@
    "confidence": 0.9,
    "status": "review",
    "issues": [
-    "option_contains_exam_tag"
+    "option_contains_exam_tag",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -10295,7 +10357,7 @@
    "id": "TIU-03-Q039",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -10313,8 +10375,10 @@
    "source": "TIU CPNS 2024",
    "images": [],
    "confidence": 0.88,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "kurikulum_2026_tidak_ada"
+   ],
    "original_number": null,
    "pages": [
     230
@@ -10330,7 +10394,7 @@
    "id": "TIU-03-Q040",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -10348,8 +10412,10 @@
    "source": "TIU CPNS 2024",
    "images": [],
    "confidence": 0.92,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "kurikulum_2026_tidak_ada"
+   ],
    "original_number": null,
    "pages": [
     230
@@ -10365,7 +10431,7 @@
    "id": "TIU-03-Q041",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -10383,8 +10449,10 @@
    "source": "TIU CPNS 2024",
    "images": [],
    "confidence": 0.78,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "kurikulum_2026_tidak_ada"
+   ],
    "original_number": null,
    "pages": [
     230
@@ -10400,7 +10468,7 @@
    "id": "TIU-03-Q042",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -10418,8 +10486,10 @@
    "source": "TIU SKD 2024",
    "images": [],
    "confidence": 0.87,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "kurikulum_2026_tidak_ada"
+   ],
    "original_number": 5,
    "pages": [
     231
@@ -10435,7 +10505,7 @@
    "id": "TIU-03-Q043",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -10455,7 +10525,8 @@
    "confidence": 0.85,
    "status": "review",
    "issues": [
-    "option_contains_exam_tag"
+    "option_contains_exam_tag",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -10472,7 +10543,7 @@
    "id": "TIU-03-Q044",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -10490,8 +10561,10 @@
    "source": "TIU SKD 2024",
    "images": [],
    "confidence": 0.92,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "kurikulum_2026_tidak_ada"
+   ],
    "original_number": null,
    "pages": [
     231
@@ -10507,7 +10580,7 @@
    "id": "TIU-03-Q045",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -10525,8 +10598,10 @@
    "source": "TIU SKD 2024",
    "images": [],
    "confidence": 0.92,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "kurikulum_2026_tidak_ada"
+   ],
    "original_number": null,
    "pages": [
     231
@@ -10542,7 +10617,7 @@
    "id": "TIU-03-Q046",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -10562,7 +10637,8 @@
    "confidence": 0.73,
    "status": "review",
    "issues": [
-    "answer_low_confidence"
+    "answer_low_confidence",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -10579,7 +10655,7 @@
    "id": "TIU-03-Q047",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -10597,8 +10673,10 @@
    "source": "TIU SKD 2024",
    "images": [],
    "confidence": 0.83,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "kurikulum_2026_tidak_ada"
+   ],
    "original_number": null,
    "pages": [
     231
@@ -10614,7 +10692,7 @@
    "id": "TIU-03-Q048",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -10632,8 +10710,10 @@
    "source": "TIU SKD 2024",
    "images": [],
    "confidence": 0.83,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "kurikulum_2026_tidak_ada"
+   ],
    "original_number": null,
    "pages": [
     232
@@ -10649,7 +10729,7 @@
    "id": "TIU-03-Q049",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -10667,8 +10747,10 @@
    "source": "TIU SKD 2024",
    "images": [],
    "confidence": 0.85,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "kurikulum_2026_tidak_ada"
+   ],
    "original_number": null,
    "pages": [
     232
@@ -10684,7 +10766,7 @@
    "id": "TIU-03-Q050",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -10702,8 +10784,10 @@
    "source": "TIU SKD 2024",
    "images": [],
    "confidence": 0.86,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "kurikulum_2026_tidak_ada"
+   ],
    "original_number": null,
    "pages": [
     232
@@ -10719,7 +10803,7 @@
    "id": "TIU-03-Q051",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -10737,8 +10821,10 @@
    "source": "TIU CPNS 2024",
    "images": [],
    "confidence": 0.8,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "kurikulum_2026_tidak_ada"
+   ],
    "original_number": null,
    "pages": [
     232
@@ -10754,7 +10840,7 @@
    "id": "TIU-03-Q052",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -10772,9 +10858,10 @@
    "source": null,
    "images": [],
    "confidence": 0.75,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "no_source_tag"
+    "no_source_tag",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -10791,7 +10878,7 @@
    "id": "TIU-03-Q053",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -10809,9 +10896,10 @@
    "source": null,
    "images": [],
    "confidence": 0.7,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "no_source_tag"
+    "no_source_tag",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -10828,7 +10916,7 @@
    "id": "TIU-03-Q054",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -10848,7 +10936,8 @@
    "confidence": 0.84,
    "status": "review",
    "issues": [
-    "header_residue"
+    "header_residue",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -10866,7 +10955,7 @@
    "id": "TIU-03-Q055",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -10886,7 +10975,8 @@
    "status": "review",
    "issues": [
     "missing_options",
-    "missing_option:C"
+    "missing_option:C",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -10903,7 +10993,7 @@
    "id": "TIU-03-Q056",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -10921,8 +11011,10 @@
    "source": "TIU CPNS 2023",
    "images": [],
    "confidence": 0.97,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "kurikulum_2026_tidak_ada"
+   ],
    "original_number": null,
    "pages": [
     233
@@ -10938,7 +11030,7 @@
    "id": "TIU-03-Q057",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -10956,8 +11048,10 @@
    "source": "TIU CPNS 2023",
    "images": [],
    "confidence": 1.0,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "kurikulum_2026_tidak_ada"
+   ],
    "original_number": null,
    "pages": [
     233
@@ -10973,7 +11067,7 @@
    "id": "TIU-03-Q058",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -10991,9 +11085,10 @@
    "source": null,
    "images": [],
    "confidence": 0.88,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "no_source_tag"
+    "no_source_tag",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -11010,10 +11105,10 @@
    "id": "TIU-04-Q001",
    "category": "TIU",
    "theme_code": "TIU-04",
-   "theme_name": "Verbal: Analitis (Pola Kalimat)",
+   "theme_name": "Verbal: Penalaran Induktif Lanjutan",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
-   "sub_aspect": "Analitis",
+   "sub_aspect": "Penalaran Induktif",
    "type": "multiple_choice",
    "stem": "Siswa Flipflop mengerjakan soal SKD dengan teliti Kalimat yang mempunyai pola sama dengan pola tersebut adalah...",
    "options": {
@@ -11028,10 +11123,11 @@
    "source": null,
    "images": [],
    "confidence": 0.9,
-   "status": "ready",
+   "status": "review",
    "issues": [
     "no_source_tag",
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -11048,10 +11144,10 @@
    "id": "TIU-04-Q002",
    "category": "TIU",
    "theme_code": "TIU-04",
-   "theme_name": "Verbal: Analitis (Pola Kalimat)",
+   "theme_name": "Verbal: Penalaran Induktif Lanjutan",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
-   "sub_aspect": "Analitis",
+   "sub_aspect": "Penalaran Induktif",
    "type": "multiple_choice",
    "stem": "Perajin mebel membuat kurs Kalimat yang mempunyai pola",
    "options": {
@@ -11066,9 +11162,10 @@
    "source": null,
    "images": [],
    "confidence": 0.85,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "no_source_tag"
+    "no_source_tag",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -11085,10 +11182,10 @@
    "id": "TIU-04-Q003",
    "category": "TIU",
    "theme_code": "TIU-04",
-   "theme_name": "Verbal: Analitis (Pola Kalimat)",
+   "theme_name": "Verbal: Penalaran Induktif Lanjutan",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
-   "sub_aspect": "Analitis",
+   "sub_aspect": "Penalaran Induktif",
    "type": "multiple_choice",
    "stem": "Ruang tamu rumah itu beralaskan tikar. Kalimat yang berpola sama dengan pola tersebut adalah...",
    "options": {
@@ -11103,9 +11200,10 @@
    "source": null,
    "images": [],
    "confidence": 0.9,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "no_source_tag"
+    "no_source_tag",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -11122,10 +11220,10 @@
    "id": "TIU-04-Q004",
    "category": "TIU",
    "theme_code": "TIU-04",
-   "theme_name": "Verbal: Analitis (Pola Kalimat)",
+   "theme_name": "Verbal: Penalaran Induktif Lanjutan",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
-   "sub_aspect": "Analitis",
+   "sub_aspect": "Penalaran Induktif",
    "type": "multiple_choice",
    "stem": "",
    "options": {
@@ -11145,7 +11243,8 @@
     "missing_option:D",
     "short_stem",
     "no_source_tag",
-    "answer_low_confidence"
+    "answer_low_confidence",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -11162,10 +11261,10 @@
    "id": "TIU-04-Q005",
    "category": "TIU",
    "theme_code": "TIU-04",
-   "theme_name": "Verbal: Analitis (Pola Kalimat)",
+   "theme_name": "Verbal: Penalaran Induktif Lanjutan",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
-   "sub_aspect": "Analitis",
+   "sub_aspect": "Penalaran Induktif",
    "type": "multiple_choice",
    "stem": "Kalimat yang berpola sama dengan pola tersebut adalah",
    "options": {
@@ -11180,9 +11279,10 @@
    "source": null,
    "images": [],
    "confidence": 0.82,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "no_source_tag"
+    "no_source_tag",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -11199,10 +11299,10 @@
    "id": "TIU-04-Q006",
    "category": "TIU",
    "theme_code": "TIU-04",
-   "theme_name": "Verbal: Analitis (Pola Kalimat)",
+   "theme_name": "Verbal: Penalaran Induktif Lanjutan",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
-   "sub_aspect": "Analitis",
+   "sub_aspect": "Penalaran Induktif",
    "type": "multiple_choice",
    "stem": "Pak direktur telah menandatangani surat perjanjian pada pertemuan kerja sama dengan pihak perusahaan luar negeri Kalimat yang berpola sama dengan pola tersebut adalah BED NA AA NA Braga",
    "options": {
@@ -11220,7 +11320,8 @@
    "status": "review",
    "issues": [
     "many_short_garbled_tokens",
-    "no_source_tag"
+    "no_source_tag",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -11238,10 +11339,10 @@
    "id": "TIU-04-Q007",
    "category": "TIU",
    "theme_code": "TIU-04",
-   "theme_name": "Verbal: Analitis (Pola Kalimat)",
+   "theme_name": "Verbal: Penalaran Induktif Lanjutan",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
-   "sub_aspect": "Analitis",
+   "sub_aspect": "Penalaran Induktif",
    "type": "multiple_choice",
    "stem": "Paman masih menanyakan aku soal tawaran kerja itu saat kami bertemu di rumahku. Kalimat yang berpola sama dengan pola tersebut, melainkan adalah...",
    "options": {
@@ -11256,9 +11357,10 @@
    "source": null,
    "images": [],
    "confidence": 0.9,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "no_source_tag"
+    "no_source_tag",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -11275,10 +11377,10 @@
    "id": "TIU-04-Q008",
    "category": "TIU",
    "theme_code": "TIU-04",
-   "theme_name": "Verbal: Analitis (Pola Kalimat)",
+   "theme_name": "Verbal: Penalaran Induktif Lanjutan",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
-   "sub_aspect": "Analitis",
+   "sub_aspect": "Penalaran Induktif",
    "type": "multiple_choice",
    "stem": "Nelayan menangkap ikan di laut. Pola kalimat di atas sama dengan pola kalimat berikut, kecuali",
    "options": {
@@ -11293,9 +11395,10 @@
    "source": null,
    "images": [],
    "confidence": 0.9,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "no_source_tag"
+    "no_source_tag",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -11312,10 +11415,10 @@
    "id": "TIU-04-Q009",
    "category": "TIU",
    "theme_code": "TIU-04",
-   "theme_name": "Verbal: Analitis (Pola Kalimat)",
+   "theme_name": "Verbal: Penalaran Induktif Lanjutan",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
-   "sub_aspect": "Analitis",
+   "sub_aspect": "Penalaran Induktif",
    "type": "multiple_choice",
    "stem": "Saat kunjungannya ke SMA Negeri 1, Pak Doni dan rekannya sangat ceria Pola urutan unsur fungsi dalam at di atas terdapat juga dalam kalimat",
    "options": {
@@ -11330,9 +11433,10 @@
    "source": null,
    "images": [],
    "confidence": 0.83,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "no_source_tag"
+    "no_source_tag",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -11349,10 +11453,10 @@
    "id": "TIU-04-Q010",
    "category": "TIU",
    "theme_code": "TIU-04",
-   "theme_name": "Verbal: Analitis (Pola Kalimat)",
+   "theme_name": "Verbal: Penalaran Induktif Lanjutan",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
-   "sub_aspect": "Analitis",
+   "sub_aspect": "Penalaran Induktif",
    "type": "multiple_choice",
    "stem": "Pola kalimat Masvarakar desa Sukasava sedang menjalankan perayaan di balai desa. Sama dengan pola kalimat",
    "options": {
@@ -11367,9 +11471,10 @@
    "source": null,
    "images": [],
    "confidence": 0.81,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "no_source_tag"
+    "no_source_tag",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -11386,10 +11491,10 @@
    "id": "TIU-04-Q011",
    "category": "TIU",
    "theme_code": "TIU-04",
-   "theme_name": "Verbal: Analitis (Pola Kalimat)",
+   "theme_name": "Verbal: Penalaran Induktif Lanjutan",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
-   "sub_aspect": "Analitis",
+   "sub_aspect": "Penalaran Induktif",
    "type": "multiple_choice",
    "stem": "Kualitas sumber dava manusia yang tangguh, unggul. kreatif. dan berdaya saing tinggi merupakan aset yang sangar penting. Kalimat di atas berpola serupa dengan kalimat, kecuali..",
    "options": {
@@ -11409,7 +11514,8 @@
    "issues": [
     "missing_options",
     "missing_option:E",
-    "no_source_tag"
+    "no_source_tag",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -11426,10 +11532,10 @@
    "id": "TIU-04-Q012",
    "category": "TIU",
    "theme_code": "TIU-04",
-   "theme_name": "Verbal: Analitis (Pola Kalimat)",
+   "theme_name": "Verbal: Penalaran Induktif Lanjutan",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
-   "sub_aspect": "Analitis",
+   "sub_aspect": "Penalaran Induktif",
    "type": "multiple_choice",
    "stem": "Keterlibatan nega i pemimpinnya menjadi banyak dikecam tan di mana USA ara sekutu dalam perang di Afgan a-nc Kedua gerbong rusak bagian belakangnya Kalimat tersebut menggunakan pola yang sama dengan pola kalimat..",
    "options": {
@@ -11450,7 +11556,8 @@
    "issues": [
     "many_short_garbled_tokens",
     "option_too_long",
-    "no_source_tag"
+    "no_source_tag",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -11467,10 +11574,10 @@
    "id": "TIU-04-Q013",
    "category": "TIU",
    "theme_code": "TIU-04",
-   "theme_name": "Verbal: Analitis (Pola Kalimat)",
+   "theme_name": "Verbal: Penalaran Induktif Lanjutan",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
-   "sub_aspect": "Analitis",
+   "sub_aspect": "Penalaran Induktif",
    "type": "multiple_choice",
    "stem": "Perayaan bulan suci Ramadan ini bertepatan pada perayaan setahun meninggalnya nenek saya. Kalimat di atas memiliki pola yang sama dengan kalimat-kalimat berikut",
    "options": {
@@ -11491,7 +11598,8 @@
     "missing_options",
     "missing_option:B",
     "no_source_tag",
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -11508,10 +11616,10 @@
    "id": "TIU-04-Q014",
    "category": "TIU",
    "theme_code": "TIU-04",
-   "theme_name": "Verbal: Analitis (Pola Kalimat)",
+   "theme_name": "Verbal: Penalaran Induktif Lanjutan",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
-   "sub_aspect": "Analitis",
+   "sub_aspect": "Penalaran Induktif",
    "type": "multiple_choice",
    "stem": "Sebelum mendirikan pabrik itu, Pak Yanto adalah seorang tukang ojek di desanya Kalimat yang memiliki pola sama dengan kalimat tersebut adalah",
    "options": {
@@ -11528,10 +11636,11 @@
     "assets/images/page_249_diag_1.png"
    ],
    "confidence": 0.9,
-   "status": "ready",
+   "status": "review",
    "issues": [
     "no_source_tag",
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -11549,10 +11658,10 @@
    "id": "TIU-04-Q015",
    "category": "TIU",
    "theme_code": "TIU-04",
-   "theme_name": "Verbal: Analitis (Pola Kalimat)",
+   "theme_name": "Verbal: Penalaran Induktif Lanjutan",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
-   "sub_aspect": "Analitis",
+   "sub_aspect": "Penalaran Induktif",
    "type": "multiple_choice",
    "stem": "Di bawah ini kalimat yang berpola S-P-O adalah",
    "options": {
@@ -11567,10 +11676,11 @@
    "source": null,
    "images": [],
    "confidence": 0.82,
-   "status": "ready",
+   "status": "review",
    "issues": [
     "no_source_tag",
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -11587,10 +11697,10 @@
    "id": "TIU-04-Q016",
    "category": "TIU",
    "theme_code": "TIU-04",
-   "theme_name": "Verbal: Analitis (Pola Kalimat)",
+   "theme_name": "Verbal: Penalaran Induktif Lanjutan",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
-   "sub_aspect": "Analitis",
+   "sub_aspect": "Penalaran Induktif",
    "type": "multiple_choice",
    "stem": "Malam hari Amir menjemur pakaian di pekarangan rumahnya Pola kalimat di alah...",
    "options": {
@@ -11608,7 +11718,8 @@
    "status": "review",
    "issues": [
     "option_too_long",
-    "no_source_tag"
+    "no_source_tag",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -11625,10 +11736,10 @@
    "id": "TIU-04-Q017",
    "category": "TIU",
    "theme_code": "TIU-04",
-   "theme_name": "Verbal: Analitis (Pola Kalimat)",
+   "theme_name": "Verbal: Penalaran Induktif Lanjutan",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
-   "sub_aspect": "Analitis",
+   "sub_aspect": "Penalaran Induktif",
    "type": "multiple_choice",
    "stem": "Kalimat di bawah ini yang memenuhi kaidah pola kalimat dasar S-P-Pelengkap. kecuali",
    "options": {
@@ -11643,9 +11754,10 @@
    "source": null,
    "images": [],
    "confidence": 0.82,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "no_source_tag"
+    "no_source_tag",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": null,
    "pages": [
@@ -11662,10 +11774,10 @@
    "id": "TIU-04-Q018",
    "category": "TIU",
    "theme_code": "TIU-04",
-   "theme_name": "Verbal: Analitis (Pola Kalimat)",
+   "theme_name": "Verbal: Penalaran Induktif Lanjutan",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
-   "sub_aspect": "Analitis",
+   "sub_aspect": "Penalaran Induktif",
    "type": "multiple_choice",
    "stem": "Di saat banyak robot yang dibuat oleh beberapa negara adidaya telah menjelajahi permukaan bulan, banyak peneliti di Indonesia sedang meneliti kehidupan laut melalui kapal selam yang sudah dimodifikasi untuk perjalanan bawah laut. Kalimat di bawah ini yang sepola dengan kalimat diatas adalah.",
    "options": {
@@ -11680,9 +11792,10 @@
    "source": null,
    "images": [],
    "confidence": 0.9,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "no_source_tag"
+    "no_source_tag",
+    "kurikulum_2026_tidak_ada"
    ],
    "original_number": 20,
    "pages": [
@@ -11717,8 +11830,10 @@
    "source": "TIU SKD 2025",
    "images": [],
    "confidence": 1.0,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "ocr_text_unusable"
+   ],
    "original_number": null,
    "pages": [
     263
@@ -11903,8 +12018,10 @@
    "source": "TIU CPNS 2024",
    "images": [],
    "confidence": 1.0,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "ocr_text_unusable"
+   ],
    "original_number": null,
    "pages": [
     264
@@ -11938,8 +12055,10 @@
    "source": "TIU CPNS 2024",
    "images": [],
    "confidence": 1.0,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "ocr_text_unusable"
+   ],
    "original_number": null,
    "pages": [
     264,
@@ -11974,8 +12093,10 @@
    "source": "TIU CPNS 2024",
    "images": [],
    "confidence": 1.0,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "ocr_text_unusable"
+   ],
    "original_number": null,
    "pages": [
     265
@@ -12009,8 +12130,10 @@
    "source": "TIU CPNS 2024",
    "images": [],
    "confidence": 1.0,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "ocr_text_unusable"
+   ],
    "original_number": 11,
    "pages": [
     265
@@ -12044,8 +12167,10 @@
    "source": "TIU SKD 2024",
    "images": [],
    "confidence": 1.0,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "ocr_text_unusable"
+   ],
    "original_number": 12,
    "pages": [
     265
@@ -12079,9 +12204,10 @@
    "source": "TIU SKD 2024",
    "images": [],
    "confidence": 1.0,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -12117,9 +12243,10 @@
    "source": "TIU CPNS 2023",
    "images": [],
    "confidence": 1.0,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": 15,
    "pages": [
@@ -12193,9 +12320,10 @@
    "source": null,
    "images": [],
    "confidence": 0.9,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "no_source_tag"
+    "no_source_tag",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -12230,10 +12358,11 @@
    "source": null,
    "images": [],
    "confidence": 0.9,
-   "status": "ready",
+   "status": "review",
    "issues": [
     "no_source_tag",
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -12268,10 +12397,11 @@
    "source": null,
    "images": [],
    "confidence": 0.9,
-   "status": "ready",
+   "status": "review",
    "issues": [
     "no_source_tag",
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -12307,9 +12437,10 @@
    "source": null,
    "images": [],
    "confidence": 0.9,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "no_source_tag"
+    "no_source_tag",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -12344,10 +12475,11 @@
    "source": null,
    "images": [],
    "confidence": 0.9,
-   "status": "ready",
+   "status": "review",
    "issues": [
     "no_source_tag",
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -12422,10 +12554,11 @@
    "source": null,
    "images": [],
    "confidence": 0.9,
-   "status": "ready",
+   "status": "review",
    "issues": [
     "no_source_tag",
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -12460,10 +12593,11 @@
    "source": null,
    "images": [],
    "confidence": 0.9,
-   "status": "ready",
+   "status": "review",
    "issues": [
     "no_source_tag",
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -12498,10 +12632,11 @@
    "source": null,
    "images": [],
    "confidence": 0.9,
-   "status": "ready",
+   "status": "review",
    "issues": [
     "no_source_tag",
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -13702,8 +13837,10 @@
    "source": "TIU SKD 2025",
    "images": [],
    "confidence": 0.94,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "ocr_text_unusable"
+   ],
    "original_number": null,
    "pages": [
     300
@@ -13737,8 +13874,10 @@
    "source": "TIU SKD 2025",
    "images": [],
    "confidence": 0.94,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "ocr_text_unusable"
+   ],
    "original_number": null,
    "pages": [
     300
@@ -13809,8 +13948,10 @@
    "source": "TIU SKD 2025",
    "images": [],
    "confidence": 0.92,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "ocr_text_unusable"
+   ],
    "original_number": null,
    "pages": [
     301
@@ -13882,9 +14023,10 @@
    "source": "TIU CPNS 2024",
    "images": [],
    "confidence": 0.94,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "option_order_nonstandard"
+    "option_order_nonstandard",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -14032,9 +14174,10 @@
    "source": "TIU CPNS 2024",
    "images": [],
    "confidence": 1.0,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "option_order_nonstandard"
+    "option_order_nonstandard",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -14069,10 +14212,11 @@
    "source": "TIU CPNS 2024",
    "images": [],
    "confidence": 0.98,
-   "status": "ready",
+   "status": "review",
    "issues": [
     "option_order_nonstandard",
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -14183,9 +14327,10 @@
    "source": "TIU SKD 2028",
    "images": [],
    "confidence": 0.99,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -14262,9 +14407,10 @@
    "source": "TIU SKD 2024",
    "images": [],
    "confidence": 0.93,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "option_order_nonstandard"
+    "option_order_nonstandard",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -14338,9 +14484,10 @@
    "source": "TIU SKD 2024",
    "images": [],
    "confidence": 1.0,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "option_order_nonstandard"
+    "option_order_nonstandard",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -14530,9 +14677,10 @@
    "source": "TIU CPNS 2024",
    "images": [],
    "confidence": 0.96,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "option_order_nonstandard"
+    "option_order_nonstandard",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -14605,9 +14753,10 @@
    "source": "TIU CPNS 2024",
    "images": [],
    "confidence": 1.0,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "option_order_nonstandard"
+    "option_order_nonstandard",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -14642,9 +14791,10 @@
    "source": "TIU CPNS 2024",
    "images": [],
    "confidence": 0.9,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "option_order_nonstandard"
+    "option_order_nonstandard",
+    "ocr_text_unusable"
    ],
    "original_number": 29,
    "pages": [
@@ -14832,9 +14982,10 @@
    "source": "TIU SKD 2025",
    "images": [],
    "confidence": 0.96,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": 34,
    "pages": [
@@ -15037,8 +15188,10 @@
     "assets/images/page_370_diag_7.png"
    ],
    "confidence": 1.0,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "ocr_text_unusable"
+   ],
    "original_number": null,
    "pages": [
     370
@@ -15165,9 +15318,10 @@
    "source": "TIU CPNS 2024",
    "images": [],
    "confidence": 1.0,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": 5,
    "pages": [
@@ -15202,9 +15356,10 @@
    "source": "TIU CPNS 2024",
    "images": [],
    "confidence": 1.0,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": 6,
    "pages": [
@@ -15239,9 +15394,10 @@
    "source": "TIU CPNS 2024",
    "images": [],
    "confidence": 1.0,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": 7,
    "pages": [
@@ -15512,10 +15668,11 @@
    "source": null,
    "images": [],
    "confidence": 0.9,
-   "status": "ready",
+   "status": "review",
    "issues": [
     "no_source_tag",
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": 15,
    "pages": [
@@ -15551,10 +15708,11 @@
    "source": null,
    "images": [],
    "confidence": 0.89,
-   "status": "ready",
+   "status": "review",
    "issues": [
     "no_source_tag",
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -15589,10 +15747,11 @@
    "source": null,
    "images": [],
    "confidence": 0.89,
-   "status": "ready",
+   "status": "review",
    "issues": [
     "no_source_tag",
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -15627,9 +15786,10 @@
    "source": null,
    "images": [],
    "confidence": 0.84,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "no_source_tag"
+    "no_source_tag",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -15703,9 +15863,10 @@
    "source": null,
    "images": [],
    "confidence": 0.9,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "no_source_tag"
+    "no_source_tag",
+    "ocr_text_unusable"
    ],
    "original_number": 20,
    "pages": [
@@ -15816,9 +15977,10 @@
    "source": null,
    "images": [],
    "confidence": 0.9,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "no_source_tag"
+    "no_source_tag",
+    "ocr_text_unusable"
    ],
    "original_number": 23,
    "pages": [
@@ -16053,9 +16215,10 @@
    "source": null,
    "images": [],
    "confidence": 0.84,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "no_source_tag"
+    "no_source_tag",
+    "ocr_text_unusable"
    ],
    "original_number": 30,
    "pages": [
@@ -16091,9 +16254,10 @@
    "source": null,
    "images": [],
    "confidence": 0.85,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "no_source_tag"
+    "no_source_tag",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -16380,9 +16544,10 @@
     "assets/images/page_394_diag_1.png"
    ],
    "confidence": 0.98,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": 2,
    "pages": [
@@ -16713,10 +16878,11 @@
    "source": null,
    "images": [],
    "confidence": 0.9,
-   "status": "ready",
+   "status": "review",
    "issues": [
     "no_source_tag",
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": 14,
    "pages": [
@@ -16830,9 +16996,10 @@
    "source": "TIU CPNS 2024",
    "images": [],
    "confidence": 1.0,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -16907,9 +17074,10 @@
    "source": "TKP SKD 2025",
    "images": [],
    "confidence": 0.95,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -16944,9 +17112,10 @@
    "source": "TKP SKD 2025",
    "images": [],
    "confidence": 0.91,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -17061,9 +17230,10 @@
    "source": "TKP CPNS 2024",
    "images": [],
    "confidence": 0.96,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": 7,
    "pages": [
@@ -17098,9 +17268,10 @@
    "source": "TKP CPNS 2024",
    "images": [],
    "confidence": 0.91,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": 8,
    "pages": [
@@ -17255,9 +17426,10 @@
    "source": "TKP CPNS 2024",
    "images": [],
    "confidence": 0.96,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -17292,10 +17464,11 @@
    "source": null,
    "images": [],
    "confidence": 0.9,
-   "status": "ready",
+   "status": "review",
    "issues": [
     "no_source_tag",
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -17330,10 +17503,11 @@
    "source": null,
    "images": [],
    "confidence": 0.9,
-   "status": "ready",
+   "status": "review",
    "issues": [
     "no_source_tag",
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -17368,8 +17542,10 @@
    "source": "TKP CPNS 2023",
    "images": [],
    "confidence": 0.93,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "ocr_text_unusable"
+   ],
    "original_number": null,
    "pages": [
     416,
@@ -17404,8 +17580,10 @@
    "source": "TKP CPNS 2023",
    "images": [],
    "confidence": 0.94,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "ocr_text_unusable"
+   ],
    "original_number": 17,
    "pages": [
     417
@@ -17439,10 +17617,11 @@
    "source": null,
    "images": [],
    "confidence": 0.88,
-   "status": "ready",
+   "status": "review",
    "issues": [
     "no_source_tag",
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": 18,
    "pages": [
@@ -17477,10 +17656,11 @@
    "source": null,
    "images": [],
    "confidence": 0.89,
-   "status": "ready",
+   "status": "review",
    "issues": [
     "no_source_tag",
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": 19,
    "pages": [
@@ -17555,8 +17735,10 @@
    "source": "TKP SKD 2025",
    "images": [],
    "confidence": 0.97,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "ocr_text_unusable"
+   ],
    "original_number": null,
    "pages": [
     431
@@ -17590,9 +17772,10 @@
    "source": "TKP SKD 2025",
    "images": [],
    "confidence": 0.98,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -17669,8 +17852,10 @@
    "source": "TKP SKD 2024",
    "images": [],
    "confidence": 0.92,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "ocr_text_unusable"
+   ],
    "original_number": null,
    "pages": [
     432
@@ -18187,9 +18372,10 @@
    "source": "TKP SKD 2025",
    "images": [],
    "confidence": 0.94,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -18224,9 +18410,10 @@
    "source": "TKP SKD 2025",
    "images": [],
    "confidence": 0.94,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -18340,9 +18527,10 @@
    "source": "TKP SKD 2024",
    "images": [],
    "confidence": 0.92,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": 6,
    "pages": [
@@ -18419,9 +18607,10 @@
    "source": "TKP SKD 2024",
    "images": [],
    "confidence": 0.98,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": 8,
    "pages": [
@@ -18533,9 +18722,10 @@
    "source": "TKP SKD 2024",
    "images": [],
    "confidence": 0.96,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -18570,9 +18760,10 @@
    "source": "TKP SKD 2024",
    "images": [],
    "confidence": 0.93,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -18797,9 +18988,10 @@
    "source": "TKP SKD 2023",
    "images": [],
    "confidence": 0.91,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -18834,9 +19026,10 @@
    "source": "TKP SKD 2025",
    "images": [],
    "confidence": 0.96,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -18908,9 +19101,10 @@
    "source": "TKP SKD 2025",
    "images": [],
    "confidence": 0.9,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -19137,8 +19331,10 @@
    "source": "TKP SKD 2024",
    "images": [],
    "confidence": 0.96,
-   "status": "ready",
-   "issues": [],
+   "status": "review",
+   "issues": [
+    "ocr_text_unusable"
+   ],
    "original_number": 10,
    "pages": [
     466,
@@ -19211,9 +19407,10 @@
    "source": "TKP SKD 2024",
    "images": [],
    "confidence": 0.89,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": 12,
    "pages": [
@@ -19719,9 +19916,10 @@
    "source": "TKP SKD 2024",
    "images": [],
    "confidence": 0.97,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -19756,9 +19954,10 @@
    "source": "TKP SKD 2024",
    "images": [],
    "confidence": 1.0,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": 11,
    "pages": [
@@ -19793,9 +19992,10 @@
    "source": "TKP SKD 2024",
    "images": [],
    "confidence": 0.98,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": 12,
    "pages": [
@@ -19869,9 +20069,10 @@
    "source": "TKP SKD 2024",
    "images": [],
    "confidence": 0.96,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": 14,
    "pages": [
@@ -20024,9 +20225,10 @@
    "source": "TKP SKD 2023",
    "images": [],
    "confidence": 0.91,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": 18,
    "pages": [
@@ -20062,9 +20264,10 @@
    "source": "TKP SKD 2023",
    "images": [],
    "confidence": 1.0,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -20262,9 +20465,10 @@
    "source": "TKP SKD 2024",
    "images": [],
    "confidence": 0.94,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": 7,
    "pages": [
@@ -20457,9 +20661,10 @@
    "source": "TKP SKD 2024",
    "images": [],
    "confidence": 0.89,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": 12,
    "pages": [
@@ -20535,9 +20740,10 @@
    "source": "TKP SKD 2023",
    "images": [],
    "confidence": 0.94,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": null,
    "pages": [
@@ -20610,9 +20816,10 @@
    "source": "TKP SKD 2023",
    "images": [],
    "confidence": 1.0,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": 17,
    "pages": [
@@ -20647,9 +20854,10 @@
    "source": "TKP SKD 2023",
    "images": [],
    "confidence": 0.95,
-   "status": "ready",
+   "status": "review",
    "issues": [
-    "explanation_has_bad_symbols"
+    "explanation_has_bad_symbols",
+    "ocr_text_unusable"
    ],
    "original_number": 18,
    "pages": [
@@ -20680,7 +20888,7 @@
     "E": "Mengutamakan kepentingan daerah masing-masing"
    },
    "answer": "B",
-   "explanation": "Jawaban yang tepat adalah B. Bhinneka Tunggal Ika berarti 'berbeda-beda tetapi tetap satu' — keberagaman suku, agama, ras, dan budaya tetap terikat dalam persatuan Indonesia. Opsi lain keliru karena menyeragamkan atau mengutamakan golongan/daerah.",
+   "explanation": "Jawaban yang tepat adalah B. Bhinneka Tunggal Ika berarti 'berbeda-beda tetapi tetap satu' - keberagaman suku, agama, ras, dan budaya tetap terikat dalam persatuan Indonesia. Opsi lain keliru karena menyeragamkan atau mengutamakan golongan/daerah.",
    "source": "Flipflop 2026",
    "images": [],
    "confidence": 1.0,
@@ -20930,21 +21138,21 @@
    "id": "TIU-03-Q901",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
    "type": "multiple_choice",
-   "stem": "PETANI : PADI = NELAYAN : ...",
+   "stem": "Lima siswa yang aktif bertanya di kelas mendapat nilai tinggi pada ujian terakhir. Simpulan induktif yang paling tepat adalah...",
    "options": {
-    "A": "PERAHU",
-    "B": "IKAN",
-    "C": "LAUT",
-    "D": "JALA",
-    "E": "PANTAI"
+    "A": "Siswa yang aktif bertanya pasti selalu mendapat nilai tertinggi.",
+    "B": "Siswa yang aktif bertanya cenderung berpeluang mendapat nilai tinggi, tetapi belum tentu selalu demikian.",
+    "C": "Semua siswa yang mendapat nilai tinggi pasti aktif bertanya.",
+    "D": "Siswa yang tidak aktif bertanya pasti mendapat nilai rendah.",
+    "E": "Aktivitas bertanya tidak ada hubungannya dengan hasil ujian."
    },
    "answer": "B",
-   "explanation": "Jawaban yang tepat adalah B. Petani bekerja menghasilkan padi, sedangkan nelayan bekerja menangkap ikan. Perahu, laut, jala, dan pantai adalah alat atau tempat, bukan hasil pekerjaan.",
+   "explanation": "Jawaban yang tepat adalah B. Penalaran induktif menarik generalisasi probabilistik dari sejumlah pengamatan, bukan kepastian mutlak. Opsi lain melompati bukti atau menyimpulkan hubungan yang tidak diuji.",
    "source": "Flipflop 2026",
    "images": [],
    "confidence": 1.0,
@@ -20963,21 +21171,21 @@
    "id": "TIU-03-Q902",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
    "type": "multiple_choice",
-   "stem": "JAM : WAKTU = TERMOMETER : ...",
+   "stem": "Dalam empat Jumat terakhir, harga cabai di pasar selalu naik menjelang akhir pekan. Perkiraan paling berpeluang untuk Jumat berikutnya adalah...",
    "options": {
-    "A": "PANAS",
-    "B": "CUACA",
-    "C": "SUHU",
-    "D": "DERAJAT",
-    "E": "AIR"
+    "A": "Harga cabai pasti naik dua kali lipat.",
+    "B": "Harga cabai pasti turun karena sudah terlalu tinggi.",
+    "C": "Harga cabai cenderung naik menjelang akhir pekan, meskipun tidak menjamin pasti terjadi.",
+    "D": "Harga cabai tidak akan berubah selamanya.",
+    "E": "Harga cabai hanya dapat diprediksi dari data satu hari."
    },
    "answer": "C",
-   "explanation": "Jawaban yang tepat adalah C. Jam adalah alat untuk mengukur waktu, sedangkan termometer adalah alat untuk mengukur suhu. Derajat adalah satuan, bukan besaran yang diukur.",
+   "explanation": "Jawaban yang tepat adalah C. Pola berulang mendukung kecenderungan, tetapi induksi tidak memberikan kepastian mutlak. Opsi A, B, D, dan E melampaui bukti yang tersedia.",
    "source": "Flipflop 2026",
    "images": [],
    "confidence": 1.0,
@@ -20996,21 +21204,21 @@
    "id": "TIU-03-Q903",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
    "type": "multiple_choice",
-   "stem": "Manakah kata yang tidak sekelompok dengan kata lainnya?",
+   "stem": "Data penjualan es krim di sebuah warung menunjukkan kenaikan setiap kali suhu udara tinggi. Generalisasi yang paling tepat berdasarkan data tersebut adalah...",
    "options": {
-    "A": "MAWAR",
-    "B": "MELATI",
-    "C": "ANGGREK",
-    "D": "BAMBU",
-    "E": "TULIP"
+    "A": "Suhu tinggi pasti menyebabkan semua orang membeli es krim.",
+    "B": "Es krim selalu habis terjual pada setiap hari panas.",
+    "C": "Penjualan es krim meningkat hanya karena harga es krim turun.",
+    "D": "Suhu udara tinggi cenderung berkaitan dengan meningkatnya penjualan es krim.",
+    "E": "Suhu udara tidak memiliki hubungan apa pun dengan penjualan es krim."
    },
    "answer": "D",
-   "explanation": "Jawaban yang tepat adalah D. Mawar, melati, anggrek, dan tulip adalah bunga hias, sedangkan bambu adalah jenis rumput berbatang keras yang termasuk kelompok tumbuhan berbeda.",
+   "explanation": "Jawaban yang tepat adalah D. Pengamatan berulang menunjukkan kecenderungan hubungan positif, tanpa klaim sebab-akibat yang mutlak. Opsi A, B, C, dan E terlalu pasti atau bertentangan dengan data.",
    "source": "Flipflop 2026",
    "images": [],
    "confidence": 1.0,
@@ -21029,7 +21237,7 @@
    "id": "TIU-03-Q904",
    "category": "TIU",
    "theme_code": "TIU-03",
-   "theme_name": "Verbal: Penalaran Induktif (Analogi)",
+   "theme_name": "Verbal: Penalaran Induktif",
    "aspect_code": "TIU-ASP-01",
    "aspect_name": "Verbal",
    "sub_aspect": "Penalaran Induktif",
@@ -21044,6 +21252,699 @@
    },
    "answer": "B",
    "explanation": "Jawaban yang tepat adalah B. Penalaran induktif menarik simpulan umum yang bersifat kemungkinan (probabilistik) berdasarkan sejumlah pengamatan, bukan kepastian mutlak. Opsi A, C, D, dan E melompati bukti atau terlalu pasti.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-03-Q905",
+   "category": "TIU",
+   "theme_code": "TIU-03",
+   "theme_name": "Verbal: Penalaran Induktif",
+   "aspect_code": "TIU-ASP-01",
+   "aspect_name": "Verbal",
+   "sub_aspect": "Penalaran Induktif",
+   "type": "multiple_choice",
+   "stem": "Data kunjungan perpustakaan selama empat bulan berturut-turut menunjukkan kenaikan: 120, 132, 145, dan 160 pengunjung. Perkiraan paling berpeluang untuk bulan berikutnya adalah...",
+   "options": {
+    "A": "Jumlah pengunjung pasti lebih dari 200 orang.",
+    "B": "Jumlah pengunjung cenderung tetap naik, sekitar 170 sampai 180 orang.",
+    "C": "Jumlah pengunjung pasti turun di bawah 100 orang.",
+    "D": "Jumlah pengunjung akan sama persis dengan bulan keempat.",
+    "E": "Data tersebut tidak dapat digunakan untuk perkiraan apa pun."
+   },
+   "answer": "B",
+   "explanation": "Jawaban yang tepat adalah B. Tren naik yang konsisten mendukung perkiraan kenaikan lanjutan secara probabilistik, bukan angka pasti. Opsi lain terlalu ekstrem atau menolak pola yang jelas.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-03-Q906",
+   "category": "TIU",
+   "theme_code": "TIU-03",
+   "theme_name": "Verbal: Penalaran Induktif",
+   "aspect_code": "TIU-ASP-01",
+   "aspect_name": "Verbal",
+   "sub_aspect": "Penalaran Induktif",
+   "type": "multiple_choice",
+   "stem": "Sejumlah desa yang memiliki irigasi baik melaporkan hasil panen lebih tinggi dibandingkan desa tanpa irigasi. Simpulan induktif yang paling hati-hati adalah...",
+   "options": {
+    "A": "Irigasi baik cenderung berkaitan dengan hasil panen yang lebih tinggi.",
+    "B": "Irigasi baik pasti menjadi satu-satunya penyebab panen tinggi.",
+    "C": "Semua desa tanpa irigasi pasti gagal panen.",
+    "D": "Hasil panen sama sekali tidak dipengaruhi oleh air.",
+    "E": "Setiap desa wajib membangun irigasi agar panen naik dua kali lipat."
+   },
+   "answer": "A",
+   "explanation": "Jawaban yang tepat adalah A. Data mendukung kecenderungan hubungan, tetapi belum membuktikan sebab-akibat tunggal. Opsi B dan C terlalu pasti, sedangkan D dan E bertentangan dengan data.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-03-Q907",
+   "category": "TIU",
+   "theme_code": "TIU-03",
+   "theme_name": "Verbal: Penalaran Induktif",
+   "aspect_code": "TIU-ASP-01",
+   "aspect_name": "Verbal",
+   "sub_aspect": "Penalaran Induktif",
+   "type": "multiple_choice",
+   "stem": "Dari 100 transaksi terakhir di sebuah layanan pengiriman, 92 transaksi selesai tepat waktu. Berdasarkan pola tersebut, perkiraan paling berpeluang untuk transaksi berikutnya adalah...",
+   "options": {
+    "A": "Transaksi berikutnya pasti tepat waktu.",
+    "B": "Transaksi berikutnya lebih berpeluang tepat waktu daripada terlambat.",
+    "C": "Transaksi berikutnya pasti terlambat.",
+    "D": "Waktu pengiriman tidak dapat diperkirakan sama sekali.",
+    "E": "Data transaksi sebelumnya tidak relevan dengan perkiraan."
+   },
+   "answer": "B",
+   "explanation": "Jawaban yang tepat adalah B. Frekuensi 92 dari 100 menunjukkan kecenderungan kuat tepat waktu, tetapi tetap merupakan perkiraan probabilistik. Opsi A dan C terlalu pasti, sedangkan D dan E mengabaikan bukti.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-03-Q908",
+   "category": "TIU",
+   "theme_code": "TIU-03",
+   "theme_name": "Verbal: Penalaran Induktif",
+   "aspect_code": "TIU-ASP-01",
+   "aspect_name": "Verbal",
+   "sub_aspect": "Penalaran Induktif",
+   "type": "multiple_choice",
+   "stem": "Setiap kali hujan deras turun, jalan di depan sekolah tergenang. Hari ini hujan deras turun sejak pagi. Kesimpulan induktif yang paling wajar adalah...",
+   "options": {
+    "A": "Jalan di depan sekolah berpeluang besar tergenang.",
+    "B": "Semua jalan di kota pasti tergenang.",
+    "C": "Hujan deras pasti berhenti pada siang hari.",
+    "D": "Jalan di depan sekolah pasti kering.",
+    "E": "Tidak ada hubungan antara hujan dan genangan."
+   },
+   "answer": "A",
+   "explanation": "Jawaban yang tepat adalah A. Pola pengalaman sebelumnya menghasilkan perkiraan probabilistik yang wajar. Opsi B dan C terlalu pasti, D bertentangan dengan pola, dan E mengabaikan bukti.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-04-Q901",
+   "category": "TIU",
+   "theme_code": "TIU-04",
+   "theme_name": "Verbal: Penalaran Induktif Lanjutan",
+   "aspect_code": "TIU-ASP-01",
+   "aspect_name": "Verbal",
+   "sub_aspect": "Penalaran Induktif",
+   "type": "multiple_choice",
+   "stem": "Sebuah artikel menyimpulkan bahwa minum kopi membuat orang lebih produktif karena karyawan yang minum kopi memiliki skor produktivitas lebih tinggi. Kelemahan penalaran tersebut adalah...",
+   "options": {
+    "A": "Menganggap korelasi sebagai sebab-akibat tanpa mengendalikan faktor lain.",
+    "B": "Menggunakan terlalu banyak data statistik.",
+    "C": "Menolak semua kesimpulan ilmiah.",
+    "D": "Melibatkan terlalu banyak responden.",
+    "E": "Tidak menyebutkan merek kopi yang diminum."
+   },
+   "answer": "A",
+   "explanation": "Jawaban yang tepat adalah A. Korelasi antara minum kopi dan produktivitas belum membuktikan sebab-akibat karena bisa dipengaruhi faktor lain. Opsi B sampai E bukan kelemahan penalaran yang relevan.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-04-Q902",
+   "category": "TIU",
+   "theme_code": "TIU-04",
+   "theme_name": "Verbal: Penalaran Induktif Lanjutan",
+   "aspect_code": "TIU-ASP-01",
+   "aspect_name": "Verbal",
+   "sub_aspect": "Penalaran Induktif",
+   "type": "multiple_choice",
+   "stem": "Untuk menguji generalisasi bahwa siswa yang membaca 30 menit sehari selalu unggul pada semua ujian, temuan yang paling melemahkan generalisasi tersebut adalah...",
+   "options": {
+    "A": "Semua siswa yang unggul rajin membaca.",
+    "B": "Guru menyetujui program membaca.",
+    "C": "Data berasal dari satu kelas.",
+    "D": "Ada siswa yang rutin membaca 30 menit sehari tetapi mendapat nilai rendah pada salah satu ujian.",
+    "E": "Banyak siswa yang tidak membaca tetap mendapat nilai cukup."
+   },
+   "answer": "D",
+   "explanation": "Jawaban yang tepat adalah D. Klaim semua selalu unggul langsung dipatahkan oleh satu contoh penyangkal yang relevan. Opsi A mendukung, B tidak relevan, C membatasi bukti, dan E tidak menguji klaim utama.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-04-Q903",
+   "category": "TIU",
+   "theme_code": "TIU-04",
+   "theme_name": "Verbal: Penalaran Induktif Lanjutan",
+   "aspect_code": "TIU-ASP-01",
+   "aspect_name": "Verbal",
+   "sub_aspect": "Penalaran Induktif",
+   "type": "multiple_choice",
+   "stem": "Data kecelakaan di sebuah persimpangan menurun setelah lampu lalu lintas dipasang. Namun, pada bulan yang sama jumlah kendaraan yang melintas juga turun drastis karena jalan alternatif dibuka. Simpulan paling hati-hati adalah...",
+   "options": {
+    "A": "Lampu lalu lintas pasti satu-satunya penyebab penurunan kecelakaan.",
+    "B": "Penurunan kecelakaan dapat dipengaruhi oleh lampu lalu lintas dan/atau berkurangnya kendaraan.",
+    "C": "Lampu lalu lintas tidak berpengaruh sama sekali.",
+    "D": "Jalan alternatif pasti menyebabkan kecelakaan baru.",
+    "E": "Data kecelakaan tidak dapat digunakan sama sekali."
+   },
+   "answer": "B",
+   "explanation": "Jawaban yang tepat adalah B. Ada dua perubahan yang terjadi bersamaan, sehingga kesimpulan harus mempertimbangkan kemungkinan keduanya. Opsi A, C, dan D terlalu pasti, sedangkan E menolak data secara berlebihan.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-04-Q904",
+   "category": "TIU",
+   "theme_code": "TIU-04",
+   "theme_name": "Verbal: Penalaran Induktif Lanjutan",
+   "aspect_code": "TIU-ASP-01",
+   "aspect_name": "Verbal",
+   "sub_aspect": "Penalaran Induktif",
+   "type": "multiple_choice",
+   "stem": "Seorang peneliti menyimpulkan tren penjualan produk naik setiap bulan berdasarkan data lima bulan pertama. Kesimpulan tersebut akan lebih kuat apabila...",
+   "options": {
+    "A": "Peneliti hanya memakai data satu bulan yang paling tinggi.",
+    "B": "Peneliti menghapus bulan yang tidak sesuai prediksi.",
+    "C": "Peneliti memeriksa data yang lebih panjang, mempertimbangkan musim, dan menguji faktanya.",
+    "D": "Peneliti mengabaikan faktor harga dan promosi.",
+    "E": "Peneliti menyimpulkan tanpa perlu menambah data."
+   },
+   "answer": "C",
+   "explanation": "Jawaban yang tepat adalah C. Generalisasi yang baik didukung data lebih banyak dan beragam serta mempertimbangkan faktor yang mungkin memengaruhi tren. Opsi lain justru melemahkan bukti.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-04-Q905",
+   "category": "TIU",
+   "theme_code": "TIU-04",
+   "theme_name": "Verbal: Penalaran Induktif Lanjutan",
+   "aspect_code": "TIU-ASP-01",
+   "aspect_name": "Verbal",
+   "sub_aspect": "Penalaran Induktif",
+   "type": "multiple_choice",
+   "stem": "Pernyataan 'Dari 10 produk yang diuji, 9 tahan air, jadi seluruh produk di pasaran tahan air' merupakan generalisasi yang terlalu luas karena...",
+   "options": {
+    "A": "Jumlah produk yang diuji terlalu banyak.",
+    "B": "Semua produk pasti rusak.",
+    "C": "Kesimpulannya terlalu hati-hati.",
+    "D": "Sampel uji kecil dan belum mewakili seluruh produk di pasaran.",
+    "E": "Data yang digunakan tidak memuat angka."
+   },
+   "answer": "D",
+   "explanation": "Jawaban yang tepat adalah D. Sepuluh produk belum tentu mewakili seluruh produk di pasaran sehingga generalisasinya terlalu luas. Opsi lain tidak menjelaskan kelemahan tersebut.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-04-Q906",
+   "category": "TIU",
+   "theme_code": "TIU-04",
+   "theme_name": "Verbal: Penalaran Induktif Lanjutan",
+   "aspect_code": "TIU-ASP-01",
+   "aspect_name": "Verbal",
+   "sub_aspect": "Penalaran Induktif",
+   "type": "multiple_choice",
+   "stem": "Dua kota memiliki jumlah taman yang berkorelasi positif dengan tingkat kebahagiaan penduduk. Penjelasan induktif yang paling masuk akal adalah...",
+   "options": {
+    "A": "Taman pasti langsung membuat semua orang bahagia tanpa faktor lain.",
+    "B": "Jumlah taman dapat berkaitan dengan kebahagiaan, tetapi perlu bukti tambahan untuk memastikan sebab-akibat.",
+    "C": "Tingkat kebahagiaan pasti menyebabkan pemerintah membangun taman.",
+    "D": "Kota tanpa taman pasti memiliki penduduk yang tidak bahagia.",
+    "E": "Korelasi membuktikan kedua kota identik."
+   },
+   "answer": "B",
+   "explanation": "Jawaban yang tepat adalah B. Korelasi menunjukkan kemungkinan hubungan, tetapi sebab-akibat masih memerlukan pengujian tambahan. Opsi lain terlalu pasti atau menyamakan korelasi dengan kesamaan.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-04-Q907",
+   "category": "TIU",
+   "theme_code": "TIU-04",
+   "theme_name": "Verbal: Penalaran Induktif Lanjutan",
+   "aspect_code": "TIU-ASP-01",
+   "aspect_name": "Verbal",
+   "sub_aspect": "Penalaran Induktif",
+   "type": "multiple_choice",
+   "stem": "Jika sebuah simpulan induktif dibuat dari satu pengamatan saja, cara paling tepat untuk memperkuatnya adalah...",
+   "options": {
+    "A": "Mengulang kesimpulan lebih keras.",
+    "B": "Memilih pengamatan yang hanya mendukung simpulan.",
+    "C": "Mengubah simpulan menjadi pernyataan mutlak.",
+    "D": "Menambah pengamatan yang beragam dan relevan serta memeriksa konsistensinya.",
+    "E": "Menghindari data yang berbeda dengan simpulan."
+   },
+   "answer": "D",
+   "explanation": "Jawaban yang tepat adalah D. Generalisasi induktif semakin kuat bila didukung banyak pengamatan yang beragam, relevan, dan konsisten. Opsi lain adalah bias konfirmasi atau klaim berlebihan.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-04-Q908",
+   "category": "TIU",
+   "theme_code": "TIU-04",
+   "theme_name": "Verbal: Penalaran Induktif Lanjutan",
+   "aspect_code": "TIU-ASP-01",
+   "aspect_name": "Verbal",
+   "sub_aspect": "Penalaran Induktif",
+   "type": "multiple_choice",
+   "stem": "Data panen empat desa selama tiga tahun menunjukkan desa dengan pupuk kompos melaporkan panen naik, sedangkan desa tanpa kompos cenderung tetap. Namun, desa dengan kompos juga mendapat irigasi tambahan. Kesimpulan paling wajar adalah...",
+   "options": {
+    "A": "Pupuk kompos terbukti satu-satunya penyebab kenaikan panen.",
+    "B": "Irigasi tidak mungkin berpengaruh terhadap panen.",
+    "C": "Kenaikan panen dapat berkaitan dengan kompos dan/atau irigasi sehingga perlu pengujian terpisah.",
+    "D": "Semua desa tanpa kompos pasti gagal panen.",
+    "E": "Hasil panen tidak berhubungan dengan pertanian."
+   },
+   "answer": "C",
+   "explanation": "Jawaban yang tepat adalah C. Dua faktor berubah bersamaan sehingga keduanya perlu diuji secara terpisah. Opsi A, B, dan D membuat klaim terlalu pasti tanpa bukti yang memadai.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-02-Q901",
+   "category": "TIU",
+   "theme_code": "TIU-02",
+   "theme_name": "Numerik: Perbandingan Kuantitatif (X & Y)",
+   "aspect_code": "TIU-ASP-02",
+   "aspect_name": "Numerik",
+   "sub_aspect": "Perbandingan Kuantitatif",
+   "type": "multiple_choice",
+   "stem": "Diketahui P = 3/4 × 160 dan Q = 5/8 × 192. Manakah hubungan yang benar antara P dan Q?",
+   "options": {
+    "A": "P > Q",
+    "B": "P < Q",
+    "C": "P = Q",
+    "D": "2P < Q",
+    "E": "Hubungan P dan Q tidak dapat ditentukan"
+   },
+   "answer": "C",
+   "explanation": "Jawaban yang tepat adalah C. P = 3/4 × 160 = 120 dan Q = 5/8 × 192 = 120, sehingga P = Q.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-02-Q902",
+   "category": "TIU",
+   "theme_code": "TIU-02",
+   "theme_name": "Numerik: Perbandingan Kuantitatif (X & Y)",
+   "aspect_code": "TIU-ASP-02",
+   "aspect_name": "Numerik",
+   "sub_aspect": "Perbandingan Kuantitatif",
+   "type": "multiple_choice",
+   "stem": "Diketahui x = 3 dan y = 2. Jika P = 2x + y dan Q = x + 3y, manakah hubungan yang benar?",
+   "options": {
+    "A": "P > Q",
+    "B": "P < Q",
+    "C": "P = Q",
+    "D": "P = 2Q",
+    "E": "Hubungan P dan Q tidak dapat ditentukan"
+   },
+   "answer": "B",
+   "explanation": "Jawaban yang tepat adalah B. P = 2(3) + 2 = 8 dan Q = 3 + 3(2) = 9, sehingga P < Q.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-02-Q903",
+   "category": "TIU",
+   "theme_code": "TIU-02",
+   "theme_name": "Numerik: Perbandingan Kuantitatif (X & Y)",
+   "aspect_code": "TIU-ASP-02",
+   "aspect_name": "Numerik",
+   "sub_aspect": "Perbandingan Kuantitatif",
+   "type": "multiple_choice",
+   "stem": "Sebuah toko memberi diskon 20% lalu diskon tambahan 10% dari harga setelah diskon pertama. P adalah harga akhir barang berharga Rp100.000, sedangkan Q adalah Rp70.000. Manakah hubungan yang benar?",
+   "options": {
+    "A": "P > Q",
+    "B": "P < Q",
+    "C": "P = Q",
+    "D": "P = 2Q",
+    "E": "Hubungan P dan Q tidak dapat ditentukan"
+   },
+   "answer": "A",
+   "explanation": "Jawaban yang tepat adalah A. Diskon berurutan: P = 100.000 × (1 − 20%) × (1 − 10%) = 72.000, sehingga P > Q.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-02-Q904",
+   "category": "TIU",
+   "theme_code": "TIU-02",
+   "theme_name": "Numerik: Perbandingan Kuantitatif (X & Y)",
+   "aspect_code": "TIU-ASP-02",
+   "aspect_name": "Numerik",
+   "sub_aspect": "Perbandingan Kuantitatif",
+   "type": "multiple_choice",
+   "stem": "Diketahui P = (1/2 + 1/3) ÷ 5/6 dan Q = 3/4 × 2/3. Manakah hubungan yang benar antara P dan Q?",
+   "options": {
+    "A": "P > Q",
+    "B": "P < Q",
+    "C": "P = Q",
+    "D": "P = 2Q",
+    "E": "Hubungan P dan Q tidak dapat ditentukan"
+   },
+   "answer": "A",
+   "explanation": "Jawaban yang tepat adalah A. P = (5/6) ÷ (5/6) = 1, sedangkan Q = 3/4 × 2/3 = 1/2, sehingga P > Q.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-02-Q905",
+   "category": "TIU",
+   "theme_code": "TIU-02",
+   "theme_name": "Numerik: Perbandingan Kuantitatif (X & Y)",
+   "aspect_code": "TIU-ASP-02",
+   "aspect_name": "Numerik",
+   "sub_aspect": "Perbandingan Kuantitatif",
+   "type": "multiple_choice",
+   "stem": "Diketahui P = 2/3 × 180 dan Q = 2/3 × 90. Manakah hubungan yang benar antara P dan Q?",
+   "options": {
+    "A": "P > Q",
+    "B": "P < Q",
+    "C": "P = Q",
+    "D": "P = 2Q",
+    "E": "Hubungan P dan Q tidak dapat ditentukan"
+   },
+   "answer": "D",
+   "explanation": "Jawaban yang tepat adalah D. P = 120 dan Q = 60, sehingga P = 2Q.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-02-Q906",
+   "category": "TIU",
+   "theme_code": "TIU-02",
+   "theme_name": "Numerik: Perbandingan Kuantitatif (X & Y)",
+   "aspect_code": "TIU-ASP-02",
+   "aspect_name": "Numerik",
+   "sub_aspect": "Perbandingan Kuantitatif",
+   "type": "multiple_choice",
+   "stem": "Diketahui x > 0 dan y > 0. Jika P = (2/3)x dan Q = (3/4)y, manakah hubungan yang benar antara P dan Q?",
+   "options": {
+    "A": "P > Q",
+    "B": "P < Q",
+    "C": "P = Q",
+    "D": "P = 2Q",
+    "E": "Hubungan P dan Q tidak dapat ditentukan"
+   },
+   "answer": "E",
+   "explanation": "Jawaban yang tepat adalah E. Nilai x dan y tidak diketahui secara pasti, sehingga hubungan P dan Q bergantung pada nilai keduanya.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-11-Q901",
+   "category": "TIU",
+   "theme_code": "TIU-11",
+   "theme_name": "Numerik: Soal Cerita (Tabel & Data)",
+   "aspect_code": "TIU-ASP-02",
+   "aspect_name": "Numerik",
+   "sub_aspect": "Soal Cerita",
+   "type": "multiple_choice",
+   "stem": "Tabel penjualan tiket empat hari: Senin 45, Selasa 50, Rabu 38, Kamis 57. Rata-rata penjualan tiket per hari adalah...",
+   "options": {
+    "A": "45,5",
+    "B": "46,5",
+    "C": "47,5",
+    "D": "48,5",
+    "E": "50"
+   },
+   "answer": "C",
+   "explanation": "Jawaban yang tepat adalah C. Total = 45 + 50 + 38 + 57 = 190, sehingga rata-rata = 190 ÷ 4 = 47,5.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-11-Q902",
+   "category": "TIU",
+   "theme_code": "TIU-11",
+   "theme_name": "Numerik: Soal Cerita (Tabel & Data)",
+   "aspect_code": "TIU-ASP-02",
+   "aspect_name": "Numerik",
+   "sub_aspect": "Soal Cerita",
+   "type": "multiple_choice",
+   "stem": "Tarif parkir mobil Rp5.000 untuk jam pertama dan Rp2.000 untuk setiap jam berikutnya. Seorang pengunjung memarkir mobil selama 3 jam. Total tarif yang harus dibayar adalah...",
+   "options": {
+    "A": "Rp7.000",
+    "B": "Rp8.000",
+    "C": "Rp10.000",
+    "D": "Rp9.000",
+    "E": "Rp11.000"
+   },
+   "answer": "D",
+   "explanation": "Jawaban yang tepat adalah D. Jam pertama Rp5.000 ditambah 2 jam berikutnya 2 × Rp2.000 = Rp4.000, sehingga totalnya Rp9.000.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-11-Q903",
+   "category": "TIU",
+   "theme_code": "TIU-11",
+   "theme_name": "Numerik: Soal Cerita (Tabel & Data)",
+   "aspect_code": "TIU-ASP-02",
+   "aspect_name": "Numerik",
+   "sub_aspect": "Soal Cerita",
+   "type": "multiple_choice",
+   "stem": "Data banyak buku yang dibaca lima siswa: Andi 4, Bela 6, Citra 5, Dodi 8, Eka 7. Jika siswa dengan bacaan terbanyak dikeluarkan dari data, rata-rata buku yang dibaca siswa tersisa adalah...",
+   "options": {
+    "A": "5,25",
+    "B": "5,5",
+    "C": "5,75",
+    "D": "6,0",
+    "E": "6,25"
+   },
+   "answer": "B",
+   "explanation": "Jawaban yang tepat adalah B. Total awal = 4 + 6 + 5 + 8 + 7 = 30. Dodi (8) dikeluarkan sehingga tersisa 22 untuk 4 siswa: 22 ÷ 4 = 5,5.",
    "source": "Flipflop 2026",
    "images": [],
    "confidence": 1.0,
@@ -21166,7 +22067,7 @@
    "aspect_name": "Numerik",
    "sub_aspect": "Berhitung",
    "type": "multiple_choice",
-   "stem": "Hasil dari 4,5 : 0,15 adalah...",
+   "stem": "Hasil dari 4,5 ÷ 0,15 adalah...",
    "options": {
     "A": "0,3",
     "B": "3",
@@ -21175,7 +22076,7 @@
     "E": "675"
    },
    "answer": "C",
-   "explanation": "Jawaban yang tepat adalah C. 4,5 : 0,15 = 450 : 15 = 30 (kalikan pembilang dan penyebut dengan 100).",
+   "explanation": "Jawaban yang tepat adalah C. 4,5 ÷ 0,15 = 450 ÷ 15 = 30 (kalikan pembilang dan penyebut dengan 100).",
    "source": "Flipflop 2026",
    "images": [],
    "confidence": 1.0,
@@ -21232,7 +22133,7 @@
    "aspect_name": "Numerik",
    "sub_aspect": "Berhitung",
    "type": "multiple_choice",
-   "stem": "Hasil dari (1/2 + 1/3) : 5/6 adalah...",
+   "stem": "Hasil dari (1/2 + 1/3) ÷ 5/6 adalah...",
    "options": {
     "A": "1/6",
     "B": "5/6",
@@ -21241,7 +22142,7 @@
     "E": "2"
    },
    "answer": "C",
-   "explanation": "Jawaban yang tepat adalah C. 1/2 + 1/3 = 5/6, sehingga (5/6) : (5/6) = 1.",
+   "explanation": "Jawaban yang tepat adalah C. 1/2 + 1/3 = 5/6, sehingga (5/6) ÷ (5/6) = 1.",
    "source": "Flipflop 2026",
    "images": [],
    "confidence": 1.0,
@@ -21455,6 +22356,699 @@
    "raw_text": ""
   },
   {
+   "id": "TIU-05-Q901",
+   "category": "TIU",
+   "theme_code": "TIU-05",
+   "theme_name": "Verbal: Silogisme",
+   "aspect_code": "TIU-ASP-01",
+   "aspect_name": "Verbal",
+   "sub_aspect": "Silogisme",
+   "type": "multiple_choice",
+   "stem": "Semua ASN wajib menjaga netralitas politik. Sebagian peserta pelatihan adalah ASN. Simpulan yang tepat adalah...",
+   "options": {
+    "A": "Semua peserta pelatihan wajib menjaga netralitas politik.",
+    "B": "Sebagian peserta pelatihan wajib menjaga netralitas politik.",
+    "C": "Sebagian ASN bukan peserta pelatihan.",
+    "D": "Tidak ada peserta pelatihan yang wajib menjaga netralitas politik.",
+    "E": "Semua yang wajib menjaga netralitas politik adalah peserta pelatihan."
+   },
+   "answer": "B",
+   "explanation": "Jawaban yang tepat adalah B. Premis khusus (sebagian peserta adalah ASN) yang dipasangkan dengan premis umum menghasilkan simpulan khusus: sebagian peserta pelatihan wajib menjaga netralitas politik.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-05-Q902",
+   "category": "TIU",
+   "theme_code": "TIU-05",
+   "theme_name": "Verbal: Silogisme",
+   "aspect_code": "TIU-ASP-01",
+   "aspect_name": "Verbal",
+   "sub_aspect": "Silogisme",
+   "type": "multiple_choice",
+   "stem": "Jika hujan turun, upacara dipindahkan ke aula. Hari ini upacara tidak dipindahkan ke aula. Simpulan yang sah adalah...",
+   "options": {
+    "A": "Hujan turun.",
+    "B": "Upacara tetap di lapangan meskipun hujan.",
+    "C": "Hujan tidak turun.",
+    "D": "Aula tidak dapat digunakan.",
+    "E": "Tidak dapat disimpulkan."
+   },
+   "answer": "C",
+   "explanation": "Jawaban yang tepat adalah C. Ini modus tollens: jika P maka Q, dan Q tidak terjadi, maka P tidak terjadi. Jadi hujan tidak turun.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-05-Q903",
+   "category": "TIU",
+   "theme_code": "TIU-05",
+   "theme_name": "Verbal: Silogisme",
+   "aspect_code": "TIU-ASP-01",
+   "aspect_name": "Verbal",
+   "sub_aspect": "Silogisme",
+   "type": "multiple_choice",
+   "stem": "Semua pegawai yang bertugas di loket mengikuti pelatihan komunikasi. Rina tidak mengikuti pelatihan komunikasi. Simpulan yang tepat adalah...",
+   "options": {
+    "A": "Rina bertugas di loket.",
+    "B": "Rina mengikuti pelatihan komunikasi.",
+    "C": "Semua yang mengikuti pelatihan bertugas di loket.",
+    "D": "Rina tidak bertugas di loket.",
+    "E": "Tidak dapat disimpulkan."
+   },
+   "answer": "D",
+   "explanation": "Jawaban yang tepat adalah D. Modus tollens: jika bertugas di loket maka mengikuti pelatihan. Rina tidak mengikuti pelatihan, sehingga ia tidak bertugas di loket.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-05-Q904",
+   "category": "TIU",
+   "theme_code": "TIU-05",
+   "theme_name": "Verbal: Silogisme",
+   "aspect_code": "TIU-ASP-01",
+   "aspect_name": "Verbal",
+   "sub_aspect": "Silogisme",
+   "type": "multiple_choice",
+   "stem": "Sebagian mahasiswa mengikuti lomba karya tulis. Semua peserta lomba karya tulis mendapat pembimbing. Simpulan yang tepat adalah...",
+   "options": {
+    "A": "Semua mahasiswa mendapat pembimbing.",
+    "B": "Sebagian mahasiswa mendapat pembimbing.",
+    "C": "Tidak ada mahasiswa yang mendapat pembimbing.",
+    "D": "Semua pembimbing adalah mahasiswa.",
+    "E": "Sebagian peserta lomba bukan mahasiswa."
+   },
+   "answer": "B",
+   "explanation": "Jawaban yang tepat adalah B. Bagian mahasiswa yang mengikuti lomba termasuk peserta yang mendapat pembimbing. Karena hanya sebagian mahasiswa yang mengikuti lomba, simpulannya juga sebagian.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-05-Q905",
+   "category": "TIU",
+   "theme_code": "TIU-05",
+   "theme_name": "Verbal: Silogisme",
+   "aspect_code": "TIU-ASP-01",
+   "aspect_name": "Verbal",
+   "sub_aspect": "Silogisme",
+   "type": "multiple_choice",
+   "stem": "Tidak ada siswa kelas A yang terlambat hari ini. Budi terlambat hari ini. Simpulan yang tepat adalah...",
+   "options": {
+    "A": "Budi siswa kelas A yang terlambat.",
+    "B": "Semua siswa yang terlambat berasal dari kelas A.",
+    "C": "Budi bukan siswa kelas A.",
+    "D": "Tidak ada siswa kelas A yang hadir.",
+    "E": "Budi mungkin siswa kelas A."
+   },
+   "answer": "C",
+   "explanation": "Jawaban yang tepat adalah C. Karena tidak ada siswa kelas A yang terlambat, siapa pun yang terlambat hari ini pasti bukan siswa kelas A. Jadi Budi bukan siswa kelas A.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-05-Q906",
+   "category": "TIU",
+   "theme_code": "TIU-05",
+   "theme_name": "Verbal: Silogisme",
+   "aspect_code": "TIU-ASP-01",
+   "aspect_name": "Verbal",
+   "sub_aspect": "Silogisme",
+   "type": "multiple_choice",
+   "stem": "Semua relawan posko mengenakan rompi. Sebagian anggota Karang Taruna adalah relawan posko. Simpulan yang tepat adalah...",
+   "options": {
+    "A": "Semua anggota Karang Taruna mengenakan rompi.",
+    "B": "Sebagian anggota Karang Taruna mengenakan rompi.",
+    "C": "Tidak ada anggota Karang Taruna yang mengenakan rompi.",
+    "D": "Semua yang mengenakan rompi adalah anggota Karang Taruna.",
+    "E": "Anggota Karang Taruna tidak mungkin menjadi relawan."
+   },
+   "answer": "B",
+   "explanation": "Jawaban yang tepat adalah B. Anggota Karang Taruna yang menjadi relawan posko pasti mengenakan rompi. Karena hanya sebagian anggota yang menjadi relawan, simpulan yang sah juga bersifat sebagian.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-07-Q901",
+   "category": "TIU",
+   "theme_code": "TIU-07",
+   "theme_name": "Numerik: Perbandingan Kuantitatif (Senilai & Tak Senilai)",
+   "aspect_code": "TIU-ASP-02",
+   "aspect_name": "Numerik",
+   "sub_aspect": "Perbandingan Kuantitatif",
+   "type": "multiple_choice",
+   "stem": "Empat pekerja dapat menyelesaikan pemasangan paving dalam 12 hari. Jika kemampuan setiap pekerja sama, waktu yang dibutuhkan 6 pekerja adalah...",
+   "options": {
+    "A": "6 hari",
+    "B": "8 hari",
+    "C": "10 hari",
+    "D": "12 hari",
+    "E": "18 hari"
+   },
+   "answer": "B",
+   "explanation": "Jawaban yang tepat adalah B. Pekerja dan waktu berbanding berbalik nilai: 4 × 12 = 6 × t, sehingga t = 48/6 = 8 hari.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-07-Q902",
+   "category": "TIU",
+   "theme_code": "TIU-07",
+   "theme_name": "Numerik: Perbandingan Kuantitatif (Senilai & Tak Senilai)",
+   "aspect_code": "TIU-ASP-02",
+   "aspect_name": "Numerik",
+   "sub_aspect": "Perbandingan Kuantitatif",
+   "type": "multiple_choice",
+   "stem": "Harga 3 kg mangga adalah Rp45.000. Jika harga per kilogram tetap, harga 5 kg mangga adalah...",
+   "options": {
+    "A": "Rp60.000",
+    "B": "Rp70.000",
+    "C": "Rp75.000",
+    "D": "Rp80.000",
+    "E": "Rp90.000"
+   },
+   "answer": "C",
+   "explanation": "Jawaban yang tepat adalah C. Harga 1 kg = Rp45.000 ÷ 3 = Rp15.000. Harga 5 kg = 5 × Rp15.000 = Rp75.000.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-07-Q903",
+   "category": "TIU",
+   "theme_code": "TIU-07",
+   "theme_name": "Numerik: Perbandingan Kuantitatif (Senilai & Tak Senilai)",
+   "aspect_code": "TIU-ASP-02",
+   "aspect_name": "Numerik",
+   "sub_aspect": "Perbandingan Kuantitatif",
+   "type": "multiple_choice",
+   "stem": "Sebuah kendaraan menempuh 180 km dalam 3 jam dengan kecepatan tetap. Jarak yang ditempuh dalam 6 jam adalah...",
+   "options": {
+    "A": "240 km",
+    "B": "300 km",
+    "C": "320 km",
+    "D": "360 km",
+    "E": "420 km"
+   },
+   "answer": "D",
+   "explanation": "Jawaban yang tepat adalah D. Kecepatan tetap berarti jarak dan waktu berbanding senilai. Dalam 6 jam (dua kali 3 jam), jaraknya 2 × 180 = 360 km.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-07-Q904",
+   "category": "TIU",
+   "theme_code": "TIU-07",
+   "theme_name": "Numerik: Perbandingan Kuantitatif (Senilai & Tak Senilai)",
+   "aspect_code": "TIU-ASP-02",
+   "aspect_name": "Numerik",
+   "sub_aspect": "Perbandingan Kuantitatif",
+   "type": "multiple_choice",
+   "stem": "Dua mesin fotokopi menyelesaikan 600 lembar dalam 5 menit. Dengan kecepatan yang sama, waktu yang dibutuhkan 3 mesin untuk 600 lembar adalah...",
+   "options": {
+    "A": "3 1/3 menit",
+    "B": "4 menit",
+    "C": "4 1/2 menit",
+    "D": "5 menit",
+    "E": "7 1/2 menit"
+   },
+   "answer": "A",
+   "explanation": "Jawaban yang tepat adalah A. Dua mesin berkecepatan total 600/5 = 120 lembar per menit, sehingga satu mesin 60 lembar per menit. Tiga mesin berkecepatan 180 lembar per menit dan membutuhkan 600/180 = 10/3 = 3 1/3 menit.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-07-Q905",
+   "category": "TIU",
+   "theme_code": "TIU-07",
+   "theme_name": "Numerik: Perbandingan Kuantitatif (Senilai & Tak Senilai)",
+   "aspect_code": "TIU-ASP-02",
+   "aspect_name": "Numerik",
+   "sub_aspect": "Perbandingan Kuantitatif",
+   "type": "multiple_choice",
+   "stem": "Resep untuk 4 porsi membutuhkan 2/3 kg beras. Jika resep diperbesar untuk 6 porsi, beras yang dibutuhkan adalah...",
+   "options": {
+    "A": "3/4 kg",
+    "B": "1 kg",
+    "C": "1 1/3 kg",
+    "D": "1 1/2 kg",
+    "E": "2 kg"
+   },
+   "answer": "B",
+   "explanation": "Jawaban yang tepat adalah B. Kebutuhan beras berbanding senilai dengan jumlah porsi: (6/4) × 2/3 = 3/2 × 2/3 = 1 kg.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-07-Q906",
+   "category": "TIU",
+   "theme_code": "TIU-07",
+   "theme_name": "Numerik: Perbandingan Kuantitatif (Senilai & Tak Senilai)",
+   "aspect_code": "TIU-ASP-02",
+   "aspect_name": "Numerik",
+   "sub_aspect": "Perbandingan Kuantitatif",
+   "type": "multiple_choice",
+   "stem": "Sebuah proyek direncanakan selesai dalam 20 hari oleh 15 pekerja. Setelah bekerja 5 hari, 5 pekerja berhenti. Jika kemampuan pekerja sama, proyek selesai dalam total...",
+   "options": {
+    "A": "25 hari",
+    "B": "27 1/2 hari",
+    "C": "30 hari",
+    "D": "32 1/2 hari",
+    "E": "35 hari"
+   },
+   "answer": "B",
+   "explanation": "Jawaban yang tepat adalah B. Beban kerja = 15 × 20 = 300 hari-orang. Lima hari pertama selesai 15 × 5 = 75 hari-orang, sisa 225 dikerjakan 10 pekerja selama 22,5 hari. Total 5 + 22,5 = 27 1/2 hari.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-10-Q901",
+   "category": "TIU",
+   "theme_code": "TIU-10",
+   "theme_name": "Verbal: Analitis (Penalaran Analitis)",
+   "aspect_code": "TIU-ASP-01",
+   "aspect_name": "Verbal",
+   "sub_aspect": "Analitis",
+   "type": "multiple_choice",
+   "stem": "Lima orang duduk berderet. A di ujung kiri, E di ujung kanan, C di tengah, dan B di antara A dan C. Posisi D dari kiri adalah...",
+   "options": {
+    "A": "Nomor 1",
+    "B": "Nomor 2",
+    "C": "Nomor 4",
+    "D": "Nomor 5",
+    "E": "Tidak dapat ditentukan"
+   },
+   "answer": "C",
+   "explanation": "Jawaban yang tepat adalah C. Urutan dari kiri adalah A-B-C-D-E. Jadi D berada di posisi nomor 4 dari kiri.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-10-Q902",
+   "category": "TIU",
+   "theme_code": "TIU-10",
+   "theme_name": "Verbal: Analitis (Penalaran Analitis)",
+   "aspect_code": "TIU-ASP-01",
+   "aspect_name": "Verbal",
+   "sub_aspect": "Analitis",
+   "type": "multiple_choice",
+   "stem": "Lima siswa presentasi berurutan. D tampil sebelum A, A sebelum B, B sebelum C, dan E tampil tepat setelah B. Siswa yang tampil ketiga adalah...",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "D",
+    "D": "E",
+    "E": "C"
+   },
+   "answer": "B",
+   "explanation": "Jawaban yang tepat adalah B. Urutan yang memenuhi semua syarat adalah D-A-B-E-C. Siswa pada urutan ketiga adalah B.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-10-Q903",
+   "category": "TIU",
+   "theme_code": "TIU-10",
+   "theme_name": "Verbal: Analitis (Penalaran Analitis)",
+   "aspect_code": "TIU-ASP-01",
+   "aspect_name": "Verbal",
+   "sub_aspect": "Analitis",
+   "type": "multiple_choice",
+   "stem": "Rani lebih tinggi dari Sari. Tono lebih pendek dari Sari. Wawan lebih tinggi dari Rani. Siswa yang paling pendek adalah...",
+   "options": {
+    "A": "Rani",
+    "B": "Sari",
+    "C": "Tono",
+    "D": "Wawan",
+    "E": "Tidak dapat ditentukan"
+   },
+   "answer": "C",
+   "explanation": "Jawaban yang tepat adalah C. Urutan tinggi dari tertinggi adalah Wawan, Rani, Sari, Tono. Jadi yang paling pendek adalah Tono.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-10-Q904",
+   "category": "TIU",
+   "theme_code": "TIU-10",
+   "theme_name": "Verbal: Analitis (Penalaran Analitis)",
+   "aspect_code": "TIU-ASP-01",
+   "aspect_name": "Verbal",
+   "sub_aspect": "Analitis",
+   "type": "multiple_choice",
+   "stem": "Toko A buka Senin sampai Rabu. Toko B buka Rabu sampai Jumat. Toko C buka Selasa sampai Kamis. Pada hari apa hanya Toko A dan Toko C yang buka?",
+   "options": {
+    "A": "Senin",
+    "B": "Selasa",
+    "C": "Rabu",
+    "D": "Kamis",
+    "E": "Jumat"
+   },
+   "answer": "B",
+   "explanation": "Jawaban yang tepat adalah B. Pada hari Selasa Toko A dan C buka, sedangkan Toko B tutup. Pada Rabu ketiganya buka; Senin hanya A; Kamis B dan C; Jumat hanya B.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-10-Q905",
+   "category": "TIU",
+   "theme_code": "TIU-10",
+   "theme_name": "Verbal: Analitis (Penalaran Analitis)",
+   "aspect_code": "TIU-ASP-01",
+   "aspect_name": "Verbal",
+   "sub_aspect": "Analitis",
+   "type": "multiple_choice",
+   "stem": "Empat rumah berjajar dengan warna merah, biru, hijau, dan kuning. Rumah hijau paling kanan. Rumah merah tepat di sebelah kiri rumah biru. Rumah kuning tepat di sebelah kiri rumah merah. Rumah berwarna merah berada di urutan ke...",
+   "options": {
+    "A": "Pertama",
+    "B": "Kedua",
+    "C": "Ketiga",
+    "D": "Keempat",
+    "E": "Tidak dapat ditentukan"
+   },
+   "answer": "B",
+   "explanation": "Jawaban yang tepat adalah B. Susunan dari kiri ke kanan adalah kuning, merah, biru, hijau. Rumah merah berada di urutan kedua.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-10-Q906",
+   "category": "TIU",
+   "theme_code": "TIU-10",
+   "theme_name": "Verbal: Analitis (Penalaran Analitis)",
+   "aspect_code": "TIU-ASP-01",
+   "aspect_name": "Verbal",
+   "sub_aspect": "Analitis",
+   "type": "multiple_choice",
+   "stem": "Lima buku disusun bertumpuk. Ensiklopedia paling atas. Novel di atas komik. Komik di atas biografi. Majalah di bawah biografi. Buku yang berada di urutan keempat dari atas adalah...",
+   "options": {
+    "A": "Ensiklopedia",
+    "B": "Novel",
+    "C": "Komik",
+    "D": "Biografi",
+    "E": "Majalah"
+   },
+   "answer": "D",
+   "explanation": "Jawaban yang tepat adalah D. Urutan dari atas ke bawah adalah ensiklopedia, novel, komik, biografi, majalah. Urutan keempat adalah biografi.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-11-Q904",
+   "category": "TIU",
+   "theme_code": "TIU-11",
+   "theme_name": "Numerik: Soal Cerita (Tabel & Data)",
+   "aspect_code": "TIU-ASP-02",
+   "aspect_name": "Numerik",
+   "sub_aspect": "Soal Cerita",
+   "type": "multiple_choice",
+   "stem": "Harga sebuah tas Rp200.000. Toko memberi diskon 25%, lalu diskon tambahan 10% dari harga setelah diskon pertama. Harga akhir tas tersebut adalah...",
+   "options": {
+    "A": "Rp130.000",
+    "B": "Rp135.000",
+    "C": "Rp140.000",
+    "D": "Rp145.000",
+    "E": "Rp150.000"
+   },
+   "answer": "B",
+   "explanation": "Jawaban yang tepat adalah B. Setelah diskon 25%: 200.000 × 75% = 150.000. Diskon tambahan 10%: 150.000 × 90% = 135.000.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-11-Q905",
+   "category": "TIU",
+   "theme_code": "TIU-11",
+   "theme_name": "Numerik: Soal Cerita (Tabel & Data)",
+   "aspect_code": "TIU-ASP-02",
+   "aspect_name": "Numerik",
+   "sub_aspect": "Soal Cerita",
+   "type": "multiple_choice",
+   "stem": "Sebuah angkutan membawa 48 penumpang. Sebanyak 3/8 dari penumpang tersebut adalah lansia. Banyak penumpang yang bukan lansia adalah...",
+   "options": {
+    "A": "18 orang",
+    "B": "24 orang",
+    "C": "28 orang",
+    "D": "30 orang",
+    "E": "32 orang"
+   },
+   "answer": "D",
+   "explanation": "Jawaban yang tepat adalah D. Penumpang lansia = 3/8 × 48 = 18 orang. Penumpang bukan lansia = 48 − 18 = 30 orang.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TIU-11-Q906",
+   "category": "TIU",
+   "theme_code": "TIU-11",
+   "theme_name": "Numerik: Soal Cerita (Tabel & Data)",
+   "aspect_code": "TIU-ASP-02",
+   "aspect_name": "Numerik",
+   "sub_aspect": "Soal Cerita",
+   "type": "multiple_choice",
+   "stem": "Rata-rata nilai lima siswa adalah 78. Jika satu siswa dengan nilai 90 dikeluarkan dari data, rata-rata nilai empat siswa lainnya adalah...",
+   "options": {
+    "A": "72",
+    "B": "74",
+    "C": "75",
+    "D": "76",
+    "E": "78"
+   },
+   "answer": "C",
+   "explanation": "Jawaban yang tepat adalah C. Total nilai lima siswa = 5 × 78 = 390. Setelah siswa bernilai 90 dikeluarkan, tersisa 300 untuk 4 siswa, sehingga rata-ratanya 300/4 = 75.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
    "id": "TKP-02-Q901",
    "category": "TKP",
    "theme_code": "TKP-02",
@@ -21637,7 +23231,7 @@
     "E": "Menggunakan AI untuk membuat laporan, lalu mengklaim seluruhnya sebagai hasil karya sendiri."
    },
    "answer": "A",
-   "explanation": "Pilihan A paling tepat (skor 5): memanfaatkan AI secara bijak — membantu efisiensi, tetap memverifikasi, dan menjaga kerahasiaan data. B melewatkan verifikasi; C melanggar keamanan informasi; D menutup diri dari manfaat teknologi; E tidak jujur.",
+   "explanation": "Pilihan A paling tepat (skor 5): memanfaatkan AI secara bijak - membantu efisiensi, tetap memverifikasi, dan menjaga kerahasiaan data. B melewatkan verifikasi; C melanggar keamanan informasi; D menutup diri dari manfaat teknologi; E tidak jujur.",
    "source": "Flipflop 2026",
    "images": [],
    "confidence": 1.0,
@@ -21703,7 +23297,7 @@
     "E": "Menyalahkan pembuat aplikasi di depan warga."
    },
    "answer": "A",
-   "explanation": "Pilihan A paling tepat (skor 5): respons adaptif dan solutif — melapor ke tim teknis sambil menjaga layanan tetap berjalan secara manual. B dan C menelantarkan warga; D berisiko memperparah kerusakan; E merusak kepercayaan publik.",
+   "explanation": "Pilihan A paling tepat (skor 5): respons adaptif dan solutif - melapor ke tim teknis sambil menjaga layanan tetap berjalan secara manual. B dan C menelantarkan warga; D berisiko memperparah kerusakan; E merusak kepercayaan publik.",
    "source": "Flipflop 2026",
    "images": [],
    "confidence": 1.0,
@@ -21902,6 +23496,1194 @@
    },
    "answer": "A",
    "explanation": "Pilihan A paling tepat (skor 5): pendekatan edukatif dan dialog kritis lebih efektif mencegah radikalisasi. B justru merugikan dan melanggar privasi; C tidak realistis; D menyebarkan konten ekstrem; E bersikap pasif.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-01-Q906",
+   "category": "TKP",
+   "theme_code": "TKP-01",
+   "theme_name": "Pelayanan Publik",
+   "aspect_code": "TKP-ASP-01",
+   "aspect_name": "Pelayanan Publik",
+   "sub_aspect": "Pelayanan Publik",
+   "type": "tkp",
+   "stem": "Seorang warga datang membawa berkas yang kurang lengkap dan tampak bingung karena harus pulang mengambilnya. Sikap Anda...",
+   "options": {
+    "A": "Menolak berkas dan menyuruhnya pulang tanpa penjelasan.",
+    "B": "Menjelaskan kekurangan berkas dengan rinci, memberi daftar periksa, dan menawarkan cara melengkapinya tanpa harus antre ulang bila memungkinkan.",
+    "C": "Menerima berkas meskipun tidak lengkap tanpa memberi tahu atasan.",
+    "D": "Meminta warga menyalin berkas di tempat lain.",
+    "E": "Mengabaikan warga karena bukan tugas Anda."
+   },
+   "answer": "B",
+   "explanation": "Pilihan B paling tepat (skor 5): menjelaskan kekurangan secara rinci dan memberi solusi pelengkapan mencerminkan pelayanan yang informatif dan solutif. A dan E mengabaikan warga; C melanggar prosedur; D tidak membantu.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-01-Q907",
+   "category": "TKP",
+   "theme_code": "TKP-01",
+   "theme_name": "Pelayanan Publik",
+   "aspect_code": "TKP-ASP-01",
+   "aspect_name": "Pelayanan Publik",
+   "sub_aspect": "Pelayanan Publik",
+   "type": "tkp",
+   "stem": "Di loket pelayanan, seorang ibu mengeluh menunggu terlalu lama dan mulai berbicara dengan nada tinggi. Sikap Anda...",
+   "options": {
+    "A": "Membalas dengan nada tinggi agar ia tenang.",
+    "B": "Mengabaikan keluhan karena warga harus sabar.",
+    "C": "Mendengarkan dengan tenang, meminta maaf atas ketidaknyamanan, menjelaskan urutan antrean, dan mengecek apakah ada yang bisa dipercepat sesuai prosedur.",
+    "D": "Menyuruhnya keluar dari ruang pelayanan.",
+    "E": "Mencatat namanya untuk dilaporkan kepada atasan."
+   },
+   "answer": "C",
+   "explanation": "Pilihan C paling tepat (skor 5): mendengarkan keluhan, meminta maaf, memberi penjelasan, dan menawarkan solusi sesuai prosedur adalah pelayanan prima. A dan D memperkeruh situasi; B dan E mengabaikan kebutuhan warga.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-01-Q908",
+   "category": "TKP",
+   "theme_code": "TKP-01",
+   "theme_name": "Pelayanan Publik",
+   "aspect_code": "TKP-ASP-01",
+   "aspect_name": "Pelayanan Publik",
+   "sub_aspect": "Pelayanan Publik",
+   "type": "tkp",
+   "stem": "Anda petugas layanan dan melihat seorang warga disabilitas kesulitan mengakses loket yang berada di lantai dua tanpa lift. Tindakan Anda...",
+   "options": {
+    "A": "Menyuruhnya naik sendiri secara perlahan.",
+    "B": "Mengabaikannya karena fasilitas itu bukan urusan Anda.",
+    "C": "Memintanya pulang dan datang kembali saat ada petugas lain.",
+    "D": "Membantu mengoordinasikan layanan di lokasi yang lebih mudah diakses atau mendampingi sesuai prosedur, sambil melaporkan kebutuhan fasilitas aksesibilitas kepada pihak terkait.",
+    "E": "Menyalahkan pengelola gedung di depan warga."
+   },
+   "answer": "D",
+   "explanation": "Pilihan D paling tepat (skor 5): solusi langsung yang inklusif disertai pelaporan kebutuhan aksesibilitas. A sampai C tidak memberikan pelayanan yang setara; E tidak menyelesaikan masalah warga.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-01-Q909",
+   "category": "TKP",
+   "theme_code": "TKP-01",
+   "theme_name": "Pelayanan Publik",
+   "aspect_code": "TKP-ASP-01",
+   "aspect_name": "Pelayanan Publik",
+   "sub_aspect": "Pelayanan Publik",
+   "type": "tkp",
+   "stem": "Warga mengirim kritik melalui media sosial tentang pelayanan yang lambat. Sikap Anda...",
+   "options": {
+    "A": "Merespons dengan sopan, meminta maaf, menanyakan detail, dan menindaklanjutinya ke unit terkait untuk perbaikan.",
+    "B": "Menghapus komentar dan memblokir akun warga.",
+    "C": "Membalas dengan membela diri tanpa memeriksa masalahnya.",
+    "D": "Mengabaikan kritik karena media sosial bukan saluran resmi.",
+    "E": "Meneruskan kritik ke grup internal tanpa tindak lanjut."
+   },
+   "answer": "A",
+   "explanation": "Pilihan A paling tepat (skor 5): merespons kritik dengan sopan dan menindaklanjutinya menunjukkan pelayanan yang responsif dan akuntabel. B sampai E menghindari masalah atau tidak memberi solusi.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-01-Q910",
+   "category": "TKP",
+   "theme_code": "TKP-01",
+   "theme_name": "Pelayanan Publik",
+   "aspect_code": "TKP-ASP-01",
+   "aspect_name": "Pelayanan Publik",
+   "sub_aspect": "Pelayanan Publik",
+   "type": "tkp",
+   "stem": "Seorang warga meminta bantuan mengisi formulir karena kesulitan membaca. Sikap Anda...",
+   "options": {
+    "A": "Mengisi formulir dengan data karangan agar cepat selesai.",
+    "B": "Menyuruhnya meminta bantuan keluarganya.",
+    "C": "Menolak karena formulir harus diisi sendiri.",
+    "D": "Mengisi semua kolom tanpa menjelaskan kepada warga.",
+    "E": "Menjelaskan cara pengisian sesuai data yang disampaikan warga, membantunya memahami kolom yang sulit, dan menjaga kerahasiaan datanya."
+   },
+   "answer": "E",
+   "explanation": "Pilihan E paling tepat (skor 5): membantu dengan menjelaskan sesuai data warga dan menjaga kerahasiaan adalah pelayanan inklusif yang bertanggung jawab. A dan D berisiko salah isian tidak sah; B dan C kurang membantu.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-02-Q906",
+   "category": "TKP",
+   "theme_code": "TKP-02",
+   "theme_name": "Profesionalisme",
+   "aspect_code": "TKP-ASP-05",
+   "aspect_name": "Profesionalisme",
+   "sub_aspect": "Profesionalisme",
+   "type": "tkp",
+   "stem": "Atasan meminta Anda menyelesaikan laporan akhir pekan, padahal Anda sudah menjadwalkan kegiatan keluarga. Sikap Anda...",
+   "options": {
+    "A": "Menolak tanpa menjelaskan kondisi.",
+    "B": "Mengomunikasikan batas waktu dan menyusun rencana kerja agar laporan selesai tepat waktu, lalu menyesuaikan jadwal pribadi secara bijak.",
+    "C": "Tidak mengerjakan laporan karena sudah ada rencana pribadi.",
+    "D": "Mengalihkan tugas ke rekan tanpa koordinasi.",
+    "E": "Mengerjakan secepat mungkin tanpa memeriksa kualitas."
+   },
+   "answer": "B",
+   "explanation": "Pilihan B paling tepat (skor 5): mengomunikasikan tenggat, menyusun prioritas, dan menyeimbangkan tanggung jawab kerja serta pribadi secara profesional. A dan C menghindari tanggung jawab; D tidak kooperatif; E mengorbankan kualitas.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-02-Q907",
+   "category": "TKP",
+   "theme_code": "TKP-02",
+   "theme_name": "Profesionalisme",
+   "aspect_code": "TKP-ASP-05",
+   "aspect_name": "Profesionalisme",
+   "sub_aspect": "Profesionalisme",
+   "type": "tkp",
+   "stem": "Anda menemukan rekan kerja menggunakan fasilitas kantor untuk kepentingan pribadi secara berulang. Sikap Anda...",
+   "options": {
+    "A": "Ikut menggunakan fasilitas kantor untuk kepentingan pribadi.",
+    "B": "Membiarkannya karena bukan urusan Anda.",
+    "C": "Menyebarkan masalah tersebut di grup percakapan kantor.",
+    "D": "Mengingatkannya secara pribadi dengan sopan tentang aturan penggunaan fasilitas, dan melaporkannya melalui mekanisme resmi bila tetap dilakukan.",
+    "E": "Menuduhnya di depan seluruh tim agar jera."
+   },
+   "answer": "D",
+   "explanation": "Pilihan D paling tepat (skor 5): menegur secara pribadi lalu mengikuti prosedur resmi bila berulang adalah sikap profesional yang menjaga integritas dan hubungan kerja. A, B, C, dan E melanggar aturan atau tidak bijak.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-03-Q903",
+   "category": "TKP",
+   "theme_code": "TKP-03",
+   "theme_name": "Jejaring Kerja",
+   "aspect_code": "TKP-ASP-02",
+   "aspect_name": "Jejaring Kerja",
+   "sub_aspect": "Jejaring Kerja",
+   "type": "tkp",
+   "stem": "Anda ditunjuk menjadi anggota tim baru lintas unit yang belum saling mengenal. Tindakan pertama untuk membangun jejaring kerja adalah...",
+   "options": {
+    "A": "Menunggu rekan lain memperkenalkan diri lebih dulu.",
+    "B": "Fokus pada tugas sendiri agar tidak ada kesalahan.",
+    "C": "Memperkenalkan diri dan kontak kerja, menyepakati peran serta jalur komunikasi, dan membuka peluang kolaborasi.",
+    "D": "Hanya berkomunikasi dengan rekan dari unit asal.",
+    "E": "Meminta atasan mempertemukan semua pihak tanpa inisiatif sendiri."
+   },
+   "answer": "C",
+   "explanation": "Pilihan C paling tepat (skor 5): inisiatif memperkenalkan diri, menyepakati peran, dan membuka komunikasi adalah dasar jejaring kerja yang efektif. Opsi lain pasif atau membatasi kolaborasi.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-03-Q904",
+   "category": "TKP",
+   "theme_code": "TKP-03",
+   "theme_name": "Jejaring Kerja",
+   "aspect_code": "TKP-ASP-02",
+   "aspect_name": "Jejaring Kerja",
+   "sub_aspect": "Jejaring Kerja",
+   "type": "tkp",
+   "stem": "Unit Anda menghadapi masalah data, dan unit lain memiliki keahlian yang relevan. Sikap Anda...",
+   "options": {
+    "A": "Menghubungi unit terkait secara resmi, menjelaskan kebutuhan, dan mengajak berkolaborasi agar solusi lebih cepat dan akurat.",
+    "B": "Menyelesaikan sendiri meskipun tidak menguasai bidangnya.",
+    "C": "Menunggu unit lain menawarkan bantuan.",
+    "D": "Menyalin pekerjaan unit lain tanpa berkoordinasi.",
+    "E": "Melaporkan unit lain kepada atasan karena tidak membantu."
+   },
+   "answer": "A",
+   "explanation": "Pilihan A paling tepat (skor 5): koordinasi resmi dan kolaborasi memanfaatkan keahlian yang tepat serta membangun jejaring kerja. B dan C kurang efektif; D melanggar etika; E kontraproduktif.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-03-Q905",
+   "category": "TKP",
+   "theme_code": "TKP-03",
+   "theme_name": "Jejaring Kerja",
+   "aspect_code": "TKP-ASP-02",
+   "aspect_name": "Jejaring Kerja",
+   "sub_aspect": "Jejaring Kerja",
+   "type": "tkp",
+   "stem": "Rekan dari instansi lain sulit dihubungi saat dibutuhkan untuk program bersama. Tindakan Anda...",
+   "options": {
+    "A": "Menghentikan kerja sama karena dianggap tidak serius.",
+    "B": "Melaporkannya kepada atasan tanpa mencoba menghubungi ulang.",
+    "C": "Mengirim pesan bernada menyalahkan agar cepat dibalas.",
+    "D": "Menyebarkan keluhan kepada rekan lain di instansi Anda.",
+    "E": "Menjadwalkan kontak rutin, menyiapkan agenda yang jelas, dan mencatat kesepakatan agar koordinasi berjalan konsisten."
+   },
+   "answer": "E",
+   "explanation": "Pilihan E paling tepat (skor 5): komunikasi terjadwal dan kesepakatan tertulis menjaga jejaring kerja tetap produktif. A sampai D memperburuk relasi tanpa menyelesaikan masalah.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-04-Q906",
+   "category": "TKP",
+   "theme_code": "TKP-04",
+   "theme_name": "Adaptasi terhadap Perkembangan TIK",
+   "aspect_code": "TKP-ASP-04",
+   "aspect_name": "Adaptasi terhadap Perkembangan TIK",
+   "sub_aspect": "Adaptasi terhadap Perkembangan TIK",
+   "type": "tkp",
+   "stem": "Kantor mulai menggunakan tanda tangan elektronik, tetapi beberapa rekan lebih memilih tanda tangan basah karena terbiasa. Sikap Anda...",
+   "options": {
+    "A": "Memaksa rekan langsung beralih tanpa penjelasan.",
+    "B": "Menjelaskan manfaat dan prosedur tanda tangan elektronik secara sederhana, membantu rekan mencoba, serta tetap mengikuti aturan resmi yang berlaku.",
+    "C": "Membiarkan rekan memakai cara lama tanpa peduli kebijakan kantor.",
+    "D": "Menggunakan tanda tangan elektronik hanya untuk diri sendiri tanpa berbagi pemahaman.",
+    "E": "Melaporkan rekan yang belum beralih agar mendapat sanksi."
+   },
+   "answer": "B",
+   "explanation": "Pilihan B paling tepat (skor 5): mengedukasi dan mendampingi rekan sambil mematuhi kebijakan adalah adaptasi TIK yang kolaboratif. A dan E terlalu memaksa; C dan D tidak mendukung penerapan sistem.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-04-Q907",
+   "category": "TKP",
+   "theme_code": "TKP-04",
+   "theme_name": "Adaptasi terhadap Perkembangan TIK",
+   "aspect_code": "TKP-ASP-04",
+   "aspect_name": "Adaptasi terhadap Perkembangan TIK",
+   "sub_aspect": "Adaptasi terhadap Perkembangan TIK",
+   "type": "tkp",
+   "stem": "Anda menerima surel berisi tautan hadiah yang meminta data pribadi dan kata sandi akun kantor. Tindakan Anda...",
+   "options": {
+    "A": "Mengklik tautan untuk melihat penawarannya.",
+    "B": "Mengisi data yang diminta karena terlihat resmi.",
+    "C": "Meneruskan surel ke rekan kerja agar mereka juga tahu.",
+    "D": "Tidak mengklik tautan atau memberikan data, memverifikasi kepada pengirim melalui saluran resmi, dan melaporkannya ke pengelola keamanan TI.",
+    "E": "Membalas surel untuk menanyakan keasliannya."
+   },
+   "answer": "D",
+   "explanation": "Pilihan D paling tepat (skor 5): menghindari phishing, memverifikasi melalui saluran resmi, dan melapor adalah perilaku aman dalam adaptasi TIK. A sampai C berisiko membocorkan data; E berisiko mengonfirmasi alamat aktif.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-05-Q906",
+   "category": "TKP",
+   "theme_code": "TKP-05",
+   "theme_name": "Sosial Budaya",
+   "aspect_code": "TKP-ASP-03",
+   "aspect_name": "Sosial Budaya",
+   "sub_aspect": "Sosial Budaya",
+   "type": "tkp",
+   "stem": "Tim Anda memiliki anggota dengan kebiasaan ibadah berbeda sehingga jadwal rapat sering bentrok dengan waktu ibadah mereka. Sikap Anda...",
+   "options": {
+    "A": "Menganggap urusan ibadah tidak perlu dipertimbangkan dalam pekerjaan.",
+    "B": "Meminta mereka menyesuaikan diri tanpa memberi ruang.",
+    "C": "Mengakomodasi kebutuhan ibadah dengan menyesuaikan waktu rapat atau menyediakan opsi partisipasi, tanpa mengorbankan tujuan bersama.",
+    "D": "Mengurangi peran mereka dalam tim agar jadwal tidak terganggu.",
+    "E": "Membatalkan semua rapat rutin."
+   },
+   "answer": "C",
+   "explanation": "Pilihan C paling tepat (skor 5): mengakomodasi perbedaan dengan tetap menjaga tujuan kerja menunjukkan sikap sosial budaya yang inklusif. Opsi lain mengabaikan keberagaman atau mengganggu pekerjaan.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-05-Q907",
+   "category": "TKP",
+   "theme_code": "TKP-05",
+   "theme_name": "Sosial Budaya",
+   "aspect_code": "TKP-ASP-03",
+   "aspect_name": "Sosial Budaya",
+   "sub_aspect": "Sosial Budaya",
+   "type": "tkp",
+   "stem": "Warga pendatang di lingkungan Anda ingin mengadakan kegiatan budaya yang belum dikenal warga setempat. Sikap Anda...",
+   "options": {
+    "A": "Membantu mengomunikasikan rencana kegiatan, mengajak warga berdialog, dan ikut terlibat agar saling mengenal.",
+    "B": "Menolak kegiatan karena bukan budaya setempat.",
+    "C": "Membiarkan warga lain berselisih tanpa penengahan.",
+    "D": "Menyebarkan prasangka tentang kegiatan tersebut.",
+    "E": "Meminta kegiatan dibatalkan demi menghindari keramaian."
+   },
+   "answer": "A",
+   "explanation": "Pilihan A paling tepat (skor 5): dialog dan keterlibatan aktif membangun saling pengertian antarbudaya. B, D, dan E menolak atau mempertajam prasangka; C membiarkan konflik.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-05-Q908",
+   "category": "TKP",
+   "theme_code": "TKP-05",
+   "theme_name": "Sosial Budaya",
+   "aspect_code": "TKP-ASP-03",
+   "aspect_name": "Sosial Budaya",
+   "sub_aspect": "Sosial Budaya",
+   "type": "tkp",
+   "stem": "Rekan kerja sering bercanda dengan logat daerahnya, dan ada rekan lain yang menertawakannya. Sikap Anda...",
+   "options": {
+    "A": "Ikut menertawakan agar suasana cair.",
+    "B": "Merekam dan membagikan candaan itu ke grup lain.",
+    "C": "Diam saja karena itu candaan pribadi.",
+    "D": "Menyarankan rekan tersebut berhenti memakai logatnya.",
+    "E": "Tidak ikut menertawakan, menghentikan candaan yang merendahkan, dan mendorong suasana kerja saling menghargai."
+   },
+   "answer": "E",
+   "explanation": "Pilihan E paling tepat (skor 5): menghentikan candaan yang merendahkan dan menjaga penghormatan terhadap keberagaman adalah sikap sosial budaya yang tepat. Opsi lain memperkuat perundungan atau meminta korban menyesuaikan diri.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-06-Q903",
+   "category": "TKP",
+   "theme_code": "TKP-06",
+   "theme_name": "Anti Radikalisme",
+   "aspect_code": "TKP-ASP-06",
+   "aspect_name": "Anti Radikalisme",
+   "sub_aspect": "Anti Radikalisme",
+   "type": "tkp",
+   "stem": "Di lingkungan kampus muncul selebaran yang mengajak memusuhi kelompok lain dan menolak dasar negara. Sikap Anda...",
+   "options": {
+    "A": "Membiarkannya karena hanya kertas biasa.",
+    "B": "Mendokumentasikan bukti dengan aman, melapor kepada pengelola kampus atau pihak berwenang, dan mengajak diskusi yang mengedepankan toleransi.",
+    "C": "Menyebarkan selebaran serupa agar menjadi perdebatan terbuka.",
+    "D": "Merobek selebaran saat tidak ada orang lalu diam saja.",
+    "E": "Mengajak teman membalas dengan selebaran yang lebih keras."
+   },
+   "answer": "B",
+   "explanation": "Pilihan B paling tepat (skor 5): dokumentasi aman, pelaporan resmi, dan ajakan dialog toleran menangani konten intoleran secara tepat. A dan D pasif; C dan E justru menyebarkan kebencian.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-06-Q904",
+   "category": "TKP",
+   "theme_code": "TKP-06",
+   "theme_name": "Anti Radikalisme",
+   "aspect_code": "TKP-ASP-06",
+   "aspect_name": "Anti Radikalisme",
+   "sub_aspect": "Anti Radikalisme",
+   "type": "tkp",
+   "stem": "Seorang kerabat mulai menonton ceramah yang menyebarkan kebencian terhadap kelompok lain. Sikap Anda...",
+   "options": {
+    "A": "Memutus hubungan tanpa penjelasan.",
+    "B": "Ikut menonton agar paham isinya.",
+    "C": "Membiarkan karena itu urusan pribadinya.",
+    "D": "Mengajaknya berdialog dengan santun, memberi sumber bacaan yang kredibel, dan menyarankan kegiatan positif tanpa memutus komunikasi.",
+    "E": "Memarahinya di depan keluarga besar."
+   },
+   "answer": "D",
+   "explanation": "Pilihan D paling tepat (skor 5): dialog santun, literasi kredibel, dan keterlibatan positif lebih efektif mencegah radikalisasi. A dan E memutus komunikasi secara ekstrem; B menormalisasi konten; C membiarkan bahaya.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-01-Q911",
+   "category": "TKP",
+   "theme_code": "TKP-01",
+   "theme_name": "Pelayanan Publik",
+   "aspect_code": "TKP-ASP-01",
+   "aspect_name": "Pelayanan Publik",
+   "sub_aspect": "Pelayanan Publik",
+   "type": "tkp",
+   "stem": "Seorang warga marah karena namanya salah ketik pada dokumen yang akan diterbitkan. Anda mengetahui kesalahan itu berasal dari input petugas. Sikap Anda...",
+   "options": {
+    "A": "Menyalahkan warga karena tidak memeriksa draf sebelumnya.",
+    "B": "Meminta maaf dengan tulus, menjelaskan kesalahan input, dan segera memperbaiki dokumen sesuai prosedur tanpa biaya tambahan.",
+    "C": "Membiarkan warga menunggu sampai petugas lain menggantinya.",
+    "D": "Mengatakan bahwa kesalahan kecil tidak perlu diperbaiki.",
+    "E": "Menyuruh warga mengurus sendiri ke kantor pusat."
+   },
+   "answer": "B",
+   "explanation": "Pilihan B paling tepat (skor 5): mengakui kesalahan, meminta maaf, dan segera memperbaikinya sesuai prosedur mencerminkan pelayanan yang akuntabel dan solutif. A dan E melempar tanggung jawab; C pasif; D mengabaikan ketepatan data.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-01-Q912",
+   "category": "TKP",
+   "theme_code": "TKP-01",
+   "theme_name": "Pelayanan Publik",
+   "aspect_code": "TKP-ASP-01",
+   "aspect_name": "Pelayanan Publik",
+   "sub_aspect": "Pelayanan Publik",
+   "type": "tkp",
+   "stem": "Antrean pelayanan panjang dan seorang warga lansia tampak kelelahan. Rekan kerja lain sedang menangani berkas lain. Tindakan Anda...",
+   "options": {
+    "A": "Mengabaikan karena semua orang harus antre tanpa kecuali.",
+    "B": "Meminta warga lansia pulang dan kembali lagi besok.",
+    "C": "Menawarkan bantuan kursi prioritas dan mengecek layanan khusus lansia sesuai prosedur sambil tetap menjaga urutan antrean.",
+    "D": "Meminta warga lain menyerahkan tempat duduknya.",
+    "E": "Menyuruh warga lansia menunggu di luar ruangan."
+   },
+   "answer": "C",
+   "explanation": "Pilihan C paling tepat (skor 5): memberi perhatian kepada kelompok rentan tanpa melanggar prosedur mencerminkan pelayanan publik yang inklusif dan empatik. A dan E mengabaikan kebutuhan warga; B dan D tidak menyelesaikan masalah.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-01-Q913",
+   "category": "TKP",
+   "theme_code": "TKP-01",
+   "theme_name": "Pelayanan Publik",
+   "aspect_code": "TKP-ASP-01",
+   "aspect_name": "Pelayanan Publik",
+   "sub_aspect": "Pelayanan Publik",
+   "type": "tkp",
+   "stem": "Seorang warga penyandang disabilitas penglihatan kesulitan mengisi formulir pendaftaran. Sikap Anda...",
+   "options": {
+    "A": "Mengisinya dengan data karangan agar proses cepat selesai.",
+    "B": "Menyuruhnya pulang dan meminta keluarganya datang.",
+    "C": "Membiarkannya karena formulir memang harus diisi sendiri.",
+    "D": "Menjelaskan kolom yang sulit sesuai data yang disampaikan warga, membantu menuliskannya, dan menjaga kerahasiaan datanya.",
+    "E": "Meminta warga lain mengisi formulir tanpa pengawasan."
+   },
+   "answer": "D",
+   "explanation": "Pilihan D paling tepat (skor 5): membantu sesuai data yang disampaikan warga sambil menjaga kerahasiaan adalah layanan inklusif yang bertanggung jawab. A dan E berisiko salah data; B dan C menghambat akses layanan.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-01-Q914",
+   "category": "TKP",
+   "theme_code": "TKP-01",
+   "theme_name": "Pelayanan Publik",
+   "aspect_code": "TKP-ASP-01",
+   "aspect_name": "Pelayanan Publik",
+   "sub_aspect": "Pelayanan Publik",
+   "type": "tkp",
+   "stem": "Seorang warga memberikan amplop berisi uang setelah berkasnya selesai diproses sebagai tanda terima kasih. Sikap Anda...",
+   "options": {
+    "A": "Menerima karena diberikan secara sukarela sebagai tanda terima kasih.",
+    "B": "Menolak dengan sopan, menjelaskan bahwa layanan tidak dipungut biaya tambahan, dan mengembalikan amplop.",
+    "C": "Menerima lalu membagikannya kepada rekan kerja.",
+    "D": "Menolak sambil membentak warga di depan umum.",
+    "E": "Diam saja dan menyimpan amplop sampai warga pergi."
+   },
+   "answer": "B",
+   "explanation": "Pilihan B paling tepat (skor 5): menolak gratifikasi secara sopan sambil menjelaskan aturan mencerminkan integritas dan profesionalisme pelayanan. A dan C menerima gratifikasi; D merusak hubungan layanan; E membiarkan pelanggaran.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-02-Q908",
+   "category": "TKP",
+   "theme_code": "TKP-02",
+   "theme_name": "Profesionalisme",
+   "aspect_code": "TKP-ASP-05",
+   "aspect_name": "Profesionalisme",
+   "sub_aspect": "Profesionalisme",
+   "type": "tkp",
+   "stem": "Anda menemukan kesalahan data pada laporan yang sudah dikirim kepada atasan. Sikap Anda...",
+   "options": {
+    "A": "Menyembunyikan kesalahan karena laporan sudah terlanjur dikirim.",
+    "B": "Menyalahkan rekan yang menyiapkan data.",
+    "C": "Segera memberi tahu atasan, mengakui kesalahan, menyiapkan perbaikan data, dan mengirim laporan revisi sesuai prosedur.",
+    "D": "Menunggu atasan menyadari kesalahan sendiri.",
+    "E": "Menghapus bukti laporan lama."
+   },
+   "answer": "C",
+   "explanation": "Pilihan C paling tepat (skor 5): cepat mengakui kesalahan dan memperbaikinya sesuai prosedur mencerminkan profesionalisme serta integritas. A, D, dan E membiarkan kesalahan; B melempar tanggung jawab.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-02-Q909",
+   "category": "TKP",
+   "theme_code": "TKP-02",
+   "theme_name": "Profesionalisme",
+   "aspect_code": "TKP-ASP-05",
+   "aspect_name": "Profesionalisme",
+   "sub_aspect": "Profesionalisme",
+   "type": "tkp",
+   "stem": "Atasan memberi tugas baru di bidang yang belum Anda kuasai dengan tenggat dekat. Sikap Anda...",
+   "options": {
+    "A": "Menolak tugas karena bukan keahlian Anda.",
+    "B": "Menerima tugas, mempelajari kebutuhan, meminta arahan seperlunya, dan menyusun rencana kerja agar selesai tepat waktu.",
+    "C": "Mengalihkan tugas kepada rekan tanpa sepengetahuan atasan.",
+    "D": "Mengerjakan sekadar selesai tanpa memeriksa kualitas.",
+    "E": "Menunda tugas sampai atasan menanyakan perkembangannya."
+   },
+   "answer": "B",
+   "explanation": "Pilihan B paling tepat (skor 5): menerima tanggung jawab sambil belajar dan berkomunikasi menunjukkan profesionalisme serta kemauan berkembang. A, C, dan E menghindari tugas; D mengorbankan kualitas.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-02-Q910",
+   "category": "TKP",
+   "theme_code": "TKP-02",
+   "theme_name": "Profesionalisme",
+   "aspect_code": "TKP-ASP-05",
+   "aspect_name": "Profesionalisme",
+   "sub_aspect": "Profesionalisme",
+   "type": "tkp",
+   "stem": "Rekan kerja meminta Anda memalsukan daftar hadir agar ia tidak terlihat terlambat. Sikap Anda...",
+   "options": {
+    "A": "Menolak dengan sopan, menjelaskan bahwa itu melanggar aturan, dan menyarankan ia mengikuti prosedur yang benar.",
+    "B": "Menuruti permintaan karena ia rekan dekat.",
+    "C": "Menolak lalu menyebarkan masalahnya kepada seluruh kantor.",
+    "D": "Memalsukan daftar hadir tetapi meminta imbalan.",
+    "E": "Diam dan membiarkan rekan mengisi daftar hadir sendiri."
+   },
+   "answer": "A",
+   "explanation": "Pilihan A paling tepat (skor 5): menolak pelanggaran secara sopan dan mengarahkan ke prosedur yang benar menjaga integritas tanpa merusak hubungan kerja. B dan D melanggar aturan; C tidak etis; E membiarkan kecurangan.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-03-Q906",
+   "category": "TKP",
+   "theme_code": "TKP-03",
+   "theme_name": "Jejaring Kerja",
+   "aspect_code": "TKP-ASP-02",
+   "aspect_name": "Jejaring Kerja",
+   "sub_aspect": "Jejaring Kerja",
+   "type": "tkp",
+   "stem": "Instansi lain meminta data yang Anda miliki untuk program kolaborasi. Sikap Anda...",
+   "options": {
+    "A": "Menolak karena data hanya boleh digunakan unit sendiri.",
+    "B": "Memberikan seluruh data mentah tanpa memeriksa kewenangan.",
+    "C": "Menghubungi instansi tersebut melalui saluran resmi, memeriksa kewenangan dan kebutuhan data, lalu menyiapkan data yang relevan sesuai prosedur.",
+    "D": "Membiarkan permintaan tanpa jawaban.",
+    "E": "Meminta imbalan pribadi agar data cepat diberikan."
+   },
+   "answer": "C",
+   "explanation": "Pilihan C paling tepat (skor 5): koordinasi resmi dan berbagi data sesuai kewenangan membangun jejaring kerja yang produktif sekaligus menjaga tata kelola data. A dan D menghambat kolaborasi; B dan E melanggar aturan.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-03-Q907",
+   "category": "TKP",
+   "theme_code": "TKP-03",
+   "theme_name": "Jejaring Kerja",
+   "aspect_code": "TKP-ASP-02",
+   "aspect_name": "Jejaring Kerja",
+   "sub_aspect": "Jejaring Kerja",
+   "type": "tkp",
+   "stem": "Rapat lintas unit mengalami kebuntuan karena setiap unit mempertahankan kepentingannya. Sikap Anda...",
+   "options": {
+    "A": "Memihak unit sendiri tanpa mendengar unit lain.",
+    "B": "Mengusulkan jeda lalu memfasilitasi diskusi yang fokus pada tujuan bersama, mencatat kesepakatan, dan menyepakati tindak lanjut.",
+    "C": "Mengakhiri rapat tanpa kesepakatan.",
+    "D": "Melaporkan semua pihak kepada atasan tanpa mencoba dialog.",
+    "E": "Menunggu unit lain mengalah lebih dulu."
+   },
+   "answer": "B",
+   "explanation": "Pilihan B paling tepat (skor 5): memfasilitasi dialog yang berorientasi tujuan bersama dan mencatat tindak lanjut adalah cara konstruktif membangun jejaring kerja. A dan E mempertajam ego sektoral; C, D menutup ruang kolaborasi.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-03-Q908",
+   "category": "TKP",
+   "theme_code": "TKP-03",
+   "theme_name": "Jejaring Kerja",
+   "aspect_code": "TKP-ASP-02",
+   "aspect_name": "Jejaring Kerja",
+   "sub_aspect": "Jejaring Kerja",
+   "type": "tkp",
+   "stem": "Rekan dari instansi mitra jarang merespons pesan koordinasi sehingga program berisiko tertunda. Sikap Anda...",
+   "options": {
+    "A": "Menghentikan kemitraan karena dianggap tidak serius.",
+    "B": "Mengirim pesan bernada menyalahkan di grup publik.",
+    "C": "Melaporkannya kepada atasan tanpa menghubungi ulang.",
+    "D": "Menghubungi melalui saluran resmi, menjadwalkan pertemuan singkat dengan agenda jelas, dan mencatat kesepakatan tindak lanjut.",
+    "E": "Diam saja menunggu ia menghubungi lebih dulu."
+   },
+   "answer": "D",
+   "explanation": "Pilihan D paling tepat (skor 5): komunikasi resmi terjadwal dan kesepakatan tertulis menjaga jejaring kerja tetap berjalan. A, B, C, dan E memperburuk koordinasi atau membiarkan masalah.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-04-Q908",
+   "category": "TKP",
+   "theme_code": "TKP-04",
+   "theme_name": "Adaptasi terhadap Perkembangan TIK",
+   "aspect_code": "TKP-ASP-04",
+   "aspect_name": "Adaptasi terhadap Perkembangan TIK",
+   "sub_aspect": "Adaptasi terhadap Perkembangan TIK",
+   "type": "tkp",
+   "stem": "Aplikasi pelayanan baru tiba-tiba error saat warga sedang mengantre. Sikap Anda...",
+   "options": {
+    "A": "Menghentikan pelayanan dan menyuruh warga pulang.",
+    "B": "Melaporkan gangguan ke tim teknis, menjelaskan kondisi kepada warga, dan tetap melayani secara manual sesuai prosedur cadangan.",
+    "C": "Mengabaikan error karena bukan tugas Anda.",
+    "D": "Memakai akun rekan tanpa izin untuk mencoba sistem.",
+    "E": "Menyebarkan keluhan ke media sosial pribadi."
+   },
+   "answer": "B",
+   "explanation": "Pilihan B paling tepat (skor 5): respons cepat ke tim teknis, komunikasi transparan, dan layanan cadangan sesuai prosedur menunjukkan adaptasi TIK yang bertanggung jawab. A dan C mengabaikan warga; D melanggar keamanan akun; E tidak menyelesaikan masalah.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-04-Q909",
+   "category": "TKP",
+   "theme_code": "TKP-04",
+   "theme_name": "Adaptasi terhadap Perkembangan TIK",
+   "aspect_code": "TKP-ASP-04",
+   "aspect_name": "Adaptasi terhadap Perkembangan TIK",
+   "sub_aspect": "Adaptasi terhadap Perkembangan TIK",
+   "type": "tkp",
+   "stem": "Di grup percakapan resmi kantor tersebar pesan berantai yang belum jelas sumbernya tentang perubahan jam layanan. Sikap Anda...",
+   "options": {
+    "A": "Langsung meneruskan pesan ke warga agar cepat tahu.",
+    "B": "Membalas dengan tuduhan kepada pengirim tanpa memeriksa.",
+    "C": "Memverifikasi informasi ke pimpinan atau kanal resmi, mengingatkan warga menunggu kepastian, dan melaporkan hoaks ke pengelola grup.",
+    "D": "Menghapus grup tanpa menjelaskan.",
+    "E": "Mengabaikan pesan lalu menyebarkan versi lain."
+   },
+   "answer": "C",
+   "explanation": "Pilihan C paling tepat (skor 5): verifikasi, komunikasi klarifikasi, dan pelaporan hoaks adalah pemanfaatan TIK yang bijak dan aman. A menyebarkan informasi belum pasti; B dan E memperkeruh; D menghindari masalah.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-05-Q909",
+   "category": "TKP",
+   "theme_code": "TKP-05",
+   "theme_name": "Sosial Budaya",
+   "aspect_code": "TKP-ASP-03",
+   "aspect_name": "Sosial Budaya",
+   "sub_aspect": "Sosial Budaya",
+   "type": "tkp",
+   "stem": "Rekan kerja baru berasal dari daerah dengan adat dan agama yang berbeda. Ia tampak canggung bergaul. Sikap Anda...",
+   "options": {
+    "A": "Menjauhinya agar tidak salah bicara.",
+    "B": "Mengajaknya makan siang bersama, memperkenalkan kepada tim, dan menghargai kebiasaannya.",
+    "C": "Menertawakan logat daerahnya agar suasana cair.",
+    "D": "Memintanya menyesuaikan diri tanpa bantuan.",
+    "E": "Hanya bergaul dengan rekan yang satu daerah."
+   },
+   "answer": "B",
+   "explanation": "Pilihan B paling tepat (skor 5): inisiatif merangkul dan menghargai perbedaan membangun lingkungan kerja inklusif. A dan E mengucilkan; C merendahkan; D tidak membantu adaptasi.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-05-Q910",
+   "category": "TKP",
+   "theme_code": "TKP-05",
+   "theme_name": "Sosial Budaya",
+   "aspect_code": "TKP-ASP-03",
+   "aspect_name": "Sosial Budaya",
+   "sub_aspect": "Sosial Budaya",
+   "type": "tkp",
+   "stem": "Warga mengundang Anda menghadiri acara adat setempat, tetapi hidangan yang disajikan tidak sesuai keyakinan Anda. Sikap Anda...",
+   "options": {
+    "A": "Menolak undangan dengan kasar.",
+    "B": "Menghadiri acara, menghormati adat setempat, dan memilih makanan yang sesuai keyakinan tanpa menyinggung tuan rumah.",
+    "C": "Meminta acara mengganti seluruh hidangan.",
+    "D": "Hadir lalu mengkritik adat tersebut di depan warga.",
+    "E": "Tidak hadir dan menyebarkan penilaian negatif."
+   },
+   "answer": "B",
+   "explanation": "Pilihan B paling tepat (skor 5): tetap hadir dan menghormati adat sambil menjaga keyakinan sendiri menunjukkan sikap sosial budaya yang toleran dan santun. A, D, dan E merendahkan budaya setempat; C memaksakan kehendak.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-05-Q911",
+   "category": "TKP",
+   "theme_code": "TKP-05",
+   "theme_name": "Sosial Budaya",
+   "aspect_code": "TKP-ASP-03",
+   "aspect_name": "Sosial Budaya",
+   "sub_aspect": "Sosial Budaya",
+   "type": "tkp",
+   "stem": "Seorang rekan kerja sering mengolok-olok stereotip suku tertentu dan menganggapnya candaan. Sikap Anda...",
+   "options": {
+    "A": "Ikut menertawakan agar tidak dianggap kaku.",
+    "B": "Merekam candaan dan menyebarkannya ke grup lain.",
+    "C": "Diam saja karena itu candaan pribadi.",
+    "D": "Menegurnya dengan sopan bahwa candaan tersebut merendahkan, mengajak menghargai keberagaman, dan tidak ikut menertawakan.",
+    "E": "Menghindari rekan tersebut tanpa komunikasi."
+   },
+   "answer": "D",
+   "explanation": "Pilihan D paling tepat (skor 5): menegur dengan sopan dan menolak ikut merendahkan kelompok lain menjaga penghormatan terhadap keberagaman. A dan B memperkuat perundungan; C membiarkan; E tidak menghentikan perilaku.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-06-Q905",
+   "category": "TKP",
+   "theme_code": "TKP-06",
+   "theme_name": "Anti Radikalisme",
+   "aspect_code": "TKP-ASP-06",
+   "aspect_name": "Anti Radikalisme",
+   "sub_aspect": "Anti Radikalisme",
+   "type": "tkp",
+   "stem": "Seorang mahasiswa mengajak Anda bergabung dalam kelompok belajar yang menolak dasar negara dan menganggap kelompok lain layak dimusuhi. Sikap Anda...",
+   "options": {
+    "A": "Ikut bergabung agar tidak dianggap sok benar.",
+    "B": "Menolak dengan tegas, menjelaskan bahaya paham tersebut, dan melaporkannya kepada pihak kampus bila ada ajakan kekerasan.",
+    "C": "Menyebarkan ajakan itu kepada teman lain.",
+    "D": "Diam saja dan menjauh tanpa tindakan.",
+    "E": "Membalas dengan mengancam secara fisik."
+   },
+   "answer": "B",
+   "explanation": "Pilihan B paling tepat (skor 5): menolak paham anti-Pancasila dan melaporkan ajakan kekerasan adalah sikap anti radikalisme yang bertanggung jawab. A dan C justru menyebarkan; D pasif; E main hakim sendiri.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-06-Q906",
+   "category": "TKP",
+   "theme_code": "TKP-06",
+   "theme_name": "Anti Radikalisme",
+   "aspect_code": "TKP-ASP-06",
+   "aspect_name": "Anti Radikalisme",
+   "sub_aspect": "Anti Radikalisme",
+   "type": "tkp",
+   "stem": "Anda menerima video yang mengajak warga menyerang kelompok tertentu karena berbeda keyakinan. Sikap Anda...",
+   "options": {
+    "A": "Meneruskan video ke grup keluarga agar mereka waspada.",
+    "B": "Membalas dengan video yang lebih keras.",
+    "C": "Tidak membagikannya, melaporkan konten ke platform, dan memberi tahu pengirim bahwa ajakan kekerasan tidak dapat dibenarkan.",
+    "D": "Menyimpan video tanpa melakukan apa pun.",
+    "E": "Menyebarkan identitas pembuat video di media sosial."
+   },
+   "answer": "C",
+   "explanation": "Pilihan C paling tepat (skor 5): menahan penyebaran, melapor ke platform, dan menolak ajakan kekerasan mencegah eskalasi radikalisme. A, B, dan E menyebarkan kebencian; D pasif.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-06-Q907",
+   "category": "TKP",
+   "theme_code": "TKP-06",
+   "theme_name": "Anti Radikalisme",
+   "aspect_code": "TKP-ASP-06",
+   "aspect_name": "Anti Radikalisme",
+   "sub_aspect": "Anti Radikalisme",
+   "type": "tkp",
+   "stem": "Seorang tokoh masyarakat menyampaikan ceramah yang menghina kelompok lain dan mengajak menolak Pancasila. Sikap Anda...",
+   "options": {
+    "A": "Ikut menyebarkan potongan ceramah tanpa konteks.",
+    "B": "Mendukung karena ia tokoh berpengaruh.",
+    "C": "Menyerang tokoh tersebut secara fisik.",
+    "D": "Mengumpulkan bukti dengan aman, melaporkan kepada aparat berwenang, dan mengajak warga berdialog secara santun.",
+    "E": "Membiarkan karena bukan urusan pribadi."
+   },
+   "answer": "D",
+   "explanation": "Pilihan D paling tepat (skor 5): dokumentasi aman, pelaporan resmi, dan ajakan dialog santun mencegah penyebaran paham radikal tanpa main hakim sendiri. A, B, dan C membahayakan; E membiarkan ancaman.",
+   "source": "Flipflop 2026",
+   "images": [],
+   "confidence": 1.0,
+   "status": "ready",
+   "issues": [],
+   "original_number": null,
+   "pages": [],
+   "answer_match": {
+    "status": "curated",
+    "similarity": 1.0,
+    "explanation_index": null
+   },
+   "raw_text": ""
+  },
+  {
+   "id": "TKP-06-Q908",
+   "category": "TKP",
+   "theme_code": "TKP-06",
+   "theme_name": "Anti Radikalisme",
+   "aspect_code": "TKP-ASP-06",
+   "aspect_name": "Anti Radikalisme",
+   "sub_aspect": "Anti Radikalisme",
+   "type": "tkp",
+   "stem": "Seorang teman mulai menjauh dan sering membagikan konten radikal di media sosialnya. Sikap Anda...",
+   "options": {
+    "A": "Menghapus pertemanan tanpa penjelasan.",
+    "B": "Mengajaknya berdialog dengan empati, mendengarkan penyebabnya, menyarankan sumber kredibel dan kegiatan positif, serta melibatkan pihak berwenang bila ada ancaman keselamatan.",
+    "C": "Ikut membagikan kontennya agar viral.",
+    "D": "Mempermalukannya di depan teman lain.",
+    "E": "Mengabaikannya karena itu urusan pribadinya."
+   },
+   "answer": "B",
+   "explanation": "Pilihan B paling tepat (skor 5): pendekatan empatik disertai literasi kredibel dan tindakan tegas bila ada ancaman lebih efektif mencegah radikalisasi. A, D, dan E memutus atau mengabaikan; C menormalisasi konten.",
    "source": "Flipflop 2026",
    "images": [],
    "confidence": 1.0,

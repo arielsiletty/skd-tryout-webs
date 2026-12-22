@@ -19,8 +19,8 @@ try {
   // 1. Jumlah & kategori
   const c = await client.query("select category, count(*)::int n from public.questions where active group by category order by category");
   const map = Object.fromEntries(c.rows.map((r) => [r.category, r.n]));
-  check("total questions = 260", Object.values(map).reduce((a, b) => a + b, 0) === 260, JSON.stringify(map));
-  check("TWK=94 TIU=116 TKP=50", map.TWK === 94 && map.TIU === 116 && map.TKP === 50, JSON.stringify(map));
+  check("total questions = 202", Object.values(map).reduce((a, b) => a + b, 0) === 202, JSON.stringify(map));
+  check("TWK=94 TIU=58 TKP=50", map.TWK === 94 && map.TIU === 58 && map.TKP === 50, JSON.stringify(map));
   const fig = await client.query("select count(*)::int n from public.questions where theme_code in ('TIU-08','TIU-09')");
   check("tidak ada soal figural (TIU-08/09)", fig.rows[0].n === 0);
 
@@ -115,7 +115,7 @@ try {
     check("authenticated bisa select questions_public", v.rows.length === 2);
     check("questions_public tanpa kolom sensitif (answer/explanation/tkp_scores/confidence)", !("answer" in v.rows[0]) && !("explanation" in v.rows[0]) && !("tkp_scores" in v.rows[0]) && !("confidence" in v.rows[0]));
     const n = await client.query("select count(*)::int n from public.questions_public");
-    check("questions_public aktif = 260", n.rows[0].n === 260);
+    check("questions_public aktif = 202", n.rows[0].n === 202);
     const d = await client.query("select public.get_question_detail('TWK-01-Q001') as j");
     const dj = d.rows[0].j;
     check("RPC get_question_detail mengembalikan jawaban + pembahasan", !!dj && !!dj.answer && !!dj.explanation && dj.id === "TWK-01-Q001");

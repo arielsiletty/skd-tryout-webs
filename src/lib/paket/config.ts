@@ -95,11 +95,11 @@ export const PAKET_LIST: readonly PaketDef[] = [
 
   // ── TIU ────────────────────────────────────────────────────────────────
   {
-    slug: "tiu-analogi",
+    slug: "tiu-penalaran-induktif",
     no: 6,
     category: "TIU",
-    title: "Analogi Kata & Kalimat",
-    description: "Pola hubungan makna antar kata dan kalimat - stok soal terbanyak di TIU.",
+    title: "Penalaran Induktif",
+    description: "Menarik simpulan umum dan perkiraan paling berpeluang dari fakta terbatas.",
     themes: ["TIU-03"],
     level: "Inti",
     icon: "puzzle",
@@ -115,11 +115,11 @@ export const PAKET_LIST: readonly PaketDef[] = [
     icon: "workflow",
   },
   {
-    slug: "tiu-pola-kalimat",
+    slug: "tiu-penalaran-induktif-lanjutan",
     no: 8,
     category: "TIU",
-    title: "Pola Kalimat",
-    description: "Mengenali struktur dan kesepadanan pola kalimat yang mirip.",
+    title: "Penalaran Induktif Lanjutan",
+    description: "Menguji sebab-akibat, korelasi, bukti, dan kelemahan generalisasi.",
     themes: ["TIU-04"],
     level: "Dasar",
     icon: "quote",

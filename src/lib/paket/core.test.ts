@@ -42,10 +42,10 @@ describe("paket belajar - kurikulum", () => {
     }
   });
 
-  it("semua tema di paket punya soal & total katalog = 260 (94/116/50)", () => {
+  it("semua tema di paket punya soal & total katalog = 202 (94/58/50)", () => {
     const catalog = buildPaketCatalog(rows);
-    expect(catalog.totalQuestions).toBe(260);
-    expect(catalog.counts).toEqual({ TWK: 94, TIU: 116, TKP: 50 });
+    expect(catalog.totalQuestions).toBe(202);
+    expect(catalog.counts).toEqual({ TWK: 94, TIU: 58, TKP: 50 });
     // Paket figural (TIU-08/09) belum punya soal quiz-ready; paket lain wajib berisi.
     expect(catalog.summaries.filter((item) => item.count > 0).length).toBe(catalog.summaries.length - 1);
     expect(catalog.summaries.find((item) => item.paket.slug === "tiu-figural")?.count).toBe(0);
@@ -85,11 +85,11 @@ describe("paket belajar - kurikulum", () => {
     const search = filterPakets(catalog.summaries, { query: "silogisme" });
     expect(search.map((item) => item.paket.slug)).toEqual(["tiu-silogisme"]);
 
-    const multiToken = filterPakets(catalog.summaries, { query: "  analogi   KATA " });
-    expect(multiToken.map((item) => item.paket.slug)).toEqual(["tiu-analogi"]);
-    // "analogi" juga muncul di paket figural (tema TIU-09); pembeda "kata" memilih paket verbal.
+    const multiToken = filterPakets(catalog.summaries, { query: "  induktif   lanjutan " });
+    expect(multiToken.map((item) => item.paket.slug)).toEqual(["tiu-penalaran-induktif-lanjutan"]);
+    // "analogi" kini hanya ada di paket figural (tema TIU-09).
     const analogy = filterPakets(catalog.summaries, { query: "analogi" });
-    expect(analogy.map((item) => item.paket.slug)).toEqual(expect.arrayContaining(["tiu-analogi", "tiu-figural"]));
+    expect(analogy.map((item) => item.paket.slug)).toEqual(["tiu-figural"]);
 
     // Cari berdasarkan nama tema juga menemukan paketnya.
     const byTheme = filterPakets(catalog.summaries, { query: "pelayanan publik" });
