@@ -1,0 +1,11 @@
+node_modules
+.next
+public
+data
+bank-data
+ava-decoroation
+package-lock.json
+docs
+tasks
+README.md
+scripts/build_bank.py
