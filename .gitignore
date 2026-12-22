@@ -37,3 +37,7 @@ mitm2.pid
 # python
 __pycache__/
 *.py[cod]
+
+# dokumentasi internal & panduan lokal (jangan di-push)
+/docs/
+/deploy_web.md
