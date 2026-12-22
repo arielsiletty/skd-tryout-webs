@@ -1,0 +1,49 @@
+{
+  "name": "flipflop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Flipflop - tryout SKD CPNS 1v1 real-time: adu cepat soal acak lawan pemain sungguhan.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "format": "prettier --write .",
+    "decorations": "bash scripts/build-decorations.sh",
+    "db:migrate": "node scripts/db-migrate.mjs",
+    "db:verify": "node scripts/db-verify-task01.mjs",
+    "test:battle": "node scripts/test-battle-engine.mjs",
+    "test:task08": "node scripts/test-task08.mjs",
+    "test:chat": "node scripts/test-dm-chat.mjs",
+    "seed:questions": "node scripts/seed-questions.mjs"
+  },
+  "dependencies": {
+    "@fontsource/kalam": "^5.2.5",
+    "@supabase/ssr": "^0.6.1",
+    "@supabase/supabase-js": "^2.49.4",
+    "clsx": "^2.1.1",
+    "geist": "^1.3.1",
+    "lucide-react": "^0.487.0",
+    "next": "^15.3.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "tailwind-merge": "^3.2.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.4",
+    "@types/node": "^22.14.1",
+    "@types/pg": "^8.11.14",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "eslint": "^9.24.0",
+    "eslint-config-next": "^15.3.1",
+    "pg": "^8.15.6",
+    "postcss": "^8.5.3",
+    "prettier": "^3.10.3",
+    "tailwindcss": "^4.1.4",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.1"
+  }
+}
