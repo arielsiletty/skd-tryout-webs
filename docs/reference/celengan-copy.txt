@@ -1,0 +1,476 @@
+Celengan
+How it works
+Protocols
+Why Celengan
+Mainnet
+Rp
+$
+Save a slice of every payment, automatically
+
+Celengan splits every payment you receive: part stays ready to spend, part goes straight into a yield-earning savings vault on Stellar.
+
+Open the app
+How it works
+
+SOMEONE JUST PAID YOU
+
+245
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+USDC
+
+SPENDABLE
+
+196
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+
+SAVINGS
+
+49
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+
+How it works
+
+From payment to yield, in four automatic steps.
+
+01
+
+Connect your wallet
+
+Link any Stellar wallet in seconds. No sign-up, no custody.
+
+02
+
+Get paid
+
+Share your payment link, or receive USDC directly.
+
+03
+
+Auto-split
+
+Your split rule sends part to spending, part to savings, instantly.
+
+04
+
+Earn yield
+
+Savings route into DeFindex, Blend, or Soroswap and start earning right away.
+
+Paid in any token, saved in USDC
+
+Payers can pay with XLM, EURC, or any Stellar asset that has a live Soroswap route. The contract swaps it to USDC and runs your savings split inside the same transaction - the payer never needs to hold USDC.
+
+PAY WITH
+
+XLM
+EURC
+USDC
+More
+
+RECIPIENT GETS
+
+25
+USDC
+
+YOU PAY
+
+147.0588
+XLM
+Pay now
+Real yield, real protocols
+
+Your savings route into audited, on-chain protocols on Stellar - never a black box.
+
+DeFindex USDC vault
+
+Routes into the Blend USDC pool
+
+Active
+
+Blend USDC pool
+
+Lend USDC directly on Blend
+
+Active
+
+Soroswap USDC LP
+
+Provide USDC liquidity on Soroswap
+
+Active
+Saving by accident vs. saving on purpose
+
+The difference between hoping you save, and knowing you will.
+
+Without Celengan
+
++0.00
+
+Money sits in one place until it is spent. Saving depends on remembering to do it.
+
+With Celengan
+
++
+0.07
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+.
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+
+Every payment splits itself on arrival. Savings earn yield while you are not looking.
+
+$
+Rp
+Split your first payment
+
+Connect your wallet and watch it happen in real time.
+
+Open the app
+Celengan
+
+Programmable savings on every payment, on Stellar.
+
+PRODUCT
+
+Dashboard
+Yield
+Activity
+Payment link
+
+PROTOCOLS
+
+DeFindex USDC vault
+Blend USDC pool
+Soroswap USDC LP
+
+RESOURCES
+
+View contract
+
+Built on Stellar mainnet. Payments here move real money.
+
+Back to top
