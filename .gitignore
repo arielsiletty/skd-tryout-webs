@@ -41,3 +41,7 @@ __pycache__/
 # dokumentasi internal & panduan lokal (jangan di-push)
 /docs/
 /deploy_web.md
+
+# data mentah bank soal & catatan task internal (jangan di-push)
+/bank-data/
+/tasks/
